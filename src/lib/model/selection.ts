@@ -45,6 +45,7 @@ export interface Placement {
 
 /** What a replica's presenter receives. Always a list, even for a one-line sign. */
 export interface View {
+  weather?: BoardSnapshot['weather'];
   now: number;
   timeZone: string;
   station?: Place;
