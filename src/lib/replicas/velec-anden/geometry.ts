@@ -43,7 +43,7 @@ export const LAYOUT = {
    * The platform number, a rounded box printed in the legends' lime above
    * the right end of the destination row, ending where it ends.
    */
-  plate: { right: 4.8 + 13 * 6.87 + 5.15, top: 5.2, width: 23.6, height: 22.4, radius: 2.5, stroke: 1.3, digit: 16.5 },
+  plate: { right: 4.8 + 13 * 6.87 + 5.15, top: 4.8, width: 22.6, height: 21.4, radius: 2.4, stroke: 1.3, digit: 15.8 },
   /** Three dark strips along the bottom of the window. */
   strips: { top: 40.6, height: 2.1, spans: [[3.3, 33.6], [35.4, 68.4], [70.3, 100.8]] as const },
 } as const;

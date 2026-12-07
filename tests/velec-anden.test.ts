@@ -115,4 +115,8 @@ describe('the Velec platform sign', () => {
     expect(sagem).not.toBe(velec);
     expect(renderToString(frame, { ...options, brand: 'none' }, 'anden').length).toBeLessThan(velec.length);
   });
+
+  it('leaves room between the platform plate and the destination row', () => {
+    expect(LAYOUT.destinationTop - (LAYOUT.plate.top + LAYOUT.plate.height)).toBeGreaterThan(1);
+  });
 });
