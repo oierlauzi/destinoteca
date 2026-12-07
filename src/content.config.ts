@@ -171,6 +171,20 @@ const models = defineCollection({
           size: z.object({ width: z.number().positive(), height: z.number().positive() }),
           /** The wall behind, when it shows between the elements. */
           background: z.string().optional(),
+          /**
+           * Beams, arms, posts and hangers the elements hang from: tubes of
+           * `width`, each along its centre line through `points`, in steel
+           * unless `color` says otherwise. Drawn behind the elements.
+           */
+          structure: z
+            .array(
+              z.object({
+                width: z.number().positive(),
+                points: z.array(z.tuple([z.number(), z.number()])).min(2),
+                color: z.string().optional(),
+              }),
+            )
+            .optional(),
           elements: z
             .array(
               z

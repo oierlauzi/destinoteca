@@ -76,6 +76,19 @@ describe('installations', () => {
     expect(svg).toContain('viewBox="0 0 800 300"');
   });
 
+  it('draw what the elements hang from behind them, and nothing where there is none', () => {
+    expect(resolved.structure).toBeUndefined();
+    const hung = resolveInstallation(
+      { ...wall, structure: [{ width: 9, points: [[0, 4.5], [800, 4.5]] }, { width: 3, color: '#111111', points: [[10, 9], [10, 20]] }] },
+      entry,
+    );
+    const svg = composeSvg(hung, new Map([['llegadas-1', '<svg viewBox="0 0 10 5"><rect id="board"/></svg>']]), 'Prueba');
+    expect(svg.match(/<polyline /g)).toHaveLength(4);
+    expect(svg).toContain('points="0,4.5 800,4.5"');
+    expect(svg).toContain('stroke="#111111"');
+    expect(svg.indexOf('<polyline')).toBeLessThan(svg.indexOf('id="m0-board"'));
+  });
+
   it('draw the Solari boards without their frame when the installation has its own', async () => {
     const paletas = resolveInstallation({ size: { width: 300, height: 120 }, elements: [{ id: 'p', model: 'paletas', at: { x: 0, y: 0, width: 285 } }] }, entry);
     expect(paletas.members[0]!.height).toBeCloseTo(115.1, 1);

@@ -53,7 +53,13 @@ export function resolveInstallation(input: InstallationInput, entry: (id: string
       height: Math.round(((element.at.width * size.height) / size.width) * 100) / 100,
     };
   });
-  return { width: input.size.width, height: input.size.height, background: input.background, members };
+  return {
+    width: input.size.width,
+    height: input.size.height,
+    background: input.background,
+    ...(input.structure?.length ? { structure: input.structure } : {}),
+    members,
+  };
 }
 
 /** Where a member hangs: its platforms, and the services the boards before it show. */

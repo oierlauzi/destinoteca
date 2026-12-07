@@ -280,7 +280,8 @@ A replica is one unit. Units that hung together at one place (four boards
 with a clock between them, two split-flap boards under one printed frame)
 are archive entries of their own, *installations*: `kind: installation`,
 with an `installation` block listing elements (another entry, its variant and
-settings, its place in centimetres) and printed panels. They live in the
+settings, its place in centimetres), printed panels and, in `structure`,
+the beams and posts they hang from. They live in the
 same collection as everything else, and take their technologies,
 manufacturers, operators and modes from their elements, so every listing
 and taxonomy page includes them.
