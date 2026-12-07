@@ -296,7 +296,7 @@ Hay uno por andén en las estaciones de la línea de Sintra, desde Rossio
 hasta Sintra y Meleças, y en las de la línea de cintura entre Campolide y
 Roma-Areeiro; también en las de Fertagus de la orilla sur. En Rossio
 cuelgan con un reloj de [Bodet](../bodet-reloj-lisboa/) debajo, de dos en
-dos de un [pórtico](../rossio-portico/) sobre cada par de andenes, o de uno
+dos de un [pórtico](../rossio-portico/) sobre dos andenes, o de uno
 en uno del brazo de [un poste](../rossio-poste/) en su cabecera. En
 Entrecampos, Roma-Areeiro y las estaciones de Fertagus los acompaña un
 reloj de cifras rojas.

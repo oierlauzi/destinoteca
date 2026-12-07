@@ -12,7 +12,7 @@ locations:
   - site: pt/lisboa-rossio
     status: in-service
     note: >-
-      Sobre el final de los andenes, uno por cada par: 1 y 2, 3 y 4, 5 y 6.
+      Sobre el final de los andenes 1 y 2, del 3 y el 4 y del 4 y el 5.
 installation:
   size: { width: 463.4, height: 126 }
   structure:
@@ -117,7 +117,7 @@ Dos [indicadores de andén de Velec](../velec-anden/), uno para cada andén
 de un par, colgados lado a lado de un pórtico sobre el final de los andenes
 de Lisboa-Rossio, con un [reloj de Bodet](../bodet-reloj-lisboa/) centrado
 debajo. Hay uno así sobre los andenes 1 y 2, otro sobre el 3 y el 4 y otro
-sobre el 5 y el 6.
+sobre el 4 y el 5.
 
 ## Cómo es
 
@@ -132,7 +132,8 @@ algo separada de ellos, y vuelve hacia dentro sobre dos postes. Cada indicador c
 dos piezas cortas. El reloj cuelga de una barra que baja de la viga entre
 los dos indicadores. En diciembre de 2026, el del pórtico de los andenes 3
 y 4 llevaba pegado un aviso de «Temporariamente fora de serviço», que el
-dibujo no muestra.
+dibujo no muestra; en septiembre, el del pórtico de los andenes 4 y 5
+llevaba otro igual.
 
 Las medidas del dibujo son proporciones tomadas de las fotografías,
 expresadas en las unidades del dibujo; no son tamaños medidos.
