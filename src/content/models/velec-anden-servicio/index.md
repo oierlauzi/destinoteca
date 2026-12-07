@@ -1,0 +1,137 @@
+---
+name: Indicador de andén con tipo de tren, línea de Azambuja
+alsoKnownAs:
+  - Indicador de andén de la línea de Azambuja
+  - Indicador de andén de Oriente
+summary: >-
+  El indicador de andén de los suburbanos de Lisboa con un campo para el
+  tipo de tren y una pantalla en color, en la línea de Azambuja y, hasta su
+  retirada, en Lisboa-Oriente.
+kind: platform-indicator
+technologies:
+  - flip-dot
+  - crt
+transportModes:
+  - rail
+features:
+  - double-sided
+  - printed-legends
+manufacturerUnknown: true
+operators:
+  - ref: infraestruturas-de-portugal
+    role: owner
+families:
+  - suburbanos-de-lisboa
+countries:
+  - pt
+status: in-service
+locations:
+  - site: pt/lisboa-oriente
+    status: retired
+    note: Bajo la cubierta de los andenes; ya no está.
+  - site: pt/moscavide
+    status: in-service
+  - site: pt/sacavem
+    status: in-service
+  - site: pt/santa-iria
+    status: in-service
+    note: >-
+      Solo se ven de lejos, colgados de las marquesinas, y no se distingue
+      cuál de las dos disposiciones tienen.
+  - site: pt/povoa
+    status: in-service
+  - site: pt/alverca
+    status: in-service
+  - site: pt/alhandra
+    status: in-service
+  - site: pt/vila-franca-de-xira
+    status: in-service
+    note: Sobre un poste en cuello de cisne, bajo un tejadillo.
+photos:
+  - id: moscavide
+    src: ./moscavide.jpg
+    alt: >-
+      De cerca, la ventana de un indicador con la hora, el tipo de tren en
+      puntos blancos y el destino, y a la derecha una pantalla con franjas
+      azules y nombres en blanco.
+    caption: Moscavide.
+    place: Moscavide
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/n778E6b6vDY8Qfts6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: vila-franca-de-xira
+    src: ./vila-franca-de-xira.jpg
+    alt: >-
+      Un indicador bajo un tejadillo, sobre un poste en cuello de cisne, en
+      un andén con niebla, de noche.
+    caption: Vila Franca de Xira, con un tren de largo recorrido anunciado.
+    place: Vila Franca de Xira
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/re3NtseptGYUSswY6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: povoa
+    src: ./povoa.jpg
+    alt: >-
+      Un indicador colgado de un soporte en un andén cubierto, junto a una
+      pared de bloques, con viajeros sentados debajo.
+    caption: Póvoa.
+    place: Póvoa
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/MHWgLTc2k7XP4SKm7
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: oriente
+    src: ./oriente.jpg
+    alt: >-
+      Un indicador colgado bajo la cubierta de pilares arborescentes de
+      Oriente, sobre un tren parado en el andén.
+    caption: Lisboa-Oriente, antes de su retirada.
+    place: Lisboa-Oriente
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/CAdLpbV3TNo1UtEA6
+    source: Google Maps
+    license: rights-reserved-credited
+cover: moscavide
+replica:
+  id: velec-anden-servicio
+stage: stub
+---
+
+Es la variante del [indicador de andén de los suburbanos de
+Lisboa](../velec-anden/) que hay en la línea de Azambuja, de Moscavide a
+Vila Franca de Xira, y que hubo en Lisboa-Oriente. Lo que comparte con el
+de la línea de Sintra está en su [familia](../../familias/suburbanos-de-lisboa/).
+
+## Cómo es
+
+La ventana es la misma, pero dispuesta de otro modo. No tiene el rótulo
+«HORA» ni número de andén. La hora se escribe con dos puntos, en un módulo
+estrecho de una sola columna entre las horas y los minutos: «9:08». A la
+derecha de la hora, ocho módulos un poco más juntos que los demás, de puntos
+blancos, dicen el tipo de tren: «SUBURB» en los suburbanos, «IC» en un
+Intercidades. El rótulo «DESTINO», encima de los catorce módulos del
+destino, es blanco.
+
+La pantalla es en color: una franja azul arriba, con «PARAGENS:», las
+paradas en blanco en dos columnas, cada una tras un guion, con los nombres
+cortados a doce letras y con sus tildes («LISBOA-ORIEN», «BRAÇO PRATA»), y
+otra franja azul abajo, con «Observações : PARTIDA».
+
+Ninguna fotografía deja leer la placa del fabricante.
+
+## Dónde y cuándo
+
+Cuelgan de las marquesinas o de postes en cuello de cisne, algunos bajo un
+tejadillo. El de Lisboa-Oriente, bajo la cubierta de la estación, ya no
+está.
+
+## Lo que no se sabe
+
+- **Quién los hizo**: si llevan la placa de Velec, la de SAGEM u otra.
+- **Por qué esta línea tiene otra disposición y otra pantalla.**
+- **Qué otros textos lleva la franja de «Observações».**
+- **Cuándo se retiró el de Oriente.**
+
+Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).
