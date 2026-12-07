@@ -74,9 +74,9 @@ photos:
       Un indicador y un reloj en el poste de la cabecera de un andén de
       Rossio, junto a un tren detenido ante la topera.
     caption: Lisboa-Rossio, en la cabecera de un andén.
+    date: '2026-09'
     place: Lisboa-Rossio
     author: Mario Solís
-    source: Cedida por su autor
     license: rights-reserved-credited
 stage: stub
 ---

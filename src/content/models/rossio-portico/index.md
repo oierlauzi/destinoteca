@@ -96,9 +96,9 @@ photos:
       pórticos de indicadores, uno de ellos en primer plano con su reloj
       debajo, y trenes al fondo.
     caption: Lisboa-Rossio, a lo largo de los andenes.
+    date: '2026-09'
     place: Lisboa-Rossio
     author: Mario Solís
-    source: Cedida por su autor
     license: rights-reserved-credited
   - id: rossio-portico-solis
     src: ./rossio-portico-solis.jpg
@@ -106,9 +106,9 @@ photos:
       De cerca y desde abajo, un indicador colgado de un pórtico, con el
       borde del indicador vecino y, debajo, el reloj con un aviso pegado.
     caption: Lisboa-Rossio. Un pórtico de cerca, con el reloj fuera de servicio.
+    date: '2026-09'
     place: Lisboa-Rossio
     author: Mario Solís
-    source: Cedida por su autor
     license: rights-reserved-credited
 stage: stub
 ---
