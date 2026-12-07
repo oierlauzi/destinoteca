@@ -116,6 +116,12 @@ describe('the Velec platform sign', () => {
     expect(renderToString(frame, { ...options, brand: 'none' }, 'anden').length).toBeLessThan(velec.length);
   });
 
+  it('lights its window from the top only when asked', () => {
+    expect(options.light).toBe(false);
+    expect(renderToString(frame, options, 'anden')).not.toContain('velec-light');
+    expect(renderToString(frame, { ...options, light: true }, 'anden')).toContain('url(#velec-light)');
+  });
+
   it('leaves room between the platform plate and the destination row', () => {
     expect(LAYOUT.destinationTop - (LAYOUT.plate.top + LAYOUT.plate.height)).toBeGreaterThan(1);
   });

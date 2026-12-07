@@ -185,6 +185,8 @@ const models = defineCollection({
               }),
             )
             .optional(),
+          /** Whether the displays' lamps glow, all of them alike. */
+          light: z.boolean().optional(),
           elements: z
             .array(
               z

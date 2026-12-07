@@ -77,7 +77,7 @@ const colonState = (frame: VelecFrame): DotState => [[timeCells(frame.time ?? ''
 
 // --- The face and the window ----------------------------------------------------------
 
-function face(prefix: string): VNode[] {
+function face(prefix: string, lit: boolean): VNode[] {
   return [
     h('defs', {}, [
       h('linearGradient', { id: `${prefix}-face`, x1: 0, y1: 0, x2: 0, y2: 1 }, [
@@ -85,10 +85,26 @@ function face(prefix: string): VNode[] {
         h('stop', { offset: 0.5, 'stop-color': '#161717' }),
         h('stop', { offset: 1, 'stop-color': '#111212' }),
       ]),
-      h('linearGradient', { id: `${prefix}-back`, x1: 0, y1: 0, x2: 0, y2: 1 }, [
-        h('stop', { offset: 0, 'stop-color': '#1f2221' }),
-        h('stop', { offset: 1, 'stop-color': '#181a19' }),
-      ]),
+      h('linearGradient', { id: `${prefix}-back`, x1: 0, y1: 0, x2: 0, y2: 1 }, lit
+        ? [
+            h('stop', { offset: 0, 'stop-color': '#2c2f2e' }),
+            h('stop', { offset: 0.3, 'stop-color': '#202322' }),
+            h('stop', { offset: 1, 'stop-color': '#181a19' }),
+          ]
+        : [
+            h('stop', { offset: 0, 'stop-color': '#1f2221' }),
+            h('stop', { offset: 1, 'stop-color': '#181a19' }),
+          ]),
+      // The tube in the top of the window lights a band under it, fading downwards.
+      ...(lit
+        ? [
+            h('linearGradient', { id: `${prefix}-light`, x1: 0, y1: 0, x2: 0, y2: 1 }, [
+              h('stop', { offset: 0, 'stop-color': '#d9ddd6', 'stop-opacity': 0.95 }),
+              h('stop', { offset: 0.35, 'stop-color': '#9ea39c', 'stop-opacity': 0.45 }),
+              h('stop', { offset: 1, 'stop-color': '#5b605b', 'stop-opacity': 0 }),
+            ]),
+          ]
+        : []),
     ]),
     h('rect', { x: 0, y: 0, width: FACE.width, height: FACE.height, rx: 0.6, fill: `url(#${prefix}-face)` }),
     h('rect', { x: 0.15, y: 0.15, width: FACE.width - 0.3, height: FACE.height - 0.3, rx: 0.5, fill: 'none', stroke: '#3a3c3c', 'stroke-width': 0.3 }),
@@ -104,13 +120,19 @@ function legend(text: string, x: number, top: number, width: number, color: stri
   );
 }
 
-function windowScene(layout: VelecLayout, prefix: string, platform: string, slots?: Record<string, SVGElement>): VNode[] {
+function windowScene(layout: VelecLayout, prefix: string, platform: string, lit: boolean, slots?: Record<string, SVGElement>): VNode[] {
   const x0 = WINDOW.x;
   const y0 = WINDOW.y;
   const color = layout === 'anden' ? LEGEND : WHITE_LEGEND;
   const nodes: VNode[] = [
     h('rect', { x: x0 - 0.3, y: y0 - 0.3, width: WINDOW.width + 0.6, height: WINDOW.height + 0.6, fill: '#070808' }),
     h('rect', { x: x0, y: y0, width: WINDOW.width, height: WINDOW.height, fill: `url(#${prefix}-back)` }),
+    ...(lit
+      ? [
+          h('rect', { x: x0, y: y0, width: WINDOW.width, height: LAYOUT.light * 2.2, fill: `url(#${prefix}-light)` }),
+          h('rect', { x: x0, y: y0, width: WINDOW.width, height: 0.5, fill: '#eef0ea', 'fill-opacity': 0.8 }),
+        ]
+      : []),
     ...LAYOUT.strips.spans.map(([a, b]) =>
       h('rect', { x: num(x0 + a), y: num(y0 + LAYOUT.strips.top), width: num(b - a), height: LAYOUT.strips.height, fill: '#0b0c0c' }),
     ),
@@ -442,8 +464,8 @@ function root(title: string, children: VNode[], slots?: Record<string, SVGElemen
 
 function staticScene(layout: VelecLayout, options: VelecOptions, prefix: string, slots?: Record<string, SVGElement>): VNode[] {
   return [
-    ...face(prefix),
-    ...windowScene(layout, prefix, layout === 'anden' ? String(options.platform ?? '') : '', slots),
+    ...face(prefix, options.light === true),
+    ...windowScene(layout, prefix, layout === 'anden' ? String(options.platform ?? '') : '', options.light === true, slots),
     screenDefs(prefix, options.crt),
     ...screenBody(prefix),
     ...badge(options.brand),

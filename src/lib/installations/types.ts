@@ -74,6 +74,11 @@ export interface InstallationInput {
   background?: string;
   /** What the elements hang from, drawn behind them. */
   structure?: Bar[];
+  /**
+   * Whether the displays' lamps glow: one setting for all of them, which the
+   * page can switch. Off unless the entry says otherwise.
+   */
+  light?: boolean;
   elements: ElementInput[];
 }
 
@@ -113,5 +118,7 @@ export interface ResolvedInstallation {
   height: number;
   background?: string;
   structure?: Bar[];
+  /** Whether the displays' lamps glow; only when one of them can draw its lamp. */
+  light?: boolean;
   members: Member[];
 }

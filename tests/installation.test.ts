@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { memberOptions, resolveInstallation } from '../src/lib/installations/layout';
+import { memberOptions, resolveInstallation, withLight } from '../src/lib/installations/layout';
 import { composeSvg, nestSvg } from '../src/lib/installations/render';
 import type { InstallationInput, EntryInput } from '../src/lib/installations/types';
 import { getReplica } from '../src/lib/replicas/registry';
@@ -14,6 +14,8 @@ const ENTRIES: EntryInput[] = [
   { id: 'reloj', name: 'Reloj', replica: { id: 'festina-adif' }, variants: [{ id: 'cuadrado', name: 'Cuadrado', replicaPreset: { caja: 'square' } }] },
   { id: 'paletas', name: 'Paletas', replica: { id: 'solari-renfe-largo-recorrido' }, variants: [] },
   { id: 'sin-replica', name: 'Sin réplica', variants: [] },
+  { id: 'indicador', name: 'Indicador', replica: { id: 'velec-anden' }, variants: [] },
+  { id: 'bodet', name: 'Bodet', replica: { id: 'bodet-reloj' }, variants: [] },
 ];
 const entry = (id: string) => ENTRIES.find((e) => e.id === id);
 
@@ -92,5 +94,35 @@ describe('installations', () => {
   it('draw the Solari boards without their frame when the installation has its own', async () => {
     const paletas = resolveInstallation({ size: { width: 300, height: 120 }, elements: [{ id: 'p', model: 'paletas', at: { x: 0, y: 0, width: 285 } }] }, entry);
     expect(paletas.members[0]!.height).toBeCloseTo(115.1, 1);
+  });
+});
+
+describe('the lamps of an installation', () => {
+  const portal: InstallationInput = {
+    size: { width: 400, height: 150 },
+    elements: [
+      { id: 'indicador', model: 'indicador', params: { luz: true }, at: { x: 0, y: 0, width: 200 } },
+      { id: 'reloj', model: 'bodet', at: { x: 100, y: 100, width: 100 } },
+    ],
+  };
+  const lights = (installation: ReturnType<typeof resolveInstallation>) =>
+    installation.members.map((m) => (m.kind === 'replica' ? m.params.luz : undefined));
+
+  it('are all off, whatever an element or its replica would do alone', () => {
+    const resolved = resolveInstallation(portal, entry);
+    expect(resolved.light).toBe(false);
+    expect(lights(resolved)).toEqual([false, false]);
+  });
+
+  it('are all on when the installation says so, and switch together', () => {
+    const resolved = resolveInstallation({ ...portal, light: true }, entry);
+    expect(lights(resolved)).toEqual([true, true]);
+    const off = withLight(resolved, false);
+    expect(off.light).toBe(false);
+    expect(lights(off)).toEqual([false, false]);
+  });
+
+  it('are not offered where no display has one', () => {
+    expect(resolveInstallation(wall, entry).light).toBeUndefined();
   });
 });

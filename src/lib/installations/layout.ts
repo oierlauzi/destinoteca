@@ -1,6 +1,7 @@
 import type { Placement } from '../model';
 import type { Values } from '../params';
 import { readConfig, replicaSize, type PlayerConfig } from '../player/config';
+import { drawsLight, LIGHT_KEY } from '../replicas/light';
 import { getReplica } from '../replicas/registry';
 import type { ReplicaDef } from '../replicas/types';
 import type { InstallationInput, EntryInput, Member, ReplicaMember, ResolvedInstallation, Settings } from './types';
@@ -21,6 +22,7 @@ export const memberOptions = (def: ReplicaDef, params: Settings): Values => read
  */
 export function resolveInstallation(input: InstallationInput, entry: (id: string) => EntryInput | undefined): ResolvedInstallation {
   const shown = new Map<string, number>();
+  let lamps = false;
   const members = input.elements.map((element): Member => {
     if (element.panel) {
       return { kind: 'panel', id: element.id, panel: element.panel, ...element.at, height: element.at.height ?? 0 };
@@ -32,6 +34,11 @@ export function resolveInstallation(input: InstallationInput, entry: (id: string
     const variant = element.variant ? model.variants.find((v) => v.id === element.variant) : undefined;
     if (element.variant && !variant) throw new Error(`element ${element.id}: ${model.id} has no variant ${element.variant}`);
     const params: Settings = { ...model.replica.params, ...variant?.replicaPreset, ...element.params };
+    // Every lamp hung here glows, or none does, whatever an element says.
+    if (drawsLight(def)) {
+      lamps = true;
+      params[LIGHT_KEY] = input.light ?? false;
+    }
     const options = memberOptions(def, params);
     const size = replicaSize(def, options);
     const serie = element.serie;
@@ -58,7 +65,21 @@ export function resolveInstallation(input: InstallationInput, entry: (id: string
     height: input.size.height,
     background: input.background,
     ...(input.structure?.length ? { structure: input.structure } : {}),
+    ...(lamps ? { light: input.light ?? false } : {}),
     members,
+  };
+}
+
+/** The installation with its lamps lit or not, every display that has one alike. */
+export function withLight(installation: ResolvedInstallation, light: boolean): ResolvedInstallation {
+  if (installation.light === undefined) return installation;
+  return {
+    ...installation,
+    light,
+    members: installation.members.map((member) => {
+      const def = member.kind === 'replica' ? getReplica(member.replica) : undefined;
+      return member.kind === 'replica' && def && drawsLight(def) ? { ...member, params: { ...member.params, [LIGHT_KEY]: light } } : member;
+    }),
   };
 }
 

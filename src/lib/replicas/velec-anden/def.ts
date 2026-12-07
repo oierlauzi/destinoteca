@@ -1,5 +1,6 @@
 import type { SelectionPolicy } from '../../model';
 import type { ParamSchema } from '../../params';
+import { lightField } from '../light';
 import type { ReplicaDef } from '../types';
 import { FACE } from './geometry';
 
@@ -50,6 +51,8 @@ export interface VelecOptions {
   animate: boolean;
   /** Draw the screen as a glowing tube; without it, flat. */
   crt: boolean;
+  /** The glow of the fluorescent tube at the top of the window. */
+  light: boolean;
   [key: string]: unknown;
 }
 
@@ -65,6 +68,7 @@ const brandField = (fallback: VelecOptions['brand']): ParamSchema['fields'][numb
 const common = [
   { key: 'animate', urlKey: 'anim', type: 'boolean', label: 'velec.opt.animate', help: 'velec.opt.animate.help', default: true },
   { key: 'crt', urlKey: 'crt', type: 'boolean', label: 'velec.opt.crt', help: 'velec.opt.crt.help', default: true },
+  lightField(false),
 ] as const;
 
 export const optionsSchema = (layout: VelecLayout): ParamSchema => ({

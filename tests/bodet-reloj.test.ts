@@ -38,4 +38,10 @@ describe('the Bodet clock', () => {
     expect(def.sourceDefaults?.device?.zone).toBe('Europe/Lisbon');
     expect(def.reads).toEqual(['time']);
   });
+
+  it('glows from its tube unless told not to', () => {
+    expect(options.light).toBe(true);
+    expect(renderToString({}, options)).toContain('url(#bodet-lamp)');
+    expect(renderToString({}, { ...options, light: false })).not.toContain('bodet-lamp');
+  });
 });

@@ -1,5 +1,6 @@
 import type { SelectionPolicy } from '../../model';
 import type { ParamSchema } from '../../params';
+import { lightField } from '../light';
 import type { ReplicaDef } from '../types';
 import { HOUSING } from './geometry';
 
@@ -23,11 +24,16 @@ export interface BodetRelojFrame {
 export interface BodetRelojOptions {
   /** Whether the segments turn over when they change, or simply change. */
   animate: boolean;
+  /** The glow of the fluorescent tube under the digits. */
+  light: boolean;
   [key: string]: unknown;
 }
 
 export const optionsSchema: ParamSchema = {
-  fields: [{ key: 'animate', urlKey: 'anim', type: 'boolean', label: 'bodet.reloj.opt.animate', help: 'bodet.reloj.opt.animate.help', default: true }],
+  fields: [
+    { key: 'animate', urlKey: 'anim', type: 'boolean', label: 'bodet.reloj.opt.animate', help: 'bodet.reloj.opt.animate.help', default: true },
+    lightField(true),
+  ],
 };
 
 /** A clock reads no trains; the policy only has to exist. */

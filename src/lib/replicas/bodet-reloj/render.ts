@@ -212,7 +212,7 @@ export function describe(frame: BodetRelojFrame): string {
   return `Reloj Bodet: ${d.slice(0, 2).trim()}:${d.slice(2, 4)}:${d.slice(4)}`;
 }
 
-function scene(seconds: number, prefix: string, refs?: SegmentRef[][]): VNode[] {
+function scene(seconds: number, prefix: string, lit: boolean, refs?: SegmentRef[][]): VNode[] {
   const chars = digitsOf(seconds);
   return [
     ...housing(prefix),
@@ -222,7 +222,7 @@ function scene(seconds: number, prefix: string, refs?: SegmentRef[][]): VNode[] 
       refs?.push(list);
       return segmentNodes(i, char, refs ? list : undefined);
     }),
-    ...light(prefix),
+    ...(lit ? light(prefix) : []),
   ];
 }
 
@@ -234,8 +234,8 @@ function root(frame: BodetRelojFrame, children: VNode[], titleRef?: (element: SV
   };
 }
 
-export function renderToString(frame: BodetRelojFrame): string {
-  const svg = root(frame, scene(frameSeconds(frame), 'bodet'));
+export function renderToString(frame: BodetRelojFrame, options?: Partial<BodetRelojOptions>): string {
+  const svg = root(frame, scene(frameSeconds(frame), 'bodet', options?.light ?? true));
   svg.attrs.width = 1200;
   svg.attrs.height = num((1200 * HOUSING.height) / HOUSING.width);
   return toDocument(svg, 'destinoteca · reloj Bodet de Lisboa · https://oierlauzi.github.io/destinoteca/');
@@ -279,7 +279,7 @@ export function mount(host: Element, initial: BodetRelojOptions, env: { ticker: 
     refs = [];
     turning = [];
     shown = digitsOf(now());
-    element = toDom(root(frame, scene(now(), prefix, refs), (node) => (title = node)), doc);
+    element = toDom(root(frame, scene(now(), prefix, options.light !== false, refs), (node) => (title = node)), doc);
     element.setAttribute('width', '100%');
     element.style.display = 'block';
     host.replaceChildren(element);
