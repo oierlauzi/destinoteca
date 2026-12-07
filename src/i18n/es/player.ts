@@ -56,9 +56,10 @@ export const player: Record<string, string> = {
   'device.label': 'Hora del navegador',
   'device.description': 'Ningún tren: solo la hora, la del aparato en el que estás leyendo esto. Es lo único que necesita un reloj de estación, y lo que muestra un panel cuando no hay nada que anunciar.',
   'device.zone': 'Hora que marca',
-  'device.zone.help': 'La del navegador o la de la España peninsular, que es la que marcaban estos relojes.',
+  'device.zone.help': 'La del navegador, la de la España peninsular o la de Portugal: cada reloj empieza con la de la red en la que estuvo.',
   'device.zone.local': 'La del navegador',
   'device.zone.madrid': 'España peninsular',
+  'device.zone.lisbon': 'Portugal continental',
   'device.drift': 'Desvío',
   'device.drift.help': 'Minutos de adelanto o de retraso, como un reloj al que nadie ha puesto en hora. Arrastra consigo todo lo que muestre la réplica.',
 
@@ -74,6 +75,8 @@ export const player: Record<string, string> = {
   'demo.network.air': 'Vuelos de un aeropuerto',
   'demo.network.metro-bilbao': 'Metro Bilbao',
   'demo.network.euskotren': 'Euskotren',
+  'demo.network.lisboa-sintra': 'Suburbanos de Lisboa: línea de Sintra',
+  'demo.network.lisboa-azambuja': 'Suburbanos de Lisboa: línea de Azambuja',
 
   // --- Manual source ---
   'manual.label': 'Manual',

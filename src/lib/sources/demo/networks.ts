@@ -41,6 +41,11 @@ export interface DemoRun extends DemoPlace {
   from?: DemoPlace;
   /** A key of the network's `brands`; the network's own brand when not said. */
   brand?: string;
+  /**
+   * Where it calls on its way, in order, for a network whose signs list the
+   * stops of a real line. Without it, calls are taken from the table (`calls`).
+   */
+  stops?: DemoPlace[];
   /** As printed: «C-2», «L1», «E2». */
   line?: string;
   color?: string;
@@ -108,7 +113,7 @@ export interface DemoNetwork {
   notices?: Notice[];
 }
 
-const station = (name: string): Place => ({ name, country: 'es', timeZone: DEFAULT_TIME_ZONE });
+const station = (name: string, country = 'es', timeZone = DEFAULT_TIME_ZONE): Place => ({ name, country, timeZone });
 
 /** Platforms numbered from 1, as a board picks from them. */
 const numbered = (count: number): string[] => Array.from({ length: count }, (_, i) => String(i + 1));
@@ -356,8 +361,89 @@ const EUSKOTREN: DemoNetwork = {
   delays: { oneIn: 6, min: 1, span: 6 },
 };
 
+// --- Suburbanos de Lisboa -----------------------------------------------------------
+
+/** A Portuguese place: `names` are the forms its signs were seen to write. */
+const pt = (name: string, ...names: string[]): DemoPlace => ({ name, names: names.length ? names : undefined, country: 'pt' });
+
+const SUBURBANO: DemoBrand = {
+  operator: { id: 'cp', name: 'CP' },
+  product: { id: 'suburbano', name: 'Suburbano', shortName: 'SUBURB', category: 'commuter' },
+};
+
+// The Sintra line from Rossio, in order. The short forms are the ones the
+// platform signs' screens were photographed writing.
+const CAMPOLIDE = pt('Campolide');
+const SINTRA_LINE = [
+  CAMPOLIDE,
+  pt('Benfica'),
+  pt('Santa Cruz-Damaia', 'S.Cr.-Dama'),
+  pt('Reboleira'),
+  pt('Amadora'),
+  pt('Queluz-Belas'),
+  pt('Monte Abraão'),
+  pt('Massamá-Barcarena', 'Massamá'),
+  pt('Agualva-Cacém', 'Agualv-Cac'),
+];
+const SINTRA_BRANCH = [pt('Rio de Mouro'), pt('Mercês'), pt('Algueirão-Mem Martins', 'Algueirão'), pt('Portela de Sintra', 'Port.Sintr')];
+
+/**
+ * Rossio, the Lisbon end of the Sintra line, where the Velec signs were
+ * photographed: trains to Sintra, calling everywhere, and to Meleças, where
+ * a branch leaves the line.
+ */
+const LISBOA_SINTRA: DemoNetwork = {
+  id: 'lisboa-sintra',
+  label: 'demo.network.lisboa-sintra',
+  mode: 'rail',
+  station: station('Lisboa-Rossio', 'pt', 'Europe/Lisbon'),
+  count: 8,
+  refill: 3,
+  timing: { lead: 180, headway: 600, jitter: 240 },
+  dwell: 0,
+  brand: SUBURBANO,
+  runs: [
+    { ...pt('Sintra'), stops: [...SINTRA_LINE, ...SINTRA_BRANCH] },
+    { ...pt('Mira Sintra-Meleças', 'Meleças'), stops: SINTRA_LINE },
+  ],
+  number: { from: 18000, span: 999 },
+  platforms: { names: numbered(5) },
+  startsHere: { oneIn: 1 },
+  delays: { oneIn: 8, min: 1, span: 4 },
+};
+
+const ORIENTE = pt('Lisboa-Oriente');
+const NORTH_LINE = [pt('Sacavém'), pt('Bobadela'), pt('Santa Iria'), pt('Póvoa'), pt('Alverca'), pt('Alhandra')];
+
+/**
+ * Moscavide, on the Azambuja line, where the signs with a field for the
+ * kind of train still hang: trains out to Vila Franca de Xira and Azambuja,
+ * and in through Oriente to Alcântara-Terra, the way their screens list
+ * the stops.
+ */
+const LISBOA_AZAMBUJA: DemoNetwork = {
+  id: 'lisboa-azambuja',
+  label: 'demo.network.lisboa-azambuja',
+  mode: 'rail',
+  station: station('Moscavide', 'pt', 'Europe/Lisbon'),
+  count: 8,
+  refill: 3,
+  timing: { lead: 180, headway: 720, jitter: 300 },
+  dwell: 30,
+  brand: SUBURBANO,
+  runs: [
+    { ...pt('Alcântara-Terra'), stops: [ORIENTE, pt('Braço de Prata', 'Braço Prata'), pt('Marvila'), pt('Roma-Areeiro'), pt('Entrecampos'), pt('Sete Rios'), pt('Campolide-A')], from: pt('Azambuja') },
+    { ...pt('Azambuja'), stops: [...NORTH_LINE, pt('Vila Franca de Xira'), pt('Castanheira do Ribatejo'), pt('Carregado')], from: pt('Alcântara-Terra') },
+    { ...pt('Vila Franca de Xira'), stops: NORTH_LINE, from: pt('Alcântara-Terra') },
+  ],
+  number: { from: 16000, span: 999 },
+  platforms: { names: numbered(2) },
+  origin: 'stated',
+  delays: { oneIn: 7, min: 1, span: 5 },
+};
+
 /** Every network, in the order the picker offers them. */
-export const NETWORKS: DemoNetwork[] = [CERCANIAS, LONG_DISTANCE, AIR, METRO_BILBAO, EUSKOTREN];
+export const NETWORKS: DemoNetwork[] = [CERCANIAS, LONG_DISTANCE, AIR, METRO_BILBAO, EUSKOTREN, LISBOA_SINTRA, LISBOA_AZAMBUJA];
 
 /** The one a display gets when it asks for nothing in particular. */
 export const DEFAULT_NETWORK = CERCANIAS;

@@ -69,7 +69,10 @@ function serviceOf(network: DemoNetwork, seed: number, row: number, now: number)
   const dwell = network.dwell * 1000;
   const destination = placeOf(run);
   const calls = network.calls;
-  const callsAfter = calls && Array.from({ length: calls.count }, (_, k): Call => ({ place: placeOf(runAt(network, index + (k + 1) * calls.every)) }));
+  // A run that lists its own stops calls at them; otherwise at the runs further down the table.
+  const callsAfter = run.stops
+    ? run.stops.map((stop): Call => ({ place: placeOf(stop) }))
+    : calls && Array.from({ length: calls.count }, (_, k): Call => ({ place: placeOf(runAt(network, index + (k + 1) * calls.every)) }));
   const number = network.number && String(network.number.from + dice.pick(network.number.span, 'number')).padStart(network.number.pad ?? 0, '0');
   const cars = network.cars && dice.from(network.cars, 'cars');
   const service: Service = {

@@ -17,6 +17,7 @@ export const deviceConfig: ParamSchema = {
       choices: [
         { value: 'local', label: 'device.zone.local' },
         { value: 'Europe/Madrid', label: 'device.zone.madrid' },
+        { value: 'Europe/Lisbon', label: 'device.zone.lisbon' },
       ],
     },
     { key: 'drift', urlKey: 'desvio', type: 'range', label: 'device.drift', help: 'device.drift.help', default: 0, min: -5, max: 5, step: 0.5, unit: 'min', about: ['time'] },
