@@ -393,6 +393,33 @@ export const player: Record<string, string> = {
   // --- Teleindicador de andén de Ikusi para Euskotren ---
   'euskotren.frame.platform': 'Número de la vía',
 
+  // --- Velec, Lisboa ---
+  'velec.opt.brand': 'Placa del fabricante',
+  'velec.opt.brand.help': 'Los de Rossio llevan la de Velec; el de Sintra, fabricado ya por SAGEM, la de SAGEM. En los de la línea de Azambuja no se ha podido leer.',
+  'velec.brand.velec': 'Velec',
+  'velec.brand.sagem': 'SAGEM',
+  'velec.brand.none': 'Ninguna',
+  'velec.opt.platform': 'Número de andén',
+  'velec.opt.platform.help': 'El número impreso sobre el destino. Vacío: sin número, como el de Sintra.',
+  'velec.opt.animate': 'Animación de los puntos',
+  'velec.opt.animate.help': 'Los cilindros giran módulo a módulo al cambiar el texto. No se ha encontrado ninguna grabación de estos indicadores: el ritmo es supuesto.',
+  'velec.opt.crt': 'Efecto de tubo',
+  'velec.opt.crt.help': 'Dibuja la pantalla como un tubo de rayos catódicos: el resplandor del fósforo, las líneas de barrido y el vidrio. Sin él, el texto plano.',
+  'velec.frame.time': 'Hora',
+  'velec.frame.service': 'Servicio',
+  'velec.frame.destination': 'Destino',
+  'velec.frame.stops': 'Paradas',
+  'velec.frame.stops.help': 'Separadas por comas, en orden; hasta catorce. La pantalla corta cada nombre a lo que cabe.',
+  'velec.frame.next': 'Tren siguiente: destino',
+  'velec.frame.nextTime': 'Tren siguiente: hora',
+  'velec.frame.idle': 'Próximo servicio a las',
+  'velec.frame.idle.help': 'Con una hora, ningún tren: los módulos en blanco y la pantalla con «PROXIMO SERVICO NESTA LINHA AS …».',
+  'velec.frame.remarks': 'Observaciones',
+
+  // --- Bodet, Lisboa ---
+  'bodet.reloj.opt.animate': 'Animación de los segmentos',
+  'bodet.reloj.opt.animate.help': 'Los segmentos que cambian giran sobre su eje. Sin ella, cambian sin más.',
+
   // --- Reloj de Euskotren ---
   'euskotren.reloj.opt.motion': 'Marcha del minutero',
   'euskotren.reloj.opt.motion.help': 'Este reloj no tiene segundero. No se sabe cómo avanzaba: a saltos, como el que recibe un impulso cada minuto de un reloj patrón, o de forma continua.',
