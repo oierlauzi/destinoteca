@@ -134,6 +134,17 @@ photos:
     author: Oier Lauzirika Zarrabeitia
     ownWork: true
     license: cc-by-sa-4.0
+  - id: sintra-caracter
+    src: ./sintra-caracter.jpg
+    alt: >-
+      Muy de cerca, tras el cristal, un módulo con sus cilindros en filas,
+      casi todos con la cara amarilla a la vista, entre módulos con todos
+      los cilindros en negro.
+    caption: Sintra. Un carácter de cerca, cilindro a cilindro.
+    place: Sintra
+    author: Oier Lauzirika Zarrabeitia
+    ownWork: true
+    license: cc-by-sa-4.0
   - id: sintra-pantalla
     src: ./sintra-pantalla.jpg
     alt: >-

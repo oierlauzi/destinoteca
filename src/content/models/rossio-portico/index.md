@@ -89,6 +89,27 @@ photos:
     author: Oier Lauzirika Zarrabeitia
     ownWork: true
     license: cc-by-sa-4.0
+  - id: rossio-andenes-solis
+    src: ./rossio-andenes-solis.jpg
+    alt: >-
+      Los andenes de Rossio bajo la cubierta de hierro y cristal, con varios
+      pórticos de indicadores, uno de ellos en primer plano con su reloj
+      debajo, y trenes al fondo.
+    caption: Lisboa-Rossio, a lo largo de los andenes.
+    place: Lisboa-Rossio
+    author: Mario Solís
+    source: Cedida por su autor
+    license: rights-reserved-credited
+  - id: rossio-portico-solis
+    src: ./rossio-portico-solis.jpg
+    alt: >-
+      De cerca y desde abajo, un indicador colgado de un pórtico, con el
+      borde del indicador vecino y, debajo, el reloj con un aviso pegado.
+    caption: Lisboa-Rossio. Un pórtico de cerca, con el reloj fuera de servicio.
+    place: Lisboa-Rossio
+    author: Mario Solís
+    source: Cedida por su autor
+    license: rights-reserved-credited
 stage: stub
 ---
 

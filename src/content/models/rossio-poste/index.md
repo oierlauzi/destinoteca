@@ -68,6 +68,16 @@ photos:
     author: Oier Lauzirika Zarrabeitia
     ownWork: true
     license: cc-by-sa-4.0
+  - id: rossio-poste-solis
+    src: ./rossio-poste-solis.jpg
+    alt: >-
+      Un indicador y un reloj en el poste de la cabecera de un andén de
+      Rossio, junto a un tren detenido ante la topera.
+    caption: Lisboa-Rossio, en la cabecera de un andén.
+    place: Lisboa-Rossio
+    author: Mario Solís
+    source: Cedida por su autor
+    license: rights-reserved-credited
 stage: stub
 ---
 
