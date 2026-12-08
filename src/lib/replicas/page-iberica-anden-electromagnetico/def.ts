@@ -1,6 +1,6 @@
 import type { SelectionPolicy } from '../../model';
 import type { ParamSchema } from '../../params';
-import { familyOptionsSchema, type FamilyOptions } from '../page-iberica-electromagneticos/parts';
+import { familyOptionsSchema, lampField, type FamilyOptions } from '../page-iberica-electromagneticos/parts';
 import type { ReplicaDef } from '../types';
 
 /** Characters in the flip-dot line. */
@@ -42,6 +42,7 @@ export const optionsSchema: ParamSchema = {
       key: 'nextLegend', urlKey: 'rotulo', type: 'select', label: 'anden.opt.nextLegend', help: 'anden.opt.nextLegend.help', default: 'llegada', group: 'look',
       choices: [{ value: 'llegada', label: 'anden.nextLegend.llegada' }, { value: 'tren', label: 'anden.nextLegend.tren' }],
     },
+    lampField,
   ],
 };
 

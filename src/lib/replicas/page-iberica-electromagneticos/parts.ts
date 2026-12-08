@@ -15,7 +15,8 @@ import {
   type RoundLedLook,
   type VNode,
 } from '../../hardware';
-import type { ParamSchema } from '../../params';
+import type { BooleanField, ParamSchema } from '../../params';
+import { lightField } from '../light';
 import {
   LED_HEIGHT,
   LINE_HEIGHT,
@@ -23,6 +24,7 @@ import {
   MIN_WIDTH,
   REFLECTOR_HEIGHT,
   REFLECTOR_INSET,
+  ROW_HEIGHT,
   SOCKET_WIDTH,
   TUBE_RADIUS,
 } from './dimensions';
@@ -60,6 +62,8 @@ export interface FamilyOptions {
   deadOff: number;
   deadSeed: number;
   hearts: number;
+  /** The glow of the fluorescent tubes under the flip-dot lines, where the sign has them. */
+  light?: boolean;
   [key: string]: unknown;
 }
 
@@ -115,6 +119,12 @@ export const familyOptionsSchema: ParamSchema = {
   ],
 };
 
+/**
+ * The glow of the fluorescent tube under each flip-dot line, for the signs
+ * that have one. Off unless asked for, so that a sign looks as it always did.
+ */
+export const lampField: BooleanField = { ...lightField(false), group: 'look' };
+
 // --- Faults -------------------------------------------------------------------
 
 const HEART = 0x03;
@@ -140,9 +150,12 @@ export function flipState(cells: string[], options: FamilyOptions): DotState {
   });
 }
 
+/** A dark flap under a lit tube: at Cantoblanco Universidad the tube's light picks them all out. */
+const FLIP_DOT_UNLIT_LAMP = '#45443a';
+
 export const flipLook = (options: FamilyOptions): OctagonFlapLook => ({
   lit: options.dotColor,
-  unlit: options.showOffDots ? FLIP_DOT_UNLIT : null,
+  unlit: options.showOffDots ? (options.light === true ? FLIP_DOT_UNLIT_LAMP : FLIP_DOT_UNLIT) : null,
 });
 
 // --- The LED row --------------------------------------------------------------
@@ -288,20 +301,111 @@ export function minLegend(x: number, top: number): VNode {
 const REFLECTOR = '#262626';
 const TUBE = '#7d7e79';
 const SOCKET = '#494946';
+/** A lit tube, a slightly warm white, and the light it casts. */
+const LIT_TUBE = '#fbf6f1';
+const GLOW = '#fff4e2';
+
+/** Where a fluorescent tube is: under a flip-dot line's unit whose bottom-left corner is (x, bottom) and which is `width` wide. */
+export interface Lamp {
+  x: number;
+  bottom: number;
+  width: number;
+}
+
+/** The parts of a lamp: the reflector, and the tube between its sockets, of which only the upper half shows. */
+function lampParts({ x, bottom, width }: Lamp) {
+  const top = bottom - REFLECTOR_HEIGHT;
+  const reflector = { x: x + REFLECTOR_INSET, y: top, width: width - REFLECTOR_INSET * 2, height: REFLECTOR_HEIGHT };
+  const tube = { x: reflector.x + SOCKET_WIDTH, y: top - TUBE_RADIUS, width: reflector.width - SOCKET_WIDTH * 2, height: TUBE_RADIUS };
+  return { reflector, tube };
+}
 
 /**
  * The fluorescent tube that lights a flip-dot line from below, in front of
- * the bottom of the line's unit, whose bottom-left corner is (x, bottom) and
- * which is `width` wide. The reflector hides the lower half of the tube and
+ * the bottom of the line's unit. The reflector hides the lower half of the tube and
  * the sockets at its ends; what shows over it is the upper half.
  */
-export function lineLamp(x: number, bottom: number, width: number): VNode {
-  const top = bottom - REFLECTOR_HEIGHT;
-  const reflector = { x: x + REFLECTOR_INSET, width: width - REFLECTOR_INSET * 2 };
-  const tube = { x: reflector.x + SOCKET_WIDTH, y: top - TUBE_RADIUS, width: reflector.width - SOCKET_WIDTH * 2, height: TUBE_RADIUS };
+export function lineLamp(lamp: Lamp): VNode {
+  const { reflector, tube } = lampParts(lamp);
   return h('g', {}, [
     h('rect', { ...tube, fill: TUBE }),
     ...[reflector.x, tube.x + tube.width].map((at) => h('rect', { x: at, y: tube.y, width: SOCKET_WIDTH, height: TUBE_RADIUS, fill: SOCKET })),
-    h('rect', { x: reflector.x, y: top, width: reflector.width, height: REFLECTOR_HEIGHT, fill: REFLECTOR }),
+    h('rect', { x: reflector.x, y: reflector.y, width: reflector.width, height: REFLECTOR_HEIGHT, fill: REFLECTOR }),
   ]);
+}
+
+/** The inner panel, which the tubes light up to its edges; the bezel round it stays dark. */
+export interface Panel {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+  rx: number;
+}
+
+/** How the light fades with its distance from the tube: up to `reach`, it is gone. */
+const WASH = [
+  [0, 0.4],
+  [0.15, 0.2],
+  [0.5, 0.07],
+  [1, 0],
+] as const;
+/** How far the light reaches, in heights of the line above the tube. */
+const REACH = 2;
+/** How far down it spills beside the ends of the reflector, as a share of its reach. */
+const SPILL = 0.4;
+
+/**
+ * The tubes lit, drawn over the flip-dot lines (ids start with `prefix`). As
+ * photographed at Cantoblanco Universidad and Vallecas: the upper half of
+ * each tube, over the reflector, is a white line, and its light falls
+ * upwards across the line it is under, strongest just above the tube and
+ * fading away from it, so that even the dark flaps catch it. The panel is all
+ * at the same depth, so the light also spreads sideways past the ends of the
+ * tube and above the line, as far as the edges of the panel; only the bezel
+ * is left dark. The reflector sends nothing downwards.
+ */
+export function lampGlow(lamps: Lamp[], panel: Panel, prefix: string): VNode[] {
+  if (!lamps.length) return [];
+  const stops = WASH.map(([offset, opacity]) => h('stop', { offset, 'stop-color': GLOW, 'stop-opacity': opacity }));
+  // Past each end of the tube the light fades in every direction from the end:
+  // upwards as above the tube, and a little downwards too, beside the reflector.
+  const end = (side: string, cx: number, cy: number): VNode => h('radialGradient', { id: `${prefix}-${side}`, cx, cy, r: 1 }, stops);
+  const parts = lamps.map((lamp) => ({ ...lampParts(lamp), reach: REACH * (ROW_HEIGHT - REFLECTOR_HEIGHT - TUBE_RADIUS) }));
+  const halo = TUBE_RADIUS * 1.6;
+  return [
+    h('defs', {}, [
+      h('clipPath', { id: `${prefix}-panel` }, [h('rect', { ...panel })]),
+      h('linearGradient', { id: `${prefix}-wash`, x1: 0, y1: 1, x2: 0, y2: 0 }, stops),
+      end('left', 1, 1),
+      end('right', 0, 1),
+      end('left-below', 1, 0),
+      end('right-below', 0, 0),
+      h('linearGradient', { id: `${prefix}-halo`, x1: 0, y1: 1, x2: 0, y2: 0 }, [
+        h('stop', { offset: 0, 'stop-color': LIT_TUBE, 'stop-opacity': 0.55 }),
+        h('stop', { offset: 1, 'stop-color': LIT_TUBE, 'stop-opacity': 0 }),
+      ]),
+    ]),
+    // Every tube's light first, then the tubes over it.
+    h(
+      'g',
+      { 'clip-path': `url(#${prefix}-panel)` },
+      parts.flatMap(({ tube, reach }) => {
+        const y = tube.y - reach;
+        const right = tube.x + tube.width;
+        const below = reach * SPILL;
+        return [
+          h('rect', { x: tube.x - reach, y, width: reach, height: reach, fill: `url(#${prefix}-left)` }),
+          h('rect', { x: tube.x, y, width: tube.width, height: reach, fill: `url(#${prefix}-wash)` }),
+          h('rect', { x: right, y, width: reach, height: reach, fill: `url(#${prefix}-right)` }),
+          h('rect', { x: tube.x - reach, y: tube.y, width: reach, height: below, fill: `url(#${prefix}-left-below)` }),
+          h('rect', { x: right, y: tube.y, width: reach, height: below, fill: `url(#${prefix}-right-below)` }),
+        ];
+      }),
+    ),
+    ...parts.flatMap(({ tube }) => [
+      h('rect', { x: tube.x, y: tube.y - halo, width: tube.width, height: halo, fill: `url(#${prefix}-halo)` }),
+      h('rect', { ...tube, fill: LIT_TUBE }),
+    ]),
+  ];
 }

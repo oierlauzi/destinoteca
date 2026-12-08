@@ -1,7 +1,7 @@
 import type { SelectionPolicy } from '../../model';
 import type { ParamSchema } from '../../params';
 import { CELLS } from '../page-iberica-anden-electromagnetico/def';
-import { familyOptionsSchema, type FamilyOptions } from '../page-iberica-electromagneticos/parts';
+import { familyOptionsSchema, lampField, type FamilyOptions } from '../page-iberica-electromagneticos/parts';
 import type { ReplicaDef } from '../types';
 import { HEIGHT, WIDTH } from './geometry';
 
@@ -31,10 +31,10 @@ export const frameSchema: ParamSchema = {
 /** The settings of the LED row, which this sign does not have. */
 const LED_SETTINGS = new Set(['ledColor', 'ledScroll', 'ledSpeed', 'ledIdle']);
 
-/** The family's settings, less those of the LED row. */
+/** The family's settings, less those of the LED row, and the tube's glow. */
 export const optionsSchema: ParamSchema = {
   ...familyOptionsSchema,
-  fields: familyOptionsSchema.fields.filter((field) => !LED_SETTINGS.has(field.key)),
+  fields: [...familyOptionsSchema.fields.filter((field) => !LED_SETTINGS.has(field.key)), lampField],
 };
 
 /** One platform, one train at a time, stepping through the next few: as the sign with the LED row. */

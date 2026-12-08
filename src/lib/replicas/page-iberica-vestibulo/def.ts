@@ -1,6 +1,6 @@
 import type { SelectionPolicy } from '../../model';
 import type { Field, ParamSchema } from '../../params';
-import { familyOptionsSchema, type FamilyOptions } from '../page-iberica-electromagneticos/parts';
+import { familyOptionsSchema, lampField, type FamilyOptions } from '../page-iberica-electromagneticos/parts';
 import type { ReplicaDef } from '../types';
 import { boardGeometry, CELLS } from './geometry';
 
@@ -80,12 +80,14 @@ export type VestibuloOptions = FamilyOptions;
 
 /**
  * The family's settings, less the LED row's idle text: what the boards' LED
- * row showed is not known, so it is left dark rather than filled in.
+ * row showed is not known, so it is left dark rather than filled in. Plus
+ * the glow of the tubes under the lines.
  */
 const optionsSchema = (colonLines: string, platformAlign: 'left' | 'right'): ParamSchema => ({
   ...familyOptionsSchema,
   fields: [
     ...familyOptionsSchema.fields.filter((field) => field.key !== 'ledIdle'),
+    lampField,
     {
       key: 'platformAlign', urlKey: 'alinvia', type: 'select', label: 'vestibulo.opt.platformAlign', help: 'vestibulo.opt.platformAlign.help', default: platformAlign, group: 'look',
       choices: [{ value: 'left', label: 'vestibulo.align.left' }, { value: 'right', label: 'vestibulo.align.right' }],

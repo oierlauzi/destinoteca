@@ -3,7 +3,7 @@ import type { ReplicaDef } from './types';
 
 /**
  * The glow of a display's own lamp: the fluorescent tube behind a flip-dot
- * window or under a clock's digits. A replica that can draw it offers it as
+ * window, under a flip-dot line or under a clock's digits. A replica that can draw it offers it as
  * a setting under this URL key, the same for all, so that an installation
  * lights every display hung there or none, with one switch.
  */
