@@ -326,7 +326,7 @@ export const player: Record<string, string> = {
 
   // --- Paneles de paletas de Solari para Renfe ---
   'solari.opt.animate': 'Animar las paletas',
-  'solari.opt.animate.help': 'Cada paleta cae una tras otra hasta mostrar lo que toca.',
+  'solari.opt.animate.help': 'Las filas cambian una tras otra, de arriba abajo, y en cada una las paletas caen hasta mostrar lo que toca.',
   'solari.opt.speed': 'Velocidad de las paletas',
   'solari.opt.logos': 'Paletas de producto con logotipo',
   'solari.opt.drum': 'Tambor de la columna «tren»',

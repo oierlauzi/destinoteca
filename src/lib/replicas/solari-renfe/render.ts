@@ -284,7 +284,18 @@ export function renderToString(variant: Variant, frame: SolariFrame, options: So
   return toDocument(svg, 'destinoteca · panel de paletas de Solari · https://oierlauzi.github.io/destinoteca/');
 }
 
-// --- Live: the flaps turn one by one until each shows what it should ---------------------------
+// --- Live: the rows change one after another, top to bottom -----------------------------------
+
+/*
+ * In the 2009 video of the Chamartín boards (SantanderXesco, YouTube, cited in
+ * the long-distance entry) the rows change one after another, from the top
+ * down. Here a row's flaps all start together and the next row with something
+ * to change starts once they have all stopped; a change that comes while one
+ * is turning waits for its turn, and the sweep goes on down before it starts
+ * again at the top. That a row waits for the whole of the one above, with no
+ * pause between them, is an assumption: the gap was not measured. The
+ * Cercanías board, driven by the same system, is assumed to do the same.
+ */
 
 interface FlapState {
   flap: Flap;
@@ -326,6 +337,9 @@ export function mount(variant: Variant, host: Element, initial: SolariOptions, e
   let title: SVGElement | undefined;
   let element: SVGElement | undefined;
   let now = 0;
+  /** The row whose flaps are turning, if any: only one at a time. */
+  let active: number | undefined;
+  let byRow: FlapState[][] = [];
 
   const paint = (target: SVGElement | undefined, flap: Flap, half: Half, value: string): void => {
     if (!target) return;
@@ -348,6 +362,22 @@ export function mount(variant: Variant, host: Element, initial: SolariOptions, e
       const value = flapValue(flap, frame.rows[flap.row], drumOf(variant, options), fallbackOf(options));
       return { flap, refs: refs.flaps[i]!, position: Math.max(0, flap.seq.indexOf(value)), shown: value, target: value, steps: 0, since: 0, phase: 0 };
     });
+    byRow = Array.from({ length: DEFAULT_ROWS[variant] }, (_, row) => states.filter((state) => state.flap.row === row));
+    active = undefined;
+  };
+
+  const pending = (row: number): boolean => byRow[row]?.some((state) => state.steps > 0) ?? false;
+
+  /** The row that turns next: the one turning until it is done, then the next below with work, then from the top. */
+  const nextRow = (): number | undefined => {
+    if (active !== undefined && pending(active)) return active;
+    const rows = byRow.length;
+    const from = active === undefined ? 0 : active + 1;
+    for (let i = 0; i < rows; i++) {
+      const row = (from + i) % rows;
+      if (pending(row)) return row;
+    }
+    return undefined;
   };
 
   const stepMs = (): number => 1000 / Math.max(1, options.speed);
@@ -392,7 +422,9 @@ export function mount(variant: Variant, host: Element, initial: SolariOptions, e
       phase = turn;
       paintLamps();
     }
-    for (const state of states) {
+    active = nextRow();
+    if (active === undefined) return;
+    for (const state of byRow[active]!) {
       if (state.steps <= 0) continue;
       if (state.phase === 0) beginStep(state);
       const t = (now - state.since) / stepMs();
