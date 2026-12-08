@@ -1,6 +1,6 @@
 import { MarqueeRun, scrolls, toDocument, toDom, type DotMatrix, type DotState, type DotTransition, type OctagonFlapLook, type VNode } from '../../hardware';
 import type { Ticker } from '../../player/ticker';
-import { FONT, flipState, panelState, type FamilyOptions, type LedRow } from './parts';
+import { FONT, flipState, lampGlow, panelState, type FamilyOptions, type Lamp, type LedRow } from './parts';
 
 /**
  * Drawing a sign of this family, as a file or live in a page. A sign brings
@@ -18,6 +18,8 @@ export interface SignSpec<F, L = OctagonFlapLook> {
   credit: string;
   flipDots: DotMatrix<L>;
   sweep(): DotTransition;
+  /** The fluorescent tubes under the flip-dot lines, which glow with `light` on. */
+  lamps?: Lamp[];
   /** The LED row or panel. A sign with only flip-dots has none. */
   led?: LedRow;
   /** The dots of the flip-dot matrix for a frame, faults included. */
@@ -60,6 +62,7 @@ export function renderSign<F, L>(spec: SignSpec<F, L>, frame: F, options: Family
     ...spec.housing(frame, options, {}),
     ...(led ? [led.matrix.render(panelState(led, ledLines(spec, frame).map((line) => led.strip(line)), []), led.look(options))] : []),
     spec.flipDots.render(spec.dots(frame, options), spec.look(options)),
+    ...(options.light === true ? lampGlow(spec.lamps ?? [], 'pageib-lamp') : []),
   ], {});
   root.attrs.width = 1200;
   root.attrs.height = Math.round(((1200 * spec.height) / spec.width) * 100) / 100;
@@ -74,6 +77,8 @@ export interface MountedSign<F> {
   setOptions(options: FamilyOptions): void;
   destroy(): void;
 }
+
+let instances = 0;
 
 export function mountSign<F, L>(spec: SignSpec<F, L>, blankFrame: F, host: Element, initial: FamilyOptions, env: { ticker: Ticker }): MountedSign<F> {
   const doc = host.ownerDocument;
@@ -98,6 +103,13 @@ export function mountSign<F, L>(spec: SignSpec<F, L>, blankFrame: F, host: Eleme
   const root = toDom(svg(spec, spec.describe(frame, options), spec.housing(frame, options, slots), slots), doc);
   if (led) root.append(led.element);
   root.append(flip.element);
+  // The tubes' light falls on the flaps, so it goes over them, shown or hidden as asked.
+  const glow = spec.lamps?.length ? toDom({ tag: 'g', attrs: {}, children: lampGlow(spec.lamps, `pageib-lamp${++instances}`) }, doc) : undefined;
+  const showGlow = (): void => {
+    if (glow) glow.style.display = options.light === true ? '' : 'none';
+  };
+  if (glow) root.append(glow);
+  showGlow();
   root.setAttribute('width', '100%');
   root.style.display = 'block';
   host.replaceChildren(root);
@@ -120,6 +132,7 @@ export function mountSign<F, L>(spec: SignSpec<F, L>, blankFrame: F, host: Eleme
     if (options.animate) sweep.retarget(target);
     else sweep.jump(target);
     flip.update(sweep.at(now), flipAppearance);
+    showGlow();
     spec.fill?.(frame, slots, options);
     if (slots.title) slots.title.textContent = spec.describe(frame, options);
     drawLed(true);

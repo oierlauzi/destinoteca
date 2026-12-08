@@ -67,13 +67,15 @@ export function spec(lines: number, nextArrival: boolean): SignSpec<VestibuloFra
       [0.32, 0.72].map((at) => h('rect', { x: colonX - 0.55, y: g.lineTops[line]! + LINE_HEIGHT * at - 0.55, width: 1.1, height: 1.1, rx: 0.2 })),
       ref,
     );
+  // A tube under each line.
+  const lamps = g.units.tops.map((top) => ({ x: g.units.x, bottom: top + ROW_HEIGHT, width: g.units.width }));
   const housing = (_frame: VestibuloFrame, options: FamilyOptions, slots: Record<string, SVGElement>): VNode[] => [
     h('rect', { x: 0, y: 0, width: g.width, height: g.height, rx: 10, fill: HOUSING }),
     h('rect', { ...g.panel, rx: 5, fill: PANEL, stroke: '#000000', 'stroke-width': 3 }),
     ...g.dividers.map((y) => h('line', { x1: g.panel.x, y1: y, x2: g.panel.x + g.panel.width, y2: y, stroke: '#000000', 'stroke-width': 0.2 })),
     ...header,
     ...g.lineTops.map((top) => minLegend(g.minX, top)),
-    ...g.units.tops.map((top) => lineLamp(g.units.x, top + ROW_HEIGHT, g.units.width)),
+    ...lamps.map(lineLamp),
     ...[...colonLines(options.colon, lines)].map((line) => colon(line, (element) => (slots[`colon${line}`] = element))),
   ];
   // Live, the colon is added the first time it is asked for, then shown or hidden.
@@ -94,6 +96,7 @@ export function spec(lines: number, nextArrival: boolean): SignSpec<VestibuloFra
     credit: `panel electromagnético de vestíbulo de PAGE Ibérica, ${lines} líneas`,
     flipDots: flipDotLines({ lines, cells: CELLS, x: g.linesX, y: g.lineTops[0]!, lineGap: g.lineGap }),
     sweep: () => flipDotSweep(lines, CELLS),
+    lamps,
     led: ledRow(g.led.x, g.led.y, g.led.width),
     dots: (frame, options) => characterDots(Array.from({ length: lines }, (_, i) => rowCells(frame.rows[i] ?? blankRow, options)).flat(), options),
     look: flipLook,

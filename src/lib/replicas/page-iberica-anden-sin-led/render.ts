@@ -4,7 +4,7 @@ import { CELLS } from '../page-iberica-anden-electromagnetico/def';
 import { MIN_GAP, PI_T100_M_WIDTH, ROW_HEIGHT, lineWidth } from '../page-iberica-electromagneticos/dimensions';
 import { flipDotLines, flipDotSweep } from '../page-iberica-electromagneticos/flip-dot-lines';
 import { characterDots, mountSign, renderSign, type MountedSign, type SignSpec } from '../page-iberica-electromagneticos/live';
-import { flipLook, HOUSING, lineLamp, minLegend, PANEL, type FamilyOptions } from '../page-iberica-electromagneticos/parts';
+import { flipLook, HOUSING, lineLamp, minLegend, PANEL, type FamilyOptions, type Lamp } from '../page-iberica-electromagneticos/parts';
 import type { SinLedFrame, SinLedOptions } from './def';
 import { HEIGHT, PANEL_HEIGHT, PANEL_WIDTH, PANEL_X, PANEL_Y, ROW_X, ROW_Y, UNIT_X, UNIT_Y, WIDTH } from './geometry';
 
@@ -23,13 +23,16 @@ export function describe(frame: SinLedFrame, options: FamilyOptions): string {
   return parts.join(' · ');
 }
 
+/** The tube under the line. */
+const LAMP: Lamp = { x: UNIT_X, bottom: UNIT_Y + ROW_HEIGHT, width: PI_T100_M_WIDTH };
+
 /** The enclosure and inner panel of the sign with the LED row, one line tall, "min." after the line and its tube under it. */
 function housing(): VNode[] {
   return [
     h('rect', { x: 0, y: 0, width: WIDTH, height: HEIGHT, rx: 10, fill: HOUSING }),
     h('rect', { x: PANEL_X, y: PANEL_Y, width: PANEL_WIDTH, height: PANEL_HEIGHT, rx: 5, fill: PANEL, stroke: '#000000', 'stroke-width': 3 }),
     minLegend(ROW_X + lineWidth(CELLS) + MIN_GAP, ROW_Y),
-    lineLamp(UNIT_X, UNIT_Y + ROW_HEIGHT, PI_T100_M_WIDTH),
+    lineLamp(LAMP),
   ];
 }
 
@@ -39,6 +42,7 @@ const spec: SignSpec<SinLedFrame> = {
   credit: 'teleindicador electromagnético de andén de PAGE Ibérica, sin fila de LED',
   flipDots: flipDotLines({ lines: 1, cells: CELLS, x: ROW_X, y: ROW_Y }),
   sweep: () => flipDotSweep(1, CELLS),
+  lamps: [LAMP],
   dots: (frame, options) => characterDots(lineCells(frame, options), options),
   look: flipLook,
   describe,

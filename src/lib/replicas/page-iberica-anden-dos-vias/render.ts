@@ -1,7 +1,7 @@
 import { h, overlay, toCells } from '../../hardware';
 import type { Ticker } from '../../player/ticker';
 import { CELLS } from '../page-iberica-anden-electromagnetico/def';
-import { fillSignFace, LED, LED_WIDTH, PANEL_TOP, panelRect, panelRule, ROW, signFace } from '../page-iberica-anden-electromagnetico/render';
+import { fillSignFace, LED, LED_WIDTH, PANEL_TOP, panelRect, panelRule, ROW, signFace, signLamp } from '../page-iberica-anden-electromagnetico/render';
 import { LINE_HEIGHT } from '../page-iberica-electromagneticos/dimensions';
 import { flipDotLines, flipDotSweep } from '../page-iberica-electromagneticos/flip-dot-lines';
 import { characterDots, mountSign, renderSign, type MountedSign, type SignSpec } from '../page-iberica-electromagneticos/live';
@@ -35,6 +35,7 @@ const spec: SignSpec<DosViasFrame> = {
   // The single sign's line, and the same again one panel lower.
   flipDots: flipDotLines({ lines: 2, cells: CELLS, x: ROW.x, y: ROW.y, lineGap: PANEL_HEIGHT - LINE_HEIGHT }),
   sweep: () => flipDotSweep(2, CELLS),
+  lamps: [signLamp(), signLamp(PANEL_HEIGHT)],
   led: ledRows(LED.x, [LED.y, LED.y + PANEL_HEIGHT], LED_WIDTH),
   dots: (frame, options) => characterDots(frame.halves.flatMap((half) => lineCells(half, options)), options),
   look: flipLook,
