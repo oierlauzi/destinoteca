@@ -1,6 +1,6 @@
 import { MarqueeRun, scrolls, toDocument, toDom, type DotMatrix, type DotState, type DotTransition, type OctagonFlapLook, type VNode } from '../../hardware';
 import type { Ticker } from '../../player/ticker';
-import { FONT, flipState, lampGlow, panelState, type FamilyOptions, type Lamp, type LedRow } from './parts';
+import { FONT, flipState, lampGlow, panelState, type FamilyOptions, type Lamp, type LedRow, type Panel } from './parts';
 
 /**
  * Drawing a sign of this family, as a file or live in a page. A sign brings
@@ -18,8 +18,8 @@ export interface SignSpec<F, L = OctagonFlapLook> {
   credit: string;
   flipDots: DotMatrix<L>;
   sweep(): DotTransition;
-  /** The fluorescent tubes under the flip-dot lines, which glow with `light` on. */
-  lamps?: Lamp[];
+  /** The fluorescent tubes under the flip-dot lines, which glow with `light` on, lighting the inner `panel`. */
+  lamps?: { tubes: Lamp[]; panel: Panel };
   /** The LED row or panel. A sign with only flip-dots has none. */
   led?: LedRow;
   /** The dots of the flip-dot matrix for a frame, faults included. */
@@ -62,7 +62,7 @@ export function renderSign<F, L>(spec: SignSpec<F, L>, frame: F, options: Family
     ...spec.housing(frame, options, {}),
     ...(led ? [led.matrix.render(panelState(led, ledLines(spec, frame).map((line) => led.strip(line)), []), led.look(options))] : []),
     spec.flipDots.render(spec.dots(frame, options), spec.look(options)),
-    ...(options.light === true ? lampGlow(spec.lamps ?? [], 'pageib-lamp') : []),
+    ...(options.light === true && spec.lamps ? lampGlow(spec.lamps.tubes, spec.lamps.panel, 'pageib-lamp') : []),
   ], {});
   root.attrs.width = 1200;
   root.attrs.height = Math.round(((1200 * spec.height) / spec.width) * 100) / 100;
@@ -104,7 +104,7 @@ export function mountSign<F, L>(spec: SignSpec<F, L>, blankFrame: F, host: Eleme
   if (led) root.append(led.element);
   root.append(flip.element);
   // The tubes' light falls on the flaps, so it goes over them, shown or hidden as asked.
-  const glow = spec.lamps?.length ? toDom({ tag: 'g', attrs: {}, children: lampGlow(spec.lamps, `pageib-lamp${++instances}`) }, doc) : undefined;
+  const glow = spec.lamps ? toDom({ tag: 'g', attrs: {}, children: lampGlow(spec.lamps.tubes, spec.lamps.panel, `pageib-lamp${++instances}`) }, doc) : undefined;
   const showGlow = (): void => {
     if (glow) glow.style.display = options.light === true ? '' : 'none';
   };

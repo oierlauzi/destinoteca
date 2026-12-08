@@ -43,7 +43,9 @@ describe('the glow of the PAGE Ibérica signs’ fluorescent tubes', () => {
       const lit = impl.renderToString(frame, { ...options, light: true });
       expect(dark, id).not.toContain('pageib-lamp');
       expect(count(lit, 'url(#pageib-lamp-wash)'), id).toBe(lines);
-      expect(count(lit, 'url(#pageib-lamp-halo)'), id).toBe(lines);
+      expect(count(lit, 'url(#pageib-lamp-left)'), id).toBe(lines);
+      // It spreads across the inner panel, never onto the bezel.
+      expect(count(lit, 'clip-path="url(#pageib-lamp-panel)"'), id).toBe(1);
       // The glow goes over the flaps, after everything else.
       expect(lit.lastIndexOf('pageib-lamp-wash'), id).toBeGreaterThan(lit.lastIndexOf('<polygon'));
     }
@@ -54,7 +56,7 @@ describe('the glow of the PAGE Ibérica signs’ fluorescent tubes', () => {
     const host = document.createElement('div');
     const mounted = impl.mount(host, options, { ticker: new ManualTicker() });
     mounted.setFrame(frame);
-    const glow = (): HTMLElement => host.querySelector<SVGElement>('[fill^="url(#pageib-lamp"]')!.parentElement!;
+    const glow = (): HTMLElement => host.querySelector<SVGElement>('[clip-path^="url(#pageib-lamp"]')!.parentElement!;
     expect(glow().style.display).toBe('none');
     mounted.setOptions({ ...options, light: true } as Values);
     expect(glow().style.display).toBe('');

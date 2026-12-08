@@ -334,38 +334,78 @@ export function lineLamp(lamp: Lamp): VNode {
   ]);
 }
 
+/** The inner panel, which the tubes light up to its edges; the bezel round it stays dark. */
+export interface Panel {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+  rx: number;
+}
+
+/** How the light fades with its distance from the tube: up to `reach`, it is gone. */
+const WASH = [
+  [0, 0.4],
+  [0.15, 0.2],
+  [0.5, 0.07],
+  [1, 0],
+] as const;
+/** How far the light reaches, in heights of the line above the tube. */
+const REACH = 2;
+/** How far down it spills beside the ends of the reflector, as a share of its reach. */
+const SPILL = 0.4;
+
 /**
- * The tubes lit, drawn over the flip-dot lines (gradient ids start with
- * `prefix`). As photographed at Cantoblanco Universidad and Vallecas: the
- * upper half of each tube, over the reflector, is a white line, and its light
- * falls upwards across the line it is under, strongest just above the tube
- * and fading towards the top, so that even the dark flaps catch it. The
- * reflector sends nothing downwards.
+ * The tubes lit, drawn over the flip-dot lines (ids start with `prefix`). As
+ * photographed at Cantoblanco Universidad and Vallecas: the upper half of
+ * each tube, over the reflector, is a white line, and its light falls
+ * upwards across the line it is under, strongest just above the tube and
+ * fading away from it, so that even the dark flaps catch it. The panel is all
+ * at the same depth, so the light also spreads sideways past the ends of the
+ * tube and above the line, as far as the edges of the panel; only the bezel
+ * is left dark. The reflector sends nothing downwards.
  */
-export function lampGlow(lamps: Lamp[], prefix: string): VNode[] {
+export function lampGlow(lamps: Lamp[], panel: Panel, prefix: string): VNode[] {
   if (!lamps.length) return [];
-  const upwards = { x1: 0, y1: 1, x2: 0, y2: 0 };
+  const stops = WASH.map(([offset, opacity]) => h('stop', { offset, 'stop-color': GLOW, 'stop-opacity': opacity }));
+  // Past each end of the tube the light fades in every direction from the end:
+  // upwards as above the tube, and a little downwards too, beside the reflector.
+  const end = (side: string, cx: number, cy: number): VNode => h('radialGradient', { id: `${prefix}-${side}`, cx, cy, r: 1 }, stops);
+  const parts = lamps.map((lamp) => ({ ...lampParts(lamp), reach: REACH * (ROW_HEIGHT - REFLECTOR_HEIGHT - TUBE_RADIUS) }));
+  const halo = TUBE_RADIUS * 1.6;
   return [
     h('defs', {}, [
-      h('linearGradient', { id: `${prefix}-wash`, ...upwards }, [
-        h('stop', { offset: 0, 'stop-color': GLOW, 'stop-opacity': 0.4 }),
-        h('stop', { offset: 0.3, 'stop-color': GLOW, 'stop-opacity': 0.2 }),
-        h('stop', { offset: 1, 'stop-color': GLOW, 'stop-opacity': 0.07 }),
-      ]),
-      h('linearGradient', { id: `${prefix}-halo`, ...upwards }, [
+      h('clipPath', { id: `${prefix}-panel` }, [h('rect', { ...panel })]),
+      h('linearGradient', { id: `${prefix}-wash`, x1: 0, y1: 1, x2: 0, y2: 0 }, stops),
+      end('left', 1, 1),
+      end('right', 0, 1),
+      end('left-below', 1, 0),
+      end('right-below', 0, 0),
+      h('linearGradient', { id: `${prefix}-halo`, x1: 0, y1: 1, x2: 0, y2: 0 }, [
         h('stop', { offset: 0, 'stop-color': LIT_TUBE, 'stop-opacity': 0.55 }),
         h('stop', { offset: 1, 'stop-color': LIT_TUBE, 'stop-opacity': 0 }),
       ]),
     ]),
-    ...lamps.flatMap((lamp) => {
-      const { tube } = lampParts(lamp);
-      const unitTop = lamp.bottom - ROW_HEIGHT;
-      const halo = TUBE_RADIUS * 1.6;
-      return [
-        h('rect', { x: tube.x, y: unitTop, width: tube.width, height: tube.y - unitTop, fill: `url(#${prefix}-wash)` }),
-        h('rect', { x: tube.x, y: tube.y - halo, width: tube.width, height: halo, fill: `url(#${prefix}-halo)` }),
-        h('rect', { ...tube, fill: LIT_TUBE }),
-      ];
-    }),
+    // Every tube's light first, then the tubes over it.
+    h(
+      'g',
+      { 'clip-path': `url(#${prefix}-panel)` },
+      parts.flatMap(({ tube, reach }) => {
+        const y = tube.y - reach;
+        const right = tube.x + tube.width;
+        const below = reach * SPILL;
+        return [
+          h('rect', { x: tube.x - reach, y, width: reach, height: reach, fill: `url(#${prefix}-left)` }),
+          h('rect', { x: tube.x, y, width: tube.width, height: reach, fill: `url(#${prefix}-wash)` }),
+          h('rect', { x: right, y, width: reach, height: reach, fill: `url(#${prefix}-right)` }),
+          h('rect', { x: tube.x - reach, y: tube.y, width: reach, height: below, fill: `url(#${prefix}-left-below)` }),
+          h('rect', { x: right, y: tube.y, width: reach, height: below, fill: `url(#${prefix}-right-below)` }),
+        ];
+      }),
+    ),
+    ...parts.flatMap(({ tube }) => [
+      h('rect', { x: tube.x, y: tube.y - halo, width: tube.width, height: halo, fill: `url(#${prefix}-halo)` }),
+      h('rect', { ...tube, fill: LIT_TUBE }),
+    ]),
   ];
 }

@@ -96,7 +96,7 @@ export function spec(lines: number, nextArrival: boolean): SignSpec<VestibuloFra
     credit: `panel electromagnético de vestíbulo de PAGE Ibérica, ${lines} líneas`,
     flipDots: flipDotLines({ lines, cells: CELLS, x: g.linesX, y: g.lineTops[0]!, lineGap: g.lineGap }),
     sweep: () => flipDotSweep(lines, CELLS),
-    lamps,
+    lamps: { tubes: lamps, panel: { ...g.panel, rx: 5 } },
     led: ledRow(g.led.x, g.led.y, g.led.width),
     dots: (frame, options) => characterDots(Array.from({ length: lines }, (_, i) => rowCells(frame.rows[i] ?? blankRow, options)).flat(), options),
     look: flipLook,

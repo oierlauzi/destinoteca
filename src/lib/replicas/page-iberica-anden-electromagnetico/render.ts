@@ -3,7 +3,7 @@ import type { Ticker } from '../../player/ticker';
 import { DOTS_TOP, MIN_GAP, PI_T100_M, PI_T100_M_WIDTH, PLATFORM_LED_WIDTH, ROW_HEIGHT, dotsInUnit, lineWidth } from '../page-iberica-electromagneticos/dimensions';
 import { flipDotLines, flipDotSweep } from '../page-iberica-electromagneticos/flip-dot-lines';
 import { characterDots, mountSign, renderSign, type MountedSign, type SignSpec } from '../page-iberica-electromagneticos/live';
-import { cercaniasRoundel, flipLook, HOUSING, LEGEND, ledRow, lineLamp, minLegend, PANEL, type FamilyOptions, type Lamp } from '../page-iberica-electromagneticos/parts';
+import { cercaniasRoundel, flipLook, HOUSING, LEGEND, ledRow, lineLamp, minLegend, PANEL, type FamilyOptions, type Lamp, type Panel } from '../page-iberica-electromagneticos/parts';
 import { CELLS, type AndenFrame, type AndenOptions } from './def';
 
 // Everything is in millimetres of the reference drawing (renfe-flipdot-re,
@@ -61,10 +61,12 @@ export function describe(frame: AndenFrame, options: FamilyOptions): string {
 /** The legend over the minutes: "Próxima Llegada" on most signs, "Próximo tren" on some (Cercedilla). */
 const nextLegend = (options: FamilyOptions): [string, string] => (options.nextLegend === 'tren' ? ['Próximo', 'tren'] : ['Próxima', 'Llegada']);
 
+/** The inner panel's outline, from `top` and `height` tall, with the sign's rounded corners. */
+export const panelArea = (top: number, height: number): Panel => ({ x: PANEL_X, y: top, width: PANEL_WIDTH, height, rx: 5 });
+
 /** The inner panel, from `top` and `height` tall, with the sign's rounded corners and black edge. */
 export function panelRect(top: number, height: number): VNode {
-  const corner = at(12.080421, 11.557226);
-  return h('rect', { x: corner.x, y: top, width: PANEL_WIDTH, height, rx: 5, fill: PANEL, stroke: '#000000', 'stroke-width': PANEL_EDGE * 2 });
+  return h('rect', { ...panelArea(top, height), fill: PANEL, stroke: '#000000', 'stroke-width': PANEL_EDGE * 2 });
 }
 
 /** A hairline between two rows of the panel, at `y` in sign coordinates. */
@@ -130,7 +132,7 @@ const spec: SignSpec<AndenFrame> = {
   credit: 'teleindicador electromagnético de andén de PAGE Ibérica',
   flipDots: flipDotLines({ lines: 1, cells: CELLS, x: ROW.x, y: ROW.y }),
   sweep: () => flipDotSweep(1, CELLS),
-  lamps: [signLamp()],
+  lamps: { tubes: [signLamp()], panel: panelArea(PANEL_TOP, PANEL_HEIGHT) },
   led,
   dots: (frame, options) => characterDots(lineCells(frame, options), options),
   look: flipLook,
