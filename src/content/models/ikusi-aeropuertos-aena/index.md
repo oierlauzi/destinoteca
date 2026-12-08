@@ -41,6 +41,9 @@ locations:
   - site: es/aeropuerto-de-asturias
     status: unknown
     note: Fotografiado en 2018.
+  - site: es/aeropuerto-de-a-coruna
+    status: unknown
+    note: Salidas y llegadas, fotografiados en 2022.
 variants:
   - id: valencia
     name: Valencia
@@ -295,6 +298,31 @@ photos:
     sourceUrl: https://www.rtpa.es/fotos//18/02/20180217142224_aeropuerto180217total.jpg
     source: RTPA
     license: rights-reserved-credited
+  - id: a-coruna-salidas-2022
+    src: ./a-coruna-salidas-2022.jpg
+    alt: >-
+      Un panel de salidas de diez filas, de marco negro, colgado ante una
+      cristalera sobre el rótulo de las puertas de embarque, con los
+      rótulos también en gallego.
+    caption: Aeropuerto de A Coruña, 2022. Panel de salidas.
+    date: '2022'
+    place: Aeropuerto de A Coruña
+    author: Richard Coxon
+    source: Enviada al archivo por su autor
+    license: rights-reserved-credited
+    permission: Su autor la envió para el archivo sin indicar licencia; se publica con su permiso.
+  - id: a-coruna-llegadas-2022
+    src: ./a-coruna-llegadas-2022.jpg
+    alt: >-
+      Un panel de llegadas de seis filas, de marco negro, colgado de un techo
+      sobre un muro de piedra, con los rótulos también en gallego.
+    caption: Aeropuerto de A Coruña, 2022. Panel de llegadas.
+    date: '2022'
+    place: Aeropuerto de A Coruña
+    author: Richard Coxon
+    source: Enviada al archivo por su autor
+    license: rights-reserved-credited
+    permission: Su autor la envió para el archivo sin indicar licencia; se publica con su permiso.
 cover: valencia
 references:
   - title: Iconos de Aena
@@ -310,7 +338,7 @@ Es un panel de salidas y llegadas de
 [cristal líquido](../../tecnologias/lcd/) de los aeropuertos de Aena, con
 el logotipo de [Ikusi](../../fabricantes/ikusi/) en el marco, abajo a la
 derecha. Se ha fotografiado en Valencia, Bilbao, Barcelona, Madrid-Barajas,
-Asturias y varios aeropuertos de Canarias, entre 2010 y 2023.
+Asturias, A Coruña y varios aeropuertos de Canarias, entre 2010 y 2023.
 
 ## Cómo es
 
@@ -330,16 +358,18 @@ cada fila tiene 51 caracteres.
 
 ### Variantes
 
-Se han fotografiado paneles de ocho, de diez y de doce filas. El marco es
+Se han fotografiado paneles de seis, de ocho, de diez y de doce filas. El marco es
 gris oscuro o de aluminio, como en Bilbao y Tenerife Norte; en los de
-aluminio, el símbolo del logotipo de Ikusi es verde. Uno, de un aeropuerto
-que no se conoce, tiene el marco negro y las esquinas redondeadas. El fondo
+aluminio, el símbolo del logotipo de Ikusi es verde. Los de A Coruña
+y uno de un aeropuerto que no se conoce tienen el marco negro y las esquinas
+redondeadas. El fondo
 de los cristales es verde oliva en Bilbao, Valencia, Barcelona y Madrid, y
 entre el ámbar y el gris en Canarias y en Asturias.
 
 La cabecera lleva, además del castellano y el inglés, el valenciano en
-Valencia, el catalán en Barcelona, el euskera en Bilbao y el alemán en
-Canarias; en Madrid y Asturias, solo castellano e inglés. El pictograma y
+Valencia, el catalán en Barcelona, el euskera en Bilbao y el gallego en
+A Coruña y el alemán en Canarias; en Madrid y Asturias, solo castellano e
+inglés. El pictograma y
 el título se imprimieron en tres tamaños. En Barcelona, tras el título, va
 «Terminal B» en grande.
 
@@ -358,14 +388,18 @@ parte de la fila cambia de un aeropuerto a otro:
 | Aeropuerto | Columnas |
 | --- | --- |
 | Valencia | Vuelo, destino, hora, embarque, mostrador, puerta, observaciones |
-| Bilbao y Asturias | Hora, destino, vuelo, mostrador, embarque, puerta, observaciones |
+| Bilbao, Asturias y A Coruña | Hora, destino, vuelo, mostrador, embarque, puerta, observaciones |
 | Canarias y Barcelona | Las mismas, con una puerta más corta y más sitio para las observaciones |
 | Madrid-Barajas T2 | Las mismas, con el vuelo más corto y los mostradores de tres cifras |
 
 Las observaciones aparecen, según la fotografía, en castellano, en inglés o,
-en Canarias, en alemán. En el panel de esquinas redondeadas, los mostradores
-se escriben con una *a* minúscula entre los dos números, el único carácter
-en minúscula que se ha visto.
+en Canarias, en alemán. En el panel de esquinas redondeadas y en el de
+salidas de A Coruña, los mostradores se escriben con una *a* minúscula entre
+los dos números, el único carácter en minúscula que se ha visto.
+
+El panel de llegadas de A Coruña lleva cinco columnas: hora, procedencia,
+vuelo, hora estimada y observaciones. Tanto en él como en el de salidas,
+algunas filas se dejan en blanco entre unos vuelos y otros.
 
 ## Dónde y cuándo
 
@@ -382,8 +416,8 @@ teleindicadores de cristal líquido; no se sabe si eran estos.
 - **Cuándo se instalaron, en qué otros aeropuertos los hubo y cuántos
   quedan.**
 - **En qué aeropuerto está el panel de esquinas redondeadas.**
-- **Cómo eran los paneles de llegadas fuera de Canarias.** No se han
-  fotografiado.
+- **Cómo eran los paneles de llegadas fuera de Canarias y de A Coruña.** No
+  se han fotografiado.
 - **Qué significa la letra sola que va delante de las observaciones.** Se ve
   en las llegadas fotografiadas en Canarias.
 
