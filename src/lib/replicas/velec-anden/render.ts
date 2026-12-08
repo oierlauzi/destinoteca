@@ -72,9 +72,6 @@ export function dotState(frame: VelecFrame, layout: VelecLayout): DotState {
   return [...time, ...destination, ...service].map((char) => velec5x7(char));
 }
 
-/** The colon between hours and minutes of the service layout: lit whenever a time is shown. */
-const colonState = (frame: VelecFrame): DotState => [[timeCells(frame.time ?? '').join('').trim() && !frame.idle?.trim() ? SERVICE.colon.dots.reduce((bits, row) => bits | (1 << row), 0) : 0]];
-
 // --- The face and the window ----------------------------------------------------------
 
 function face(prefix: string, lit: boolean): VNode[] {
@@ -142,6 +139,14 @@ function windowScene(layout: VelecLayout, prefix: string, platform: string, lit:
     // The «h» between the hours and the minutes, centred in the third column.
     const centre = x0 + LAYOUT.left + 2 * MODULE.step + MODULE.width / 2;
     legends.push(h('text', { x: num(centre), y: num(y0 + LAYOUT.h.baseline), 'font-size': num(LAYOUT.h.height / 0.74), fill: color, 'text-anchor': 'middle', textLength: 2.5, lengthAdjust: 'spacingAndGlyphs' }, ['h']));
+  } else {
+    // The colon: two squares of the lime vinyl, always there, centred in the third column.
+    const centre = x0 + LAYOUT.left + 2 * MODULE.step + MODULE.width / 2;
+    const firstRow = y0 + LAYOUT.timeTop + MODULE_INSET.y + 0.5;
+    const side = SERVICE.colon.side;
+    nodes.push(...SERVICE.colon.rows.map((row) =>
+      h('rect', { x: num(centre - side / 2), y: num(firstRow + row - side / 2), width: side, height: side, fill: LEGEND }),
+    ));
   }
   const destino = LAYOUT.destino;
   legends.push(legend('DESTINO', x0 + LAYOUT.legend.left - 0.4, y0 + destino.baseline - destino.cap, destino.width, color, destino.cap));
@@ -418,24 +423,14 @@ export function describe(frame: VelecFrame, layout: VelecLayout): string {
 
 export interface VelecSign {
   dots: DotMatrix<CylinderFlapLook>;
-  colon?: DotMatrix<CylinderFlapLook>;
   /** How many of the dots' modules take the white look: the service field, at the end. */
   white: number;
 }
 
 export function sign(layout: VelecLayout): VelecSign {
   const m = modules(layout);
-  // The colon stands where the third column's module would, centred in it.
-  const centre = LAYOUT.left + 2 * MODULE.step + MODULE.width / 2;
-  const colonModule = layout === 'servicio' ? windowAt(centre - SERVICE.colon.width / 2, LAYOUT.timeTop) : undefined;
   return {
     dots: matrix([...m.time, ...m.destination, ...m.service]),
-    colon: colonModule
-      ? new DotMatrix<CylinderFlapLook>({
-          modules: [colonModule], cols: 1, rows: 7, pitch: 1, skin: cylinderFlap(),
-          backing: (module) => [h('rect', { x: num(module.x - MODULE_INSET.x), y: num(module.y - MODULE_INSET.y), width: SERVICE.colon.width, height: MODULE.height, rx: 0.15, fill: '#242525' })],
-        })
-      : undefined,
     white: m.service.length,
   };
 }
@@ -485,7 +480,6 @@ export function renderToString(frame: VelecFrame, options: VelecOptions, layout:
     ...staticScene(layout, options, 'velec'),
     m.lime.render(lime, LIME_LOOK),
     ...(m.white ? [m.white.render(white, WHITE_LOOK)] : []),
-    ...(s.colon ? [s.colon.render(colonState(frame), LIME_LOOK)] : []),
     ...screenNodes(frame, layout, 'velec', options.crt),
   ]);
   svg.attrs.width = 1200;
@@ -524,7 +518,6 @@ export function mount(host: Element, initial: VelecOptions, env: { ticker: Ticke
   const [limeStart, whiteStart] = m.split(sweep.at(0));
   const lime = m.lime.mount(doc, limeStart, LIME_LOOK);
   const white = m.white?.mount(doc, whiteStart, WHITE_LOOK);
-  const colon = s.colon?.mount(doc, colonState(frame), LIME_LOOK);
   let slots: Record<string, SVGElement> = {};
   let screen: SVGElement | undefined;
   let element: SVGElement | undefined;
@@ -540,7 +533,6 @@ export function mount(host: Element, initial: VelecOptions, env: { ticker: Ticke
     element = toDom(root(describe(frame, layout), staticScene(layout, options, prefix, slots), slots), doc);
     element.append(lime.element);
     if (white) element.append(white.element);
-    if (colon) element.append(colon.element);
     screen = toDom(h('g', {}), doc);
     element.append(screen);
     element.setAttribute('width', '100%');
@@ -560,7 +552,6 @@ export function mount(host: Element, initial: VelecOptions, env: { ticker: Ticke
     if (options.animate) sweep.retarget(target);
     else sweep.jump(target);
     paint();
-    colon?.update(colonState(frame), LIME_LOOK);
     if (slots.title) slots.title.textContent = describe(frame, layout);
     drawScreen();
   };

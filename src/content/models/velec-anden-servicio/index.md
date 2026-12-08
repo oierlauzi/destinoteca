@@ -200,8 +200,10 @@ de la línea de Sintra está en su [familia](../../familias/suburbanos-de-lisboa
 ## Cómo es
 
 La ventana es la misma, pero dispuesta de otro modo. No tiene el rótulo
-«HORA» ni número de andén. La hora se escribe con dos puntos, en un módulo
-estrecho de una sola columna entre las horas y los minutos: «9:08». A la
+«HORA» ni número de andén. La hora se escribe con dos puntos, «9:08», que no
+son puntos electromagnéticos sino dos cuadrados de vinilo amarillo pegados
+en el fondo de la ventana, entre las horas y los minutos, sin módulo
+detrás. A la
 derecha de la hora, ocho módulos un poco más juntos que los demás, de puntos
 blancos, dicen el tipo de tren: «SUBURB» en los suburbanos, «IC» en un
 Intercidades. El rótulo «DESTINO», encima de los catorce módulos del

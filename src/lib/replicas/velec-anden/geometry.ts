@@ -61,13 +61,19 @@ const DESTINATION_RIGHT = LAYOUT.left + 13 * MODULE.step + MODULE.width;
 
 /**
  * The signs of the Azambuja line, with a field for the kind of train: the
- * same window without the «HORA» legend or the platform plate; a narrow
- * module with a colon between hours and minutes, and to the right of the
- * time eight modules set a little closer together (Moscavide, Google Maps).
+ * same window without the «HORA» legend or the platform plate; a colon of
+ * vinyl between hours and minutes, and to the right of the time eight
+ * modules set a little closer together (Moscavide, Google Maps).
  */
 export const SERVICE = {
-  /** The colon module: one column of cylinders, two of them in colour. */
-  colon: { width: 1.15, dots: [2, 5] },
+  /**
+   * The colon: two squares of the legends' vinyl, stuck on the window's back
+   * where the third column's module would be, centred in it; no module behind
+   * them. Their side, and the height of their centres counted in rows of dots
+   * from the centre of the time modules' top row (Moscavide; Vila Franca de
+   * Xira shows the same).
+   */
+  colon: { side: 1.65, rows: [1.4, 4.9] },
   /**
    * The eight modules of the field, a little closer together than the
    * destination's: they start 6.72 module steps from the first column and
