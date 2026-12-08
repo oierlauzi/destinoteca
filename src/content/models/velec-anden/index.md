@@ -55,8 +55,6 @@ locations:
   - site: pt/entrecampos
     status: in-service
     note: En los andenes 3 y 4, con un reloj de LED rojos entre los dos.
-  - site: pt/roma-areeiro
-    status: in-service
   - site: pt/benfica
     status: in-service
   - site: pt/santa-cruz-damaia
@@ -298,12 +296,12 @@ logotipo de SAGEM.
 
 Hay uno por andén en las estaciones de la línea de Sintra, desde Rossio
 hasta Sintra y Meleças, y en las de la línea de cintura entre Campolide y
-Roma-Areeiro; también en las de Fertagus de la orilla sur. En Rossio
+Entrecampos; también en las de Fertagus de la orilla sur. En Rossio
 cuelgan con un reloj de [Bodet](../bodet-reloj-lisboa/) debajo, de dos en
 dos de un [pórtico](../rossio-portico/) sobre dos andenes, o de uno
 en uno del brazo de [un poste](../rossio-poste/) en su cabecera. En
-Entrecampos, Roma-Areeiro y las estaciones de Fertagus los acompaña un
-reloj de cifras rojas.
+Entrecampos y las estaciones de Fertagus los acompaña un reloj de cifras
+rojas.
 
 La etiqueta de uno de Sintra dice SAGEM, en la dirección de Tourcoing que
 había sido la de Velec, modelo AL220660000A1, número de serie 52 y fecha de
