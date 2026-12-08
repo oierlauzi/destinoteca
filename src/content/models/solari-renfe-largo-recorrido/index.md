@@ -66,7 +66,7 @@ references:
     author: SantanderXesco
     publication: YouTube
     url: https://www.youtube.com/watch?v=nWuDrpYqH7s
-    note: Vídeo de los paneles en servicio, grabado en 2009.
+    note: Vídeo de los paneles en servicio, grabado en 2009, en el que las filas cambian una tras otra, de arriba abajo.
   - title: Chamartín en obras
     publication: Forotrenes
     url: https://www.forotrenes.com/foro/download/file.php?id=65603
@@ -91,6 +91,10 @@ En una fotografía de 1995 el marco es negro y las paletas del tren llevan el
 logotipo de cada producto en su color; en la de 2007 el marco es blanco. Al
 final de cada fila hay dos luces, que parpadean de forma alterna cuando el
 tren está en el andén o tiene la salida inminente.
+
+Cuando cambia lo que anuncian, las filas no giran todas a la vez: en el
+[vídeo de 2009](https://www.youtube.com/watch?v=nWuDrpYqH7s) cambian una
+tras otra, de arriba abajo.
 
 ## Qué muestra
 
