@@ -304,6 +304,57 @@ y [Crea Madrid Nuevo Norte](https://creamadridnuevonorte.com/app/uploads/2022/03
 
 ## Otros
 
+### Indicador de vía de ADIF en València-Nord
+
+Un indicador de vía de ADIF colgado bajo la marquesina de la estación, con el
+número de la vía a la izquierda, una franja verde en el borde y las columnas
+«Hora», «Tren», «Destino» y «Sector», rotuladas en castellano, valenciano e
+inglés. Está aquí porque los teleindicadores de ADIF se parecen mucho entre
+sí, pero los hacen varios fabricantes y hay varios modelos, y esta fotografía
+no deja ver ninguna placa del fabricante. Por eso no se añade a la ficha de los
+[carteles de andén de ADIF de MP Electronics](../catalogo/mp-electronics-adif-anden/).
+
+![Un indicador de vía de ADIF con el número 5 a la izquierda y varias filas de caracteres ámbar, colgado bajo una estructura metálica.](./pendientes/adif-valencia-norte-via-5.jpg)
+
+Fotografía: Benson, noviembre de 2026
+([propuesta en una incidencia](https://github.com/oierlauzi/destinoteca/issues/6)).
+CC BY-SA 4.0.
+
+**Falta:**
+
+- **Quién lo fabricó.** Lo diría una fotografía en la que se lea la placa, o
+  una fuente.
+- **Cómo distinguir los modelos de ADIF.** Cuando se sepa, esta fotografía
+  pasará a la ficha que le corresponda.
+- **Cuándo se instaló.**
+
+### Tableros de salidas de ADIF en València-Joaquín Sorolla
+
+Dos tableros de salidas de ADIF colgados juntos en el vestíbulo, con el título
+«Salidas / Eixides / Departures» sobre una franja verde y las columnas «Hora»,
+«Destino», «Tren», «Vía» y «Observaciones». Se parecen a los
+[tableros de ADIF de MP Electronics](../catalogo/mp-electronics-adif-teleindicador/),
+pero en la fotografía no se ve su pegatina, y los teleindicadores de esta
+estación no la llevan. Una [nota de prensa](https://www.railway-technology.com/contractors/signal/dsta/pressreleases/press2-97/)
+atribuye a [DSTA](#dsta) la información al viajero de la estación, con cuatro
+tableros de vestíbulo, pero nada confirma que sean estos. Por eso no se añaden
+a la ficha de MP Electronics.
+
+![Dos tableros de salidas de ADIF colgados uno al lado del otro bajo un techo de vigas blancas.](./pendientes/adif-valencia-joaquin-sorolla-salidas.jpg)
+
+Fotografía: Djordje Antic, 20 de noviembre de 2026
+([propuesta en una incidencia](https://github.com/oierlauzi/destinoteca/issues/8)).
+CC BY-SA 4.0.
+
+**Falta:**
+
+- **Quién los fabricó.** Lo diría una fotografía en la que se lea la placa.
+- **Confirmar si son los tableros de DSTA** de la nota de prensa, y qué
+  relación tienen con los de MP Electronics.
+- **Cómo distinguir los modelos de ADIF.** Cuando se sepa, o haya pruebas del
+  fabricante de los de Valencia, esta fotografía pasará a la ficha que le
+  corresponda.
+
 ### León
 
 *Trenes Hoy* (n.º 3) da noticia de teleindicadores electrónicos en la
