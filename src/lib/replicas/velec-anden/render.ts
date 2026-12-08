@@ -111,8 +111,7 @@ function face(prefix: string, lit: boolean): VNode[] {
   ];
 }
 
-function legend(text: string, x: number, top: number, width: number, color: string): VNode {
-  const cap = LAYOUT.legend.cap;
+function legend(text: string, x: number, top: number, width: number, color: string, cap: number = LAYOUT.legend.cap): VNode {
   return h(
     'text',
     { x: num(x), y: num(top + cap), 'font-size': num(cap / CAP), fill: color, textLength: num(width), lengthAdjust: 'spacingAndGlyphs' },
@@ -144,7 +143,8 @@ function windowScene(layout: VelecLayout, prefix: string, platform: string, lit:
     const centre = x0 + LAYOUT.left + 2 * MODULE.step + MODULE.width / 2;
     legends.push(h('text', { x: num(centre), y: num(y0 + LAYOUT.h.baseline), 'font-size': num(LAYOUT.h.height / 0.74), fill: color, 'text-anchor': 'middle', textLength: 2.5, lengthAdjust: 'spacingAndGlyphs' }, ['h']));
   }
-  legends.push(legend('DESTINO', x0 + LAYOUT.legend.left - 0.4, y0 + LAYOUT.legend.destinoTop, 22, color));
+  const destino = LAYOUT.destino;
+  legends.push(legend('DESTINO', x0 + LAYOUT.legend.left - 0.4, y0 + destino.baseline - destino.cap, destino.width, color, destino.cap));
   nodes.push(h('g', { 'font-family': FONT }, legends));
   if (layout === 'anden') nodes.push(...plate(platform, slots));
   return nodes;

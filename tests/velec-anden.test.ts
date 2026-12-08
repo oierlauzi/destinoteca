@@ -125,4 +125,9 @@ describe('the Velec platform sign', () => {
   it('leaves room between the platform plate and the destination row', () => {
     expect(LAYOUT.destinationTop - (LAYOUT.plate.top + LAYOUT.plate.height)).toBeGreaterThan(1);
   });
+
+  it('leaves room between «DESTINO» and the destination row', () => {
+    expect(LAYOUT.destinationTop - LAYOUT.destino.baseline).toBeGreaterThan(1.5);
+    expect(LAYOUT.destino.baseline - LAYOUT.destino.cap).toBeGreaterThan(LAYOUT.timeTop + MODULE.height);
+  });
 });

@@ -36,7 +36,12 @@ export const LAYOUT = {
   destinationTop: 27.8,
   destinationCells: 14,
   /** The printed legends, capital height and the left of their first letter. */
-  legend: { cap: 5.2, left: 5.4, horaTop: 4.6, destinoTop: 21.7 },
+  legend: { cap: 5.2, left: 5.4, horaTop: 4.6 },
+  /**
+   * «DESTINO», a little smaller than «HORA», its baseline over a margin
+   * above the destination row.
+   */
+  destino: { cap: 4.6, width: 19.5, baseline: 25.9 },
   /** A lower-case «h» between the hours and the minutes, centred in column 2. */
   h: { height: 3.8, baseline: 11.2 + 6.8 },
   /**
