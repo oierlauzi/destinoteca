@@ -336,3 +336,35 @@ language prefix). UI strings live in `src/i18n/es/` behind `t()`.
 | `npm run check` | Types, content schemas |
 | `npm run build` | The static site into `dist/` |
 | `npm run lint:dist` | No link in `dist/` escapes the base path |
+
+### Outdoor weather alongside a manually entered route
+
+The `madrid-weather` source provides outdoor temperature for central Madrid
+from Open-Meteo, plus a selected or manually entered route and Madrid's device clock.
+It is offered only to readers of `temperature`, so existing displays keep
+their source choices. `BoardSnapshot.weather` passes through `View` without
+source-specific fields; the Civia presenter consumes it and remains a pure
+renderer. `Call.connections` carries interchanges entered by the user or transcribed from the route map.
+
+Clock and weather each have independent live/manual controls. A manual clock
+anchors the shared station clock frozen; live time uses `Europe/Madrid`,
+including daylight-saving changes. Weather requests use a separate real clock
+for freshness validation, poll every 15 minutes, time out after 10 seconds,
+and are cancelled when the source stops. Missing or stale weather clears the
+temperature instead of displaying an old reading as current. Raw mode and
+legacy `hora`/`temperatura` URLs keep their fixed, manually entered values.
+
+The optional route simulation uses ordered Madrid lines from Renfe’s January
+2025 schematic, with current station and destination lookups restricted to
+the selected line. It includes the selected current station, follows either
+direction and stops at the selected destination. It is not a live operational
+feed or evidence of Civia allocation. Old URLs retain manual route mode.
+The Civia presenter takes the first three stops and the final stop when more
+than four remain, with a dashed route segment between the third and final rows, following
+the additional reference image supplied by contributor Djordje Antic.
+The reference image is not committed. No automatic journey timing is invented.
+
+The Civia lower header uses the Madrid line badge palette sampled from the
+January 2025 Renfe map; these are not calibrated LCD colours. The top strip
+remains red, following the contributor’s C-4a reference. Unknown line names
+retain the red fallback. C-5 and C-10 use the map’s dark lettering.

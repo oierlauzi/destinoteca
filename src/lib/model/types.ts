@@ -69,6 +69,8 @@ export interface Platform {
 }
 
 export interface Call {
+  /** Interchanges explicitly supplied by a source or user. */
+  connections?: ('metro' | 'commuter')[];
   place: Place;
   arrival?: EventTime;
   departure?: EventTime;
@@ -198,6 +200,8 @@ export interface Attribution {
 export interface BoardSnapshot {
   /** Leaves room for `journey` snapshots (on-board displays) later. */
   kind: 'board';
+  /** Outdoor air temperature, absent when unavailable. */
+  weather?: { temperatureC?: number; observedAt?: number };
   generatedAt: number;
   station?: Place;
   services: Service[];

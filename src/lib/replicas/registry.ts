@@ -1,3 +1,5 @@
+import { aesysVallecas } from './aesys-vallecas/def';
+import { civiaInterior } from './cercanias-civia-interior/def';
 import { REPLICA_IDS, type ReplicaId } from './ids';
 import { andenElectromagnetico } from './page-iberica-anden-electromagnetico/def';
 import { accesoAtocha } from './page-iberica-acceso-atocha/def';
@@ -36,6 +38,7 @@ import type { ReplicaDef } from './types';
  * and a line here.
  */
 const REGISTRY: Record<ReplicaId, ReplicaDef> = {
+  'aesys-vallecas': aesysVallecas,
   'page-iberica-anden-electromagnetico': andenElectromagnetico,
   'page-iberica-vestibulo-2-lineas': vestibulo2,
   'page-iberica-vestibulo-4-lineas': vestibulo4,
@@ -67,6 +70,7 @@ const REGISTRY: Record<ReplicaId, ReplicaDef> = {
   'mp-electronics-ave-madrid-barcelona-anden': mpElectronicsAveMadridBarcelonaAnden,
   'talgo-350-puerta': talgo350Puerta,
   'talgo-vii-puerta': talgoViiPuerta,
+  'cercanias-civia-interior': civiaInterior,
 };
 
 export function getReplica(id: string): ReplicaDef | undefined {
