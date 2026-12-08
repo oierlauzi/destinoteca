@@ -1,0 +1,9 @@
+name: Aeropuerto de A Coruña
+alsoKnownAs:
+  - Alvedro
+type: airport
+country: es
+region: ES-GA
+town: Culleredo
+codes:
+  iata: LCG
