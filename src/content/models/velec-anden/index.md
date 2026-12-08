@@ -236,6 +236,148 @@ photos:
     sourceUrl: https://maps.app.goo.gl/AcxPrYFAuzGvdm5C7
     source: Google Maps
     license: rights-reserved-credited
+  - id: sete-rios
+    src: ./sete-rios.jpg
+    alt: >-
+      Un indicador colgado de la marquesina de un andén, junto a un tren
+      parado y viajeros que caminan por el andén.
+    caption: Sete Rios.
+    place: Sete Rios
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/PyGDTy3yM9xVjA9V8
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: entrecampos
+    src: ./entrecampos.jpg
+    alt: >-
+      Dos indicadores colgados de la cubierta sobre un andén lleno de
+      viajeros, con una escalera mecánica en primer plano.
+    caption: Entrecampos.
+    place: Entrecampos
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/QGxvsh9fByP3KVRD9
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: benfica
+    src: ./benfica.jpg
+    alt: >-
+      Dos indicadores colgados de la marquesina curva, uno al borde de cada
+      andén, sobre las vías.
+    caption: Benfica.
+    place: Benfica
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/mJtYyxwCZnpFj2R8A
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: santa-cruz-damaia
+    src: ./santa-cruz-damaia.jpg
+    alt: >-
+      Un indicador colgado de la marquesina de un andén empedrado, con
+      viajeros al fondo.
+    caption: Santa Cruz-Damaia.
+    place: Santa Cruz-Damaia
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/iiA8CXiazw1LUdwy5
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: reboleira
+    src: ./reboleira.jpg
+    alt: >-
+      Un andén largo con un indicador colgado al fondo, bajo la marquesina, y
+      un tren en la vía de al lado.
+    caption: Reboleira.
+    place: Reboleira
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/U5vqzKuFfbqfR3f5A
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: amadora
+    src: ./amadora.jpg
+    alt: >-
+      Un indicador visto desde abajo, colgado de la estructura verde de una
+      marquesina.
+    caption: Amadora.
+    place: Amadora
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/iQn7Kh32VMq4sDTs6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: queluz-belas
+    src: ./queluz-belas.jpg
+    alt: >-
+      Un indicador colgado bajo una marquesina, con un tren parado detrás.
+    caption: Queluz-Belas.
+    place: Queluz-Belas
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/jHeZyBpgZDtpmppG6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: rio-de-mouro
+    src: ./rio-de-mouro.jpg
+    alt: >-
+      Un indicador colgado bajo una marquesina, visto de cerca, junto a la
+      placa del número de vía.
+    caption: Rio de Mouro.
+    place: Rio de Mouro
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/oEQW1wiwiqdD316QA
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: algueirao-mem-martins
+    src: ./algueirao-mem-martins.jpg
+    alt: >-
+      Un indicador colgado sobre un andén con viajeros, junto a un tren
+      parado.
+    caption: Algueirão-Mem Martins.
+    place: Algueirão-Mem Martins
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/B3RcxcLwLnhAiS639
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: portela-de-sintra
+    src: ./portela-de-sintra.jpg
+    alt: >-
+      Un indicador visto de cerca y desde abajo, colgado de la estructura de
+      una marquesina.
+    caption: Portela de Sintra.
+    place: Portela de Sintra
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/muQrg2EFiby1vExz6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: fogueteiro
+    src: ./fogueteiro.jpg
+    alt: >-
+      Un indicador colgado de una marquesina junto a un reloj de cifras rojas,
+      sobre un andén vacío.
+    caption: Fogueteiro, en la línea de Fertagus.
+    place: Fogueteiro
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/8SfxZeF75om8oo7R6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: foros-de-amora
+    src: ./foros-de-amora.jpg
+    alt: >-
+      Un indicador y un reloj de cifras rojas colgados de la marquesina de un
+      andén largo.
+    caption: Foros de Amora, en la línea de Fertagus.
+    place: Foros de Amora
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/L6Cy75qWtpgpfprs5
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: corroios
+    src: ./corroios.jpg
+    alt: >-
+      Un indicador y un reloj de cifras rojas colgados bajo una marquesina,
+      junto al letrero de la estación.
+    caption: Corroios, en la línea de Fertagus.
+    place: Corroios
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/TSapqjyca7uRAdmm6
+    source: Google Maps
+    license: rights-reserved-credited
 cover: sintra-andenes
 references:
   - title: SA VELEC

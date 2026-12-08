@@ -37,6 +37,8 @@ locations:
     status: in-service
   - site: pt/sacavem
     status: in-service
+  - site: pt/bobadela
+    status: in-service
   - site: pt/santa-iria
     status: in-service
     note: >-
@@ -95,6 +97,93 @@ photos:
     place: Lisboa-Oriente
     author: Usuario de Google Maps
     sourceUrl: https://maps.app.goo.gl/CAdLpbV3TNo1UtEA6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: oriente-anden
+    src: ./oriente-anden.jpg
+    alt: >-
+      Un indicador colgado de un poste bajo la cubierta de pilares
+      arborescentes de Oriente, sobre un andén vacío.
+    caption: Lisboa-Oriente, antes de su retirada.
+    place: Lisboa-Oriente
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/WjBxTWwBwcAopMbj6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: oriente-columna
+    src: ./oriente-columna.jpg
+    alt: >-
+      Dos indicadores colgados a los lados de una columna con un reloj de
+      agujas, bajo la cubierta de Oriente.
+    caption: Lisboa-Oriente, antes de su retirada.
+    place: Lisboa-Oriente
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/THrGAuZ37fsZdt5L6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: sacavem
+    src: ./sacavem.jpg
+    alt: >-
+      Un indicador colgado de la marquesina sobre un andén, con la estación y
+      una pasarela al fondo.
+    caption: Sacavém.
+    place: Sacavém
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/epmfXbbsKAwRk9UDA
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: bobadela
+    src: ./bobadela.jpg
+    alt: >-
+      Dos indicadores colgados espalda con espalda bajo una marquesina, vistos
+      entre sus pilares.
+    caption: Bobadela.
+    place: Bobadela
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/6wMv93SA3ESQ2hVS7
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: santa-iria
+    src: ./santa-iria.jpg
+    alt: >-
+      Dos indicadores sobre postes en cuello de cisne en los andenes, vistos
+      desde arriba y de lejos.
+    caption: Santa Iria, desde la pasarela.
+    place: Santa Iria
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/WWVgAWHq1yggKcZC6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: alverca
+    src: ./alverca.jpg
+    alt: >-
+      Un indicador visto desde abajo, con un papel pegado en la caja, sobre la
+      marquesina roja de CP.
+    caption: Alverca.
+    place: Alverca
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/hjbVNrWTjSAcfBJh6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: alhandra
+    src: ./alhandra.jpg
+    alt: >-
+      Un andén con un indicador sobre un poste, delante del edificio de la
+      estación.
+    caption: Alhandra.
+    place: Alhandra
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/HxoGy45SmFgAgkcx7
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: alhandra-poste
+    src: ./alhandra-poste.jpg
+    alt: >-
+      Un indicador encendido sobre un poste en cuello de cisne, al anochecer.
+    caption: Alhandra, al anochecer.
+    place: Alhandra
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/uA8UZN95KMfR7q5fA
     source: Google Maps
     license: rights-reserved-credited
 cover: moscavide
