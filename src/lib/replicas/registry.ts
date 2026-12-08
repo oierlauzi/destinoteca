@@ -28,6 +28,8 @@ import { talgo350Puerta } from './talgo-350-puerta/def';
 import { talgoViiPuerta } from './talgo-vii-puerta/def';
 import type { ReplicaDef } from './types';
 
+import { velecAndenDef, velecAndenServicioDef } from './velec-anden/def';
+import { bodetReloj } from './bodet-reloj/def';
 /**
  * Every replica the site can show. Only definitions are imported here; the
  * code that draws one is loaded when it is first needed.
@@ -67,6 +69,9 @@ const REGISTRY: Record<ReplicaId, ReplicaDef> = {
   'mp-electronics-ave-madrid-barcelona-anden': mpElectronicsAveMadridBarcelonaAnden,
   'talgo-350-puerta': talgo350Puerta,
   'talgo-vii-puerta': talgoViiPuerta,
+  'velec-anden': velecAndenDef,
+  'velec-anden-servicio': velecAndenServicioDef,
+  'bodet-reloj': bodetReloj,
 };
 
 export function getReplica(id: string): ReplicaDef | undefined {

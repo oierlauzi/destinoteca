@@ -370,7 +370,7 @@ describe('demo source', () => {
   });
 
   it('keeps the values of red= in old URLs, and falls back on one it does not know', () => {
-    expect(NETWORKS.map((network) => network.id)).toEqual(['commuter', 'long-distance', 'air', 'metro-bilbao', 'euskotren']);
+    expect(NETWORKS.map((network) => network.id)).toEqual(['commuter', 'long-distance', 'air', 'metro-bilbao', 'euskotren', 'lisboa-sintra', 'lisboa-azambuja']);
     expect(networkOf('nope')).toBe(networkOf('commuter'));
   });
 
@@ -461,5 +461,16 @@ describe('loading code from a redeployed site', () => {
 
   it('never reloads where it could not tell a second failure from a first', async () => {
     await expect(loadFresh('source:x', gone, {})).rejects.toThrow();
+  });
+});
+
+describe('the Lisbon demo networks', () => {
+  it('call at the stops of their real lines, in Portuguese time', () => {
+    const board = buildDemoBoard(networkOf('lisboa-sintra'), 3, Date.UTC(2026, 11, 7, 9));
+    expect(networkOf('lisboa-sintra').station.timeZone).toBe('Europe/Lisbon');
+    for (const service of board) {
+      expect(service.callsAfter?.[0]?.place.name).toBe('Campolide');
+      expect(service.here?.activity).toBe('origin');
+    }
   });
 });

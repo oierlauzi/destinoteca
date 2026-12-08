@@ -58,9 +58,27 @@ export interface ElementInput {
   panel?: PanelSpec;
 }
 
+/**
+ * A beam, arm, post or hanger the elements hang from: a tube of `width`
+ * drawn along its centre line through `points`, in steel unless `color` says
+ * otherwise.
+ */
+export interface Bar {
+  width: number;
+  points: [number, number][];
+  color?: string;
+}
+
 export interface InstallationInput {
   size: { width: number; height: number };
   background?: string;
+  /** What the elements hang from, drawn behind them. */
+  structure?: Bar[];
+  /**
+   * Whether the displays' lamps glow: one setting for all of them, which the
+   * page can switch. Off unless the entry says otherwise.
+   */
+  light?: boolean;
   elements: ElementInput[];
 }
 
@@ -99,5 +117,8 @@ export interface ResolvedInstallation {
   width: number;
   height: number;
   background?: string;
+  structure?: Bar[];
+  /** Whether the displays' lamps glow; only when one of them can draw its lamp. */
+  light?: boolean;
   members: Member[];
 }

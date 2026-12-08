@@ -1,11 +1,12 @@
 import { t } from '../../i18n';
-import { memberConfig } from '../installations/layout';
+import { memberConfig, withLight } from '../installations/layout';
 import { composeSvg } from '../installations/render';
 import type { ReplicaMember, ResolvedInstallation } from '../installations/types';
 import { decode, defaults, encode, type ParamSchema, type Values } from '../params';
 import { sourceSchema, type DataReader } from '../player/config';
 import { defineReplicaElement, REPLICA_TAG, type ReplicaElement } from '../player/element';
 import { SourceHub } from '../player/session';
+import { lightField } from '../replicas/light';
 import { getReplica } from '../replicas/registry';
 import { EXAMPLE_ROWS } from '../sources/manual/def';
 import { getSource, sourcesFor } from '../sources/registry';
@@ -22,15 +23,31 @@ import { sourceNotes } from './source-notes';
  * station, shared by every display hung there, each showing it as its own
  * replica would. Each display links to its entry of the archive.
  *
- * The settings that travel in the address are only the source's: how each
- * display looks is fixed by the installation, as it was on the wall.
+ * The settings that travel in the address are the source's and, where a
+ * display has a lamp, whether the lamps glow, all of them alike: how each
+ * display looks is otherwise fixed by the installation, as it was on the wall.
  */
 interface Mounted {
   hub: SourceHub;
   elements: Map<string, ReplicaElement>;
   setSource(source: string, config: Values): void;
+  setLight(light: boolean): void;
   toSVG(): string;
 }
+
+/** The installation's one appearance setting, when a display hung there has a lamp: off or on is the entry's. */
+const lightSchema = (installation: ResolvedInstallation): ParamSchema | undefined =>
+  installation.light === undefined ? undefined : { fields: [{ ...lightField(installation.light), help: 'player.installation.light.help' }] };
+
+const readLight = (installation: ResolvedInstallation, query: URLSearchParams): boolean => {
+  const schema = lightSchema(installation);
+  return schema ? decode(schema, query).light === true : false;
+};
+
+const writeLight = (installation: ResolvedInstallation, light: boolean, query: URLSearchParams): URLSearchParams => {
+  const schema = lightSchema(installation);
+  return schema ? encode(schema, { light }, query) : query;
+};
 
 const editors: FormContext['editors'] = { services: servicesEditor, drum: drumEditor };
 
@@ -54,7 +71,9 @@ function mountDisplays(root: HTMLElement, installation: ResolvedInstallation, ti
   defineReplicaElement();
   const hub = new SourceHub();
   const elements = new Map<string, ReplicaElement>();
-  const members = installation.members.filter((member): member is ReplicaMember => member.kind === 'replica');
+  let shown = installation;
+  const membersOf = (of: ResolvedInstallation): ReplicaMember[] => of.members.filter((member): member is ReplicaMember => member.kind === 'replica');
+  let members = membersOf(shown);
   // Until the page says otherwise, the first source that suits what hangs here.
   let source = sourcesFor(readerOf(installation).reads)[0]?.id ?? '';
   let sourceConfig: Values = {};
@@ -75,18 +94,28 @@ function mountDisplays(root: HTMLElement, installation: ResolvedInstallation, ti
   }
   document.addEventListener('visibilitychange', () => hub.setVisible(!document.hidden));
 
+  const configureAll = (): void => {
+    for (const member of members) {
+      const def = getReplica(member.replica);
+      const element = elements.get(member.id);
+      if (def && element) element.configure(memberConfig(def, member, source, sourceConfig));
+    }
+  };
+
   return {
     hub,
     elements,
     setSource(next: string, config: Values): void {
       source = next;
       sourceConfig = config;
-      for (const member of members) {
-        const def = getReplica(member.replica);
-        const element = elements.get(member.id);
-        if (def && element) element.configure(memberConfig(def, member, source, sourceConfig));
-      }
+      configureAll();
       void hub.setSource(getSource(source), sourceConfig);
+    },
+    setLight(light: boolean): void {
+      if (shown.light === undefined || shown.light === light) return;
+      shown = withLight(installation, light);
+      members = membersOf(shown);
+      configureAll();
     },
     toSVG(): string {
       const drawn = new Map<string, string>();
@@ -94,7 +123,7 @@ function mountDisplays(root: HTMLElement, installation: ResolvedInstallation, ti
         const svg = element.toSVG();
         if (svg) drawn.set(id, svg);
       }
-      return composeSvg(installation, drawn, title);
+      return composeSvg(shown, drawn, title);
     },
   };
 }
@@ -119,7 +148,9 @@ function writeSource(reader: DataReader, source: string, config: Values): URLSea
 export function mountInstallationEmbed(root: HTMLElement): void {
   const installation = JSON.parse(root.dataset.installation ?? '{}') as ResolvedInstallation;
   const mounted = mountDisplays(root, installation, root.dataset.title ?? '');
-  const { source, config } = readSource(readerOf(installation), new URLSearchParams(location.search));
+  const query = new URLSearchParams(location.search);
+  const { source, config } = readSource(readerOf(installation), query);
+  mounted.setLight(readLight(installation, query));
   mounted.setSource(source, config);
 }
 
@@ -134,13 +165,16 @@ export function mountInstallation(root: HTMLElement): void {
   const mounted = mountDisplays(root, installation, title);
   const query = new URLSearchParams(location.search);
   let { source, config } = readSource(reader, query);
+  let light = readLight(installation, query);
+  mounted.setLight(light);
+  const address = (): URLSearchParams => writeLight(installation, light, writeSource(reader, source, config));
   const remembered = new Map<string, Values>([[source, config]]);
   let touched = false;
 
   const schemaOf = (id: string): ParamSchema => sourceSchema(reader, getSource(id)!);
   const embedUrl = (): string => {
     const url = new URL(root.dataset.embed ?? '', location.href);
-    url.search = writeSource(reader, source, config).toString();
+    url.search = address().toString();
     return url.toString();
   };
   const embedCode = (): string =>
@@ -189,7 +223,7 @@ export function mountInstallation(root: HTMLElement): void {
       on: {
         click: async () => {
           const url = new URL(location.href);
-          url.search = writeSource(reader, source, config).toString();
+          url.search = address().toString();
           flash(await copyText(url.toString()));
         },
       },
@@ -202,7 +236,7 @@ export function mountInstallation(root: HTMLElement): void {
     mounted.setSource(source, config);
     embedText.value = embedCode();
     if (fromVisitor) touched = true;
-    if (touched) history.replaceState(null, '', `${location.pathname}?${writeSource(reader, source, config)}${location.hash}`);
+    if (touched) history.replaceState(null, '', `${location.pathname}?${address()}${location.hash}`);
   };
 
   // --- Data: one tab per source ------------------------------------------------
@@ -274,7 +308,20 @@ export function mountInstallation(root: HTMLElement): void {
 
   // Folded away, as on a replica's page, so that the entry is not buried under settings.
   const data = el('details', { class: 'appearance data' }, [el('summary', { text: t('player.tabs') }), tablist, panel]);
-  ui.replaceChildren(toolbar, embedBox, data);
+  const schema = lightSchema(installation);
+  const appearance = schema
+    ? el('details', { class: 'appearance' }, [
+        el('summary', { text: t('player.appearance') }),
+        renderForm(schema, { light }, (next) => {
+          light = next.light === true;
+          mounted.setLight(light);
+          embedText.value = embedCode();
+          touched = true;
+          history.replaceState(null, '', `${location.pathname}?${address()}${location.hash}`);
+        }).element,
+      ])
+    : null;
+  ui.replaceChildren(toolbar, embedBox, ...(appearance ? [appearance] : []), data);
   apply(false);
   void drawPanel();
 }
