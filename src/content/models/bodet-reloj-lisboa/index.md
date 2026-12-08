@@ -72,8 +72,8 @@ En Rossio cuelgan bajo los indicadores: centrado bajo
 los dos de cada [pórtico](../rossio-portico/) sobre los andenes, y
 desplazado bajo los que cuelgan de [un poste](../rossio-poste/) en la
 cabecera de los andenes. En otras estaciones
-de las mismas líneas los relojes son otros: de LED rojos en Entrecampos
-y las de Fertagus.
+de las mismas líneas los relojes son otros: de LED rojos en Entrecampos,
+Roma-Areeiro y las de Fertagus.
 
 ## Lo que no se sabe
 

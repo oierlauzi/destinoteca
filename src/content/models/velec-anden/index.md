@@ -55,6 +55,11 @@ locations:
   - site: pt/entrecampos
     status: in-service
     note: En los andenes 3 y 4, con un reloj de LED rojos entre los dos.
+  - site: pt/roma-areeiro
+    status: in-service
+    note: >-
+      Con «PARTIDA» en lugar de «HORA», pantalla en color y un reloj de LED
+      rojos encima.
   - site: pt/benfica
     status: in-service
   - site: pt/santa-cruz-damaia
@@ -258,6 +263,28 @@ photos:
     sourceUrl: https://maps.app.goo.gl/QGxvsh9fByP3KVRD9
     source: Google Maps
     license: rights-reserved-credited
+  - id: roma-areeiro-noche
+    src: ./roma-areeiro-noche.jpg
+    alt: >-
+      Un indicador colgado de un poste bajo la marquesina, con un reloj de
+      cifras rojas encima, sobre un andén vacío de noche.
+    caption: Roma-Areeiro, de noche.
+    place: Roma-Areeiro
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/wm6fsSyKynVSy5Za6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: roma-areeiro-tren
+    src: ./roma-areeiro-tren.jpg
+    alt: >-
+      El mismo indicador y su reloj de cifras rojas, de noche, con un tren
+      parado junto al andén.
+    caption: Roma-Areeiro, con un tren en el andén.
+    place: Roma-Areeiro
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/b5N2JJVqeQodgycu8
+    source: Google Maps
+    license: rights-reserved-credited
   - id: benfica
     src: ./benfica.jpg
     alt: >-
@@ -434,16 +461,21 @@ Rossio, el rótulo «VÉLEC» impreso en la caja, con el acento alargado sobre
 las letras; en los de Sintra y de Meleças, una plaquita negra con el
 logotipo de SAGEM.
 
+Los de Roma-Areeiro son distintos. El rótulo de arriba dice «PARTIDA» en
+lugar de «HORA», y la pantalla es en color: una franja azul arriba, que
+empieza por «DESTINO», las paradas debajo y otra franja de color abajo. En
+lo alto de la caja llevan un logotipo pequeño, que parece el de REFER.
+
 ## Dónde y cuándo
 
 Hay uno por andén en las estaciones de la línea de Sintra, desde Rossio
 hasta Sintra y Meleças, y en las de la línea de cintura entre Campolide y
-Entrecampos; también en las de Fertagus de la orilla sur. En Rossio
+Roma-Areeiro; también en las de Fertagus de la orilla sur. En Rossio
 cuelgan con un reloj de [Bodet](../bodet-reloj-lisboa/) debajo, de dos en
 dos de un [pórtico](../rossio-portico/) sobre dos andenes, o de uno
 en uno del brazo de [un poste](../rossio-poste/) en su cabecera. En
-Entrecampos y las estaciones de Fertagus los acompaña un reloj de cifras
-rojas.
+Entrecampos, Roma-Areeiro y las estaciones de Fertagus los acompaña un
+reloj de cifras rojas.
 
 La etiqueta de uno de Sintra dice SAGEM, en la dirección de Tourcoing que
 había sido la de Velec, modelo AL220660000A1, número de serie 52 y fecha de
@@ -454,6 +486,7 @@ fabricación «0999»: septiembre de 1999.
 - **Cuándo se instalaron.** La única fecha es la de esa etiqueta.
 - **Qué unidades hizo Velec y cuáles SAGEM**, y si las de Rossio son
   anteriores.
+- **Quién hizo los de Roma-Areeiro**, y si son posteriores a los demás.
 - **Cómo se elige el aviso de «próximo servicio»**: cuánto antes de la
   salida pasa la pantalla a anunciar el tren.
 - **Cómo cambian los módulos**: en qué orden y a qué ritmo giran los
