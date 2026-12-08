@@ -286,6 +286,7 @@ export class ReplicaSession {
     const view: View = {
       now,
       timeZone: snapshot?.station?.timeZone ?? DEFAULT_TIME_ZONE,
+      ...(snapshot?.weather ? { weather: snapshot.weather } : {}),
       station: snapshot?.station,
       services,
       total: all.length,

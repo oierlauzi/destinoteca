@@ -11,7 +11,7 @@ import type { Lookup, ParamSchema, Values } from '../params';
  * a source serving a display that reads part of what it knows asks only for
  * the part that display can use.
  */
-export type DataKind = 'services' | 'time';
+export type DataKind = 'services' | 'time' | 'temperature';
 
 /** Whether what one side offers and the other reads meet at all. */
 export const sharesData = (a: readonly DataKind[], b: readonly DataKind[]): boolean => a.some((kind) => b.includes(kind));
