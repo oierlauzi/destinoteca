@@ -15,8 +15,12 @@ manufacturers:
   - ref: bodet
     role: manufacturer
 operators:
+  - ref: refer
+    role: owner
+    to: 2015
   - ref: infraestruturas-de-portugal
     role: owner
+    from: 2015
 families:
   - suburbanos-de-lisboa
 countries:

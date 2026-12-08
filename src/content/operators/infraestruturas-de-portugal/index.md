@@ -2,7 +2,6 @@
 name: Infraestruturas de Portugal
 alsoKnownAs:
   - IP
-  - REFER
 summary: >-
   Empresa pública que gestiona las carreteras y la red ferroviaria de
   Portugal, con sus estaciones. Nació en 2015 de la fusión de REFER, la
@@ -15,7 +14,7 @@ website: https://www.infraestruturasdeportugal.pt/
 
 Infraestruturas de Portugal (IP) gestiona la red ferroviaria portuguesa y
 sus estaciones, y también la red de carreteras. Existe desde el 1 de junio
-de 2015, cuando REFER, que gestionaba la red ferroviaria, absorbió a
+de 2015, cuando [REFER](../refer/), que gestionaba la red ferroviaria, absorbió a
 Estradas de Portugal y tomó el nombre nuevo (Decreto-Ley 91/2015).
 
 Por eso los avisos que hoy cuelgan de los equipos de las estaciones, como el

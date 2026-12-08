@@ -6,8 +6,12 @@ summary: >-
   debajo.
 kind: installation
 operators:
+  - ref: refer
+    role: owner
+    to: 2015
   - ref: infraestruturas-de-portugal
     role: owner
+    from: 2015
 status: in-service
 locations:
   - site: pt/lisboa-rossio

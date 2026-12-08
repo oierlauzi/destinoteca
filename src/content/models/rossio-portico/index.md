@@ -5,8 +5,12 @@ summary: >-
   un par de andenes de Rossio, con un reloj de Bodet centrado debajo.
 kind: installation
 operators:
+  - ref: refer
+    role: owner
+    to: 2015
   - ref: infraestruturas-de-portugal
     role: owner
+    from: 2015
 status: in-service
 locations:
   - site: pt/lisboa-rossio
