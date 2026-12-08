@@ -395,6 +395,49 @@ sabe la estación ni el contenido de sus fotografías.
 - **Más fotografías, de cerca y de frente.**
 - **Si los discos son electromagnéticos.**
 
+### Paneles de LED del metro de Barcelona (TMB)
+
+Paneles apaisados de matriz de puntos verde amarillento, colgados del techo en
+los andenes y vestíbulos del metro de Barcelona, con la caja metálica y el
+marco de cristal oscuro. En las fotografías de avisos de huelga y de
+prevención sanitaria llevan texto en catalán; en una de ellas, tomada en un
+andén, uno muestra el tiempo que falta para el próximo tren y su sentido. En
+dos de las fotografías (la de TMB de la huelga de junio y el fotograma de
+Betevé) se ve en la esquina inferior izquierda de la caja una placa pequeña
+que parece decir «Line». Es una lectura a baja resolución: no se sabe aún qué
+empresa es, ni si todos los paneles son del mismo fabricante o modelo.
+
+Fotografías:
+
+- RTVE, [primera](https://img.rtve.es/n/1353420/?w=1600) y
+  [segunda](https://img.rtve.es/n/1345860/?w=1600), dos avisos de huelga y paros; en
+  la segunda se lee «Hospital Clínic» al borde.
+- Wikipedia, [Metropasseigdegracial4b.jpg](https://es.wikipedia.org/wiki/Archivo:Metropasseigdegracial4b.jpg),
+  que por el nombre sería de Passeig de Gràcia. No se ha comprobado autor ni
+  licencia.
+- TMB, [noticias](https://pro.static.noticies.tmb.cat/s3fs-public/styles/news_preview/public/20160621_070510_resized.jpg?itok=vAqQ0MYg),
+  con la placa «Line» a la vista; y otras dos, una con
+  [consejos de higiene](https://pro.static.noticies.tmb.cat/s3fs-public/styles/news_preview/public/inp-salut-consells-rentar-mans-metrobcn_opt.jpg?itok=0IH6LCGq)
+  y otra con
+  [un aviso de huelga](https://pro.static.noticies.tmb.cat/s3fs-public/styles/news_preview/public/inp-tarda.jpg?itok=7cqeHsXD).
+- Betevé, fotograma de
+  [«TMB, frecuencia de paso del metro de Barcelona»](https://beteve.cat/mobilitat/tmb-frequencia-pas-metro-barcelona/),
+  [miniatura](https://cdnapisec.kaltura.com/html5/html5lib/v2.104/modules/KalturaSupport/thumbnail.php/p/2346171/uiconf_id/42600891/entry_id/1_z86s4zwg/height/480?&flashvars[parentDomain]=https%3A%2F%2Fbeteve.cat%2Fmobilitat%2Ftmb-frequencia-pas-metro-barcelona%2F),
+  con la placa «Line» y el indicador del próximo tren.
+
+**Falta:**
+
+- **El fabricante.** «Line» es una pista, no una confirmación: haría falta una
+  fotografía en la que se lea la placa, o una fuente.
+- **Las estaciones y las fechas** de cada fotografía, salvo la que sugiere
+  su nombre.
+- **Cuántos modelos hay.** Las cajas no son todas iguales, y el indicador de
+  próximo tren parece de otro tipo que los paneles de avisos.
+- **Cuándo se instalaron y si siguen en servicio.**
+- **Los autores de las fotografías, sus fechas y sus derechos.** Hasta tenerlos
+  no se incluyen en el archivo.
+- **Más fotografías, de cerca y de frente.**
+
 ### Indicador de paletas de Nürnberg Nordbahnhof (Alemania)
 
 En la antigua estación del norte de Núremberg hay, desde 2019, una obra de
