@@ -1,0 +1,9 @@
+name: Getafe Centro
+alsoKnownAs:
+  - Getafe Central
+type: station
+country: es
+region: ES-MD
+town: Getafe
+codes:
+  adif: "37002"

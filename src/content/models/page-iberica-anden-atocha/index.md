@@ -1,9 +1,10 @@
 ---
-name: Teleindicador electromagnético de andén de PAGE Ibérica, Atocha Cercanías
+name: Teleindicador electromagnético de andén de PAGE Ibérica, caja gris con panel LED
 summary: >-
-  El cartel que cuelga sobre cada andén de Atocha Cercanías: destino y
-  minutos en una línea flip-dot iluminada por LED y, debajo, un panel LED
-  bicolor de dos líneas con las paradas del tren. Caja gris.
+  Un cartel de andén de Cercanías Madrid, en Atocha Cercanías y Getafe
+  Centro: destino y minutos en una línea flip-dot iluminada por LED y,
+  debajo, un panel LED bicolor de dos líneas con las paradas del tren. Caja
+  gris.
 kind: platform-indicator
 technologies:
   - flip-dot
@@ -21,7 +22,6 @@ operators:
     role: operator
 families:
   - page-iberica-electromagneticos-cercanias-madrid
-  - page-iberica-electromagneticos-atocha-cercanias
 countries:
   - es
 status: in-service
@@ -29,6 +29,9 @@ locations:
   - site: es/madrid-atocha-cercanias
     status: in-service
     note: Sobre los andenes, colgados de pórticos de dos en dos con un reloj entre ellos.
+  - site: es/getafe-centro
+    status: in-service
+    note: En los andenes, sobre pies, de dos en dos con un reloj entre ellos.
 photos:
   - id: atocha-via-4
     src: ./atocha-via-4.jpg
@@ -63,6 +66,28 @@ photos:
     sourceUrl: https://static.telemadrid.es/clip/c48fbfc0-18d2-4e5c-b5cd-fa53c487cc2a_16-9-aspect-ratio_850w_0.webp
     source: Telemadrid
     license: rights-reserved-credited
+  - id: getafe-vias-1-2
+    src: ./getafe-vias-1-2.jpg
+    alt: >-
+      Dos carteles de caja gris con un reloj entre ellos, sobre un pie
+      metálico en un andén subterráneo; el de la izquierda, apagado.
+    caption: Getafe Centro, vías 1 y 2.
+    place: Getafe Centro
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/XFEEUQMP4wac9Wqw6
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: getafe-via-2
+    src: ./getafe-via-2.jpg
+    alt: >-
+      Un cartel de caja gris sobre un pie metálico, junto a un reloj, en un
+      andén subterráneo de columnas rojas, con el panel LED en rojo.
+    caption: Getafe Centro, vía 2.
+    place: Getafe Centro
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/WkaaceeY7TcYMtiR6
+    source: Google Maps
+    license: rights-reserved-credited
 cover: atocha-via-4
 replica:
   id: page-iberica-anden-atocha
@@ -75,11 +100,11 @@ replica:
 stage: stub
 ---
 
-Es el cartel de andén de Atocha Cercanías, de
-[PAGE Ibérica](../../fabricantes/page-iberica/): una línea flip-dot
-iluminada por LED y, debajo, un panel LED. Sigue en servicio. Lo que comparte
-con los demás carteles de la estación se cuenta en su
-[familia](../../familias/page-iberica-electromagneticos-atocha-cercanias/).
+Es un cartel de andén de
+[PAGE Ibérica](../../fabricantes/page-iberica/) para
+[Cercanías Madrid](../../familias/page-iberica-electromagneticos-cercanias-madrid/):
+una línea flip-dot iluminada por LED y, debajo, un panel LED. Se ha visto en
+Atocha Cercanías y en Getafe Centro, y sigue en servicio.
 
 ## Cómo es
 
@@ -88,8 +113,8 @@ Tiene dos pantallas en una caja gris:
 - **Una línea flip-dot** iluminada por LED, como la del
   [cartel de Alcalá de Henares](../page-iberica-anden-continuo/), pero con
   la
-  [tipografía de trazo fino](../../familias/page-iberica-electromagneticos-atocha-cercanias/#la-tipografía-de-las-líneas-flip-dot)
-  de los carteles de la estación.
+  [tipografía de trazo fino](../../familias/page-iberica-electromagneticos-cercanias-madrid/#la-tipografía-de-trazo-fino)
+  de los carteles de caja gris.
 - **Un panel LED** integrado debajo, de LED bicolores, rojos y verdes; en
   casi todas las fotografías aparece en ámbar. Tiene 28 filas: dos líneas
   de texto de 12 puntos de alto con 4 filas entre ellas. En las fotografías
@@ -105,13 +130,17 @@ anuncia la segunda, y la segunda recorre las paradas.
 
 ## Dónde y cuándo
 
-Cuelga de pórticos sobre los andenes, de dos en dos y con un reloj entre
-ellos. Sustituyó a los
+En Atocha Cercanías cuelga de pórticos sobre los andenes, de dos en dos y
+con un reloj entre ellos. Allí sustituyó a los
 [carteles de cristal líquido de Ikusi](../ikusi-anden-atocha/), que en una
 fotografía publicada en abril de 1997 seguían sobre los andenes.
+
+En Getafe Centro se ha fotografiado sobre pies en los andenes, también de dos
+en dos con un reloj entre ellos.
 
 ## Lo que no se sabe
 
 - **Cuándo se instalaron.**
+- **En qué otras estaciones hay.**
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).

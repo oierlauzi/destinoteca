@@ -16,8 +16,7 @@ uno de los núcleos de Cercanías de [Renfe](../renfe/).
 
 Desde 1994 sus estaciones recibieron los
 [teleindicadores electromagnéticos de PAGE Ibérica](../../familias/page-iberica-electromagneticos-cercanias-madrid/),
-que anunciaban el próximo tren y los minutos que faltaban para su llegada;
-Atocha Cercanías tiene los [suyos propios](../../familias/page-iberica-electromagneticos-atocha-cercanias/).
+que anunciaban el próximo tren y los minutos que faltaban para su llegada.
 
 Antes, los andenes de Atocha Cercanías tenían
 [teleindicadores de cristal líquido de Ikusi](../../catalogo/ikusi-anden-atocha/).

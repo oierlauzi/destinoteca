@@ -20,7 +20,6 @@ operators:
     role: operator
 families:
   - page-iberica-electromagneticos-cercanias-madrid
-  - page-iberica-electromagneticos-atocha-cercanias
 countries:
   - es
 status: in-service
@@ -59,9 +58,8 @@ stage: stub
 Es el panel de la pasarela que cruza sobre las vías de Atocha Cercanías, de
 [PAGE Ibérica](../../fabricantes/page-iberica/): dos pantallas flip-dot
 iluminadas por LED con los próximos trenes de toda la estación. Sigue en
-servicio. Lo que comparte con los demás carteles de la estación se cuenta
-en su
-[familia](../../familias/page-iberica-electromagneticos-atocha-cercanias/).
+servicio. Es uno de los carteles de caja gris de la
+[familia de Cercanías Madrid](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-caja-gris).
 
 ## Cómo es
 
@@ -71,7 +69,7 @@ metálica gris. Cada una tiene sus rótulos impresos, «Vía», «Destino» y
 las dos corre una sola fila roja de LED, de siete puntos de alto.
 
 La tipografía es la de los demás
-[carteles de la estación](../../familias/page-iberica-electromagneticos-atocha-cercanias/#la-tipografía-de-las-líneas-flip-dot);
+[carteles de caja gris](../../familias/page-iberica-electromagneticos-cercanias-madrid/#la-tipografía-de-trazo-fino);
 aquí «min» va pegado a la cifra.
 
 ## Qué muestra

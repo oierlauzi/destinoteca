@@ -21,7 +21,6 @@ operators:
     role: operator
 families:
   - page-iberica-electromagneticos-cercanias-madrid
-  - page-iberica-electromagneticos-atocha-cercanias
 countries:
   - es
 status: in-service
@@ -56,16 +55,15 @@ stage: stub
 Es el cartel de la entrada de cada andén de Atocha Cercanías, de
 [PAGE Ibérica](../../fabricantes/page-iberica/), cuya placa lleva bajo la
 pantalla: una línea flip-dot iluminada por LED y una fila de LED roja. Sigue
-en servicio. Lo que comparte con los demás carteles de la estación se cuenta
-en su
-[familia](../../familias/page-iberica-electromagneticos-atocha-cercanias/).
+en servicio. Es uno de los carteles de caja gris de la
+[familia de Cercanías Madrid](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-caja-gris).
 
 ## Cómo es
 
 Su línea flip-dot es una matriz continua iluminada por LED, como la del
 [cartel de Alcalá de Henares](../page-iberica-anden-continuo/), pero escribe
 con otra tipografía, de trazo fino: la misma que el
-[teleindicador de andén](../page-iberica-anden-atocha/) de la estación. La
+[teleindicador de andén](../page-iberica-anden-atocha/) de caja gris. La
 fila de LED roja va aparte, en su propia franja de la caja gris, y no
 integrada bajo la línea flip-dot.
 

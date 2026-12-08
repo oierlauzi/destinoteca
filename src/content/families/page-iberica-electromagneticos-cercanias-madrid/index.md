@@ -9,6 +9,7 @@ manufacturers:
 cover: page-iberica-anden-electromagnetico
 aliases:
   - page-iberica-electromagneticos
+  - page-iberica-electromagneticos-atocha-cercanias
 references:
   - title: renfe-flipdot-re. Ingeniería inversa de un teleindicador PAGE Ibérica PI-T100-M
     author: Oier Lauzirika Zarrabeitia
@@ -59,11 +60,8 @@ mueve. Se han visto en servicio estos montajes:
 - **Paneles de vestíbulo**, con líneas de 20 caracteres, una por tren: el de
   [dos líneas](../../catalogo/page-iberica-vestibulo-2-lineas/) y el de
   [cuatro líneas](../../catalogo/page-iberica-vestibulo-4-lineas/).
-- **Los carteles de Atocha Cercanías**, de caja gris y con la placa de PAGE
-  bajo la pantalla, que se cuentan en su
-  [propia familia](../../familias/page-iberica-electromagneticos-atocha-cercanias/).
-  El antiguo panel de su vestíbulo está
-  [por documentar](../../pendientes/#panel-del-vestíbulo-de-atocha-cercanías).
+- **Los carteles de caja gris**, con matrices flip-dot continuas, que se
+  cuentan [más abajo](#los-carteles-de-caja-gris).
 
 De un cartel de andén se ha recuperado una línea flip-dot, que el proyecto
 [renfe-flipdot-re](https://github.com/oierlauzi/renfe-flipdot-re) ha abierto
@@ -71,6 +69,54 @@ y documentado. En ella, cada carácter es un módulo independiente de 5 puntos
 de ancho por 7 de alto, de «placa móvil», como llama su etiqueta a la
 tecnología; la misma etiqueta los da como módulos de 100 mm. La línea no
 tiene luz propia: un tubo fluorescente debajo la alumbra de noche.
+
+## Los carteles de caja gris
+
+Algunos carteles de la red son distintos de los demás. Comparten:
+
+- **Una caja gris**, en lugar de la negra, con la placa de PAGE bajo la
+  pantalla.
+- **Líneas flip-dot continuas iluminadas por LED**, como la del
+  [cartel de Alcalá de Henares](../../catalogo/page-iberica-anden-continuo/),
+  en lugar de módulos separados para cada carácter.
+- **Una tipografía de trazo fino**, la misma en todos.
+
+Se conocen tres en servicio y uno ya retirado:
+
+- El [teleindicador de andén](../../catalogo/page-iberica-anden-atocha/) con
+  un panel LED bicolor de dos líneas debajo, que se ha visto en los andenes
+  de Atocha Cercanías y de Getafe Centro, de dos en dos con un reloj entre
+  ellos.
+- El de [acceso a andén](../../catalogo/page-iberica-acceso-anden-atocha/),
+  a la entrada de los andenes de Atocha Cercanías, con la hora de salida y
+  una fila de LED roja.
+- El [panel de la pasarela](../../catalogo/page-iberica-pasarela-atocha/) de
+  Atocha Cercanías, con dos pantallas de cinco líneas para toda la estación.
+- El antiguo panel del vestíbulo de Atocha Cercanías, con columnas para
+  Cercanías y para Largo Recorrido y Regionales, que todavía no tiene ficha:
+  está
+  [por documentar](../../pendientes/#panel-del-vestíbulo-de-atocha-cercanías).
+
+En Atocha Cercanías sustituyeron a otros equipos: en los andenes, a los
+[carteles de cristal líquido de Ikusi](../../catalogo/ikusi-anden-atocha/),
+fotografiados en servicio entre 1989 y 1997; en el vestíbulo, a un
+[tablero de Ikusi](../../pendientes/#tablero-del-vestíbulo-de-atocha-cercanías),
+y en la pasarela, a un
+[panel de varias líneas](../../pendientes/#panel-de-la-pasarela-de-atocha-cercanías)
+que todavía está por documentar. No se sabe cuándo: en una fotografía
+publicada en abril de 1997, los andenes tenían todavía los carteles de Ikusi.
+
+### La tipografía de trazo fino
+
+Los trazos son de un punto, y la mayoría de las mayúsculas tienen 5 de ancho,
+la I tres y la L y la E cuatro, con una columna en blanco entre letras. Para
+«min» hay minúsculas que empiezan en la tercera fila, a la altura del punto de
+arriba de los dos puntos. La O y el 0 son iguales.
+
+Se han leído punto por punto en las fotografías las letras A, C, E, I, L, N,
+O, P, R, S y V, los dígitos 0, 3, 4, 5 y 7, el punto, el guion, los dos
+puntos y la m, la i y la n; en fotografías de menos resolución, la D, la G,
+la J, la M, la T, la U y la barra. Las demás no se han visto.
 
 ## Quién los hizo
 
@@ -120,7 +166,8 @@ suministradores eran otros: AEG-Matra en Málaga y Valencia, Electrans en
 Barcelona e Ikusi en Bilbao.
 
 A noviembre de 2026, los únicos que se sabe que siguen en servicio son los
-carteles de andén de Méndez Álvaro y los de caja gris de Atocha Cercanías.
+carteles de andén de Méndez Álvaro y los de caja gris de Atocha Cercanías y
+Getafe Centro.
 
 ## Curiosidades
 
