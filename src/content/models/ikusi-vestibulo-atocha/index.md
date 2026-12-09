@@ -55,7 +55,7 @@ photos:
     caption: Atocha Cercanías, detrás de uno de sus informadores. Publicada en 1996.
     date: '1996-12'
     place: Atocha Cercanías
-    author: Vía Libre
+    author: Luna
     source: Revista Vía Libre, diciembre de 1996
     license: rights-reserved-credited
 cover: via-libre-1995
