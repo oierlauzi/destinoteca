@@ -134,6 +134,29 @@ export const catalog: Record<string, string> = {
   'catalog.photo.takedown':
     'Las fotografías pertenecen a sus autores. Las que no tienen licencia libre se reproducen con crédito, con fines de documentación y preservación. Si eres autor de alguna y quieres que se retire o que se corrija el crédito, abre una incidencia y se hará de inmediato.',
   'catalog.photo.takedownLink': 'Abrir una incidencia',
+  'catalog.photo.contributedBy': 'aportada por',
+
+  // Credits
+  'catalog.credits.title': 'Colaboradores',
+  'catalog.credits.lead': 'Han ayudado a documentar esta ficha:',
+  'catalog.credits.leadFamily': 'Han ayudado a escribir lo que cuenta esta familia:',
+  'catalog.credit.information': 'información',
+  'catalog.credit.photos': 'fotografías',
+  'catalog.credit.sources': 'fuentes',
+  'catalog.credit.text': 'texto',
+  'catalog.credit.replica': 'réplica',
+  'catalog.credit.corrections': 'correcciones',
+  'catalog.people.title': 'Colaboradores',
+  'catalog.people.lead':
+    'Las personas que han ayudado a documentar el archivo con fotografías, datos, fuentes, correcciones y réplicas. Cada ficha dice quién ha colaborado en ella. Gracias a todas.',
+  'catalog.people.join': 'Cualquiera puede sumarse:',
+  'catalog.people.joinLink': 'cómo contribuir',
+  'catalog.people.empty': 'Todavía no hay colaboradores.',
+  'catalog.people.family': 'familia',
+  'catalog.people.also': 'Además',
+  'catalog.people.github': 'GitHub',
+  'catalog.people.listing':
+    'Cada persona figura con el nombre o el alias que ha elegido, y solo con los enlaces que ha dado. Si colaboras y prefieres no aparecer, o aparecer de otra manera, dilo al aportar o escribe al mantenedor.',
 
   // Taxonomy pages
   'catalog.manufacturers.title': 'Fabricantes',
@@ -170,4 +193,5 @@ export const catalog: Record<string, string> = {
   'catalog.about.title': 'Acerca de destinoteca',
   'catalog.contribute.title': 'Cómo contribuir',
   'catalog.backlog.title': 'Por documentar',
+  'catalog.people.description': 'Las personas que han ayudado a documentar destinoteca: fotografías, datos, fuentes, correcciones y réplicas.',
 };

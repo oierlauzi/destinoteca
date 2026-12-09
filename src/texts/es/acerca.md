@@ -28,7 +28,8 @@ flip-dot de Cercanías Madrid. Aquella primera réplica es hoy la
 caracteres que dibuja son los de la memoria de un panel real.
 
 Lo mantiene [Oier Lauzirika Zarrabeitia](https://oierlauzi.github.io/) y está
-abierto a [contribuciones](../contribuir/).
+abierto a [contribuciones](../contribuir/). Muchas fotografías, datos y
+réplicas los han aportado sus [colaboradores](../colaboradores/).
 
 ## Datos en tiempo real
 

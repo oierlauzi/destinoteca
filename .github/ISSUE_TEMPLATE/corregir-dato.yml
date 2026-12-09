@@ -27,3 +27,8 @@ body:
       label: Fotografías
       options:
         - label: Soy autor de una fotografía y quiero que se retire o que se corrija su crédito.
+  - type: input
+    id: credito
+    attributes:
+      label: Cómo quieres figurar
+      description: Cada ficha nombra a quien ha ayudado en ella, y la página de colaboradores los reúne a todos. Deja el nombre o alias con el que quieres aparecer (si no dices nada, tu usuario de GitHub), o escribe «Prefiero no figurar».

@@ -67,10 +67,34 @@ byte for byte the same; compare their `renderToString` output before and after.
   and its aliases) needs a line in `src/site/withdrawn.ts` saying where the
   visitor is sent instead.
 
+## Credits
+
+Everyone who helps is credited: photographs, facts, sources, corrections,
+replicas, a suggestion that changed an entry.
+
+- A person is a file `src/content/people/<id>.yaml`: `name` (the name or
+  alias they gave, or signed with), and only the links they gave or used
+  to contribute (`github`, `links`). Never an e-mail address, a phone
+  number or a profile they did not point to.
+- An entry or a family credits them in `credits`, once each, with every role
+  (`information`, `photos`, `sources`, `text`, `replica`, `corrections`) and
+  a `note` when the roles do not say enough. A photograph they sent names
+  them as its `contributor` (who brought it, whether or not they took it),
+  which credits them for `photos` on the entry without listing them again.
+- Help no entry records (a photo in «Por documentar», a fix to the site's
+  code) goes in the person's `contributions`, with a link; «Por documentar»
+  links their name to `../colaboradores/#<id>`.
+- A merged pull request with a replica or an entry credits its author on the
+  entry (`replica`, `text`…), whoever wrote the commit that adds it.
+- Credit only what they did: a photo found on the web is not "sent". Someone
+  who asks not to appear is not credited; someone who asks for another name
+  gets it. The build fails on a person credited for nothing the site shows.
+
 ## Photographs
 
 - Downscale to at most 2400 px, JPEG quality 85, EXIF stripped.
-- Credit every photo: `author`, and `sourceUrl` or `source`, plus `license`.
+- Credit every photo: `author`, and `sourceUrl` or `source`, plus `license`;
+  one somebody sent also gets its `contributor` (see «Credits»).
   Photos from Google Maps are credited to "Usuario de Google Maps".
 - The maintainer's own photos are `ownWork: true`, `cc-by-sa-4.0`. Other
   people's photos the maintainer sends are published credited,

@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Infobox from '@/components/Infobox.astro';
 import InstallationPlayer from '@/components/InstallationPlayer.astro';
+import Credits from '@/components/Credits.astro';
 import ModelGrid from '@/components/ModelGrid.astro';
 import PhotoGallery from '@/components/PhotoGallery.astro';
 import References from '@/components/References.astro';
@@ -35,6 +36,7 @@ const social = hasBanner(model)
 const siblings = facts.families
   .map((id) => ({ family: catalog.family(id), models: catalog.modelsWith('familia', id).filter((other) => other.id !== model.id) }))
   .filter(({ models }) => models.length > 0);
+const credits = catalog.credits(model);
 const elements = catalog.elementsOf(model);
 const partOf = catalog.installationsWith(model);
 
@@ -190,6 +192,15 @@ const locations = data.locations.map((location) => {
         <section aria-labelledby="fuentes">
           <h2 id="fuentes">{t('catalog.model.references')}</h2>
           <References references={data.references} />
+        </section>
+      )
+    }
+
+    {
+      credits.length > 0 && (
+        <section aria-labelledby="colaboradores">
+          <h2 id="colaboradores">{t('catalog.credits.title')}</h2>
+          <Credits credits={credits} lead={t('catalog.credits.lead')} />
         </section>
       )
     }

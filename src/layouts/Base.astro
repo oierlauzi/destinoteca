@@ -82,6 +82,8 @@ const here = Astro.url.pathname;
         <p>{t('site.footer.disclaimer')}</p>
         <p>{t('site.footer.license')}</p>
         <p>
+          <a href={href('colaboradores/')}>{t('site.footer.people')}</a>
+          {' · '}
           <a href={REPO_URL}>{t('site.footer.source')}</a>
           {
             source && (

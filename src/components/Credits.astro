@@ -1,0 +1,41 @@
+---
+// Who helped with an entry or a family's article, each person linked to their
+// line on the contributors' page, with what they did.
+import { t } from '@/i18n';
+import { inlineMarkdown, type Credit } from '@/lib/catalog';
+import { getCatalog } from '@/site/catalog';
+import { href } from '@/site/url';
+
+interface Props {
+  credits: Credit[];
+  lead: string;
+}
+
+const { credits, lead } = Astro.props;
+const catalog = await getCatalog();
+const lines = credits.map((credit) => ({ ...credit, name: catalog.person(credit.person).data.name }));
+---
+
+<p class="muted">{lead}</p>
+<ul class="credits">
+  {
+    lines.map((line) => (
+      <li>
+        <a href={href(`colaboradores/#${line.person}`)}>{line.name}</a>
+        <span class="muted">: {line.roles.map((role) => t(`catalog.credit.${role}`)).join(', ')}</span>
+        {line.note && <span class="muted note"> · <span set:html={inlineMarkdown(line.note)} /></span>}
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .credits {
+    max-width: var(--measure);
+    padding-left: 1.4em;
+  }
+
+  .credits li {
+    margin-bottom: 0.4em;
+  }
+</style>

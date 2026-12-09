@@ -3,7 +3,9 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import {
   COUNTRY_PATTERN,
+  CREDIT_ROLES,
   FEATURES,
+  GITHUB_USER_PATTERN,
   ID_PATTERN,
   LOCATION_STATUSES,
   KINDS,
@@ -47,6 +49,21 @@ const references = z
       publication: z.string().optional(),
       date: partialDate.optional(),
       url: z.url().optional(),
+      note: z.string().optional(),
+    }),
+  )
+  .default([]);
+
+/**
+ * Who helped with an entry and how, each person once. Whoever brought one of
+ * its photographs is credited through the photo's `contributor` instead.
+ */
+const credits = z
+  .array(
+    z.object({
+      person: reference('people'),
+      for: z.array(z.enum(CREDIT_ROLES)).min(1),
+      /** What they did, when the roles do not say enough. */
       note: z.string().optional(),
     }),
   )
@@ -142,6 +159,8 @@ const models = defineCollection({
             source: z.string().optional(),
             license: z.enum(LICENSES),
             permission: z.string().optional(),
+            /** The person who brought it to the archive, whether or not they took it; credited on the entry. */
+            contributor: reference('people').optional(),
           }),
         )
         .default([]),
@@ -149,6 +168,8 @@ const models = defineCollection({
       cover: id.optional(),
       /** Bibliography. */
       references,
+      /** The people who helped document it. */
+      credits,
       replica: z
         .object({
           id: z.enum(REPLICA_IDS),
@@ -261,6 +282,8 @@ const families = defineCollection({
     cover: reference('models').optional(),
     /** Sources for what the family's article says of all its members. */
     references,
+    /** The people who helped write what the family's article says. */
+    credits,
     aliases: z.array(id).default([]),
   }),
 });
@@ -326,4 +349,34 @@ const sites = defineCollection({
   }),
 });
 
-export const collections = { models, families, manufacturers, operators, technologies, sites };
+/**
+ * The people who have helped the archive: photographs, facts, sources,
+ * corrections, replicas. Data only, one file `<id>.yaml` each, holding only
+ * what they agreed to show: the name they want to be credited by and the
+ * links they gave. Their contributions are read from the entries that credit
+ * them; `contributions` is for what no entry records.
+ */
+const people = defineCollection({
+  loader: glob({ base: './src/content/people', pattern: '*.yaml' }),
+  schema: z.object({
+    /** The name or alias they want to appear under. */
+    name: z.string(),
+    /** Their GitHub user name, if they contributed there. */
+    github: z.string().regex(GITHUB_USER_PATTERN, { error: 'a GitHub user name, without the @' }).optional(),
+    /** Pages of their own they want linked: a website, a profile. */
+    links: z.array(z.url()).default([]),
+    /** Help that no entry records, such as a photograph in «Por documentar» or a change to the site's code. */
+    contributions: z
+      .array(
+        z.object({
+          /** What they did, in a sentence. */
+          text: z.string(),
+          /** Where it is: a path of the site without the leading slash (`pendientes/#…`), or a full URL. */
+          href: z.string().optional(),
+        }),
+      )
+      .default([]),
+  }),
+});
+
+export const collections = { models, families, manufacturers, operators, technologies, sites, people };

@@ -22,7 +22,7 @@ import { href } from '@/site/url';
  * title, licence and location tags in 2022, and reads the caption and the
  * credit off the page itself.
  */
-const FIXED = ['', 'catalogo/', 'relacionados/', 'contribuir/', 'acerca/', 'pendientes/'];
+const FIXED = ['', 'catalogo/', 'relacionados/', 'contribuir/', 'acerca/', 'pendientes/', 'colaboradores/'];
 
 /** The pictures of a page of running text live beside it, in src/texts/<locale>/<name>/. */
 const TEXT_IMAGES = import.meta.glob<ImageMetadata>('../texts/*/*/*.{jpg,jpeg,png,webp,avif}', { eager: true, import: 'default' });

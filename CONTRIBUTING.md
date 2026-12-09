@@ -96,6 +96,42 @@ photos:
 Siempre con texto alternativo, autor y licencia. Tamaño máximo orientativo:
 1,5 MB.
 
+## Reconocimiento
+
+Quien ayuda figura en el archivo. Cada ficha dice, en «Colaboradores», quién
+ha aportado fotografías, información, fuentes, texto, correcciones o la
+réplica, y la página
+[Colaboradores](https://oierlauzi.github.io/destinoteca/colaboradores/)
+reúne a todos con lo que ha hecho cada uno.
+
+Figuras con el nombre o el alias que elijas, y solo con los enlaces que des.
+Si prefieres no aparecer, o aparecer de otra manera, dilo al aportar o
+escríbelo después.
+
+Cada persona es un archivo `src/content/people/<id>.yaml`:
+
+```yaml
+name: Nombre o alias
+github: usuario          # si colaboras en GitHub
+links: [https://…]       # opcional: una web, un perfil
+contributions:           # lo que no recoge ninguna ficha
+  - text: Fotografía de… en «Por documentar».
+    href: pendientes/#…
+```
+
+y la ficha lo cita en su cabecera:
+
+```yaml
+credits:
+  - person: nombre-o-alias
+    for: [replica, information]   # information, photos, sources, text, replica, corrections
+    note: Opcional, si hace falta precisar.
+```
+
+Una fotografía que alguien envía lleva además `contributor: <id>`, y con eso
+ya figura en la ficha por las fotografías. Si mandas una propuesta de cambio
+con una ficha o una réplica, añádete así en ella.
+
 ## Desarrollo
 
 Node.js 22.23 o posterior.

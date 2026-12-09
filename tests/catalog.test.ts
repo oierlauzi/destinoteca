@@ -3,10 +3,12 @@ import {
   FACETS,
   collisions,
   countValues,
+  creditProblems,
   decadesOf,
   formatPartialDate,
   inlineMarkdown,
   matches,
+  mergeCredits,
   modelProblems,
   photoProblems,
   yearsLabel,
@@ -126,5 +128,30 @@ describe('formatting', () => {
 
   it('allows emphasis in captions and nothing else', () => {
     expect(inlineMarkdown('En *Vía Libre*, <b>1997</b>')).toBe('En <em>Vía Libre</em>, &lt;b&gt;1997&lt;/b&gt;');
+  });
+});
+
+describe('credits', () => {
+  it('keeps the listed order, then adds whoever brought the photographs', () => {
+    const credits = mergeCredits(
+      [{ person: 'ana', for: ['replica', 'information'] }],
+      ['luis', undefined, 'ana', 'luis'],
+    );
+    expect(credits).toEqual([
+      { person: 'ana', roles: ['information', 'photos', 'replica'] },
+      { person: 'luis', roles: ['photos'] },
+    ]);
+  });
+
+  it('keeps a note', () => {
+    expect(mergeCredits([{ person: 'ana', for: ['sources'], note: 'El catálogo de 1990.' }], [])).toEqual([
+      { person: 'ana', roles: ['sources'], note: 'El catálogo de 1990.' },
+    ]);
+  });
+
+  it('asks for one line per person, saying what they did', () => {
+    expect(creditProblems([{ person: 'ana', for: ['photos'] }])).toEqual([]);
+    expect(creditProblems([{ person: 'ana', for: ['photos'] }, { person: 'ana', for: ['text'] }])).toHaveLength(1);
+    expect(creditProblems([{ person: 'ana', for: [] }])).toHaveLength(1);
   });
 });

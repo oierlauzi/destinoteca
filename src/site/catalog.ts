@@ -2,12 +2,16 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { t } from '@/i18n';
 import {
   FACETS,
+  ID_PATTERN,
   collisions,
   countValues,
+  creditProblems,
   getFacet,
+  mergeCredits,
   modelProblems,
   photoProblems,
   type CollectionName,
+  type Credit,
   type Facet,
   type FacetContext,
   type ModelFacts,
@@ -35,7 +39,14 @@ export type Manufacturer = CollectionEntry<'manufacturers'>;
 export type Operator = CollectionEntry<'operators'>;
 export type Technology = CollectionEntry<'technologies'>;
 export type Site = CollectionEntry<'sites'>;
+export type Person = CollectionEntry<'people'>;
 export type Photo = Model['data']['photos'][number];
+
+/** Something a person is credited for: an entry, or a family's article. */
+export interface Contribution {
+  entry: Model | Family;
+  credit: Credit;
+}
 
 /** An entry of one of the collections that group models and have pages of their own. */
 export type Entity = Family | Manufacturer | Operator | Technology;
@@ -71,6 +82,7 @@ export class Catalog {
   /** Former model ids, and where each now points. */
   readonly modelAliases = new Map<string, string>();
   private readonly layouts = new Map<string, ResolvedInstallation>();
+  private readonly contributionsByPerson = new Map<string, Contribution[]>();
 
   constructor(
     readonly models: Model[],
@@ -82,9 +94,11 @@ export class Catalog {
     currentYear: number,
     /** Entries kept on file but off the site (`published: false`): never shown, never linked. */
     readonly withdrawn: Model[] = [],
+    /** Everyone with a file in src/content/people/; `people` is those the archive credits for something it shows. */
+    private readonly everyone: Person[] = [],
   ) {
     this.context = { currentYear };
-    for (const list of [models, families, manufacturers, operators, technologies, sites]) list.sort(byName);
+    for (const list of [models, families, manufacturers, operators, technologies, sites, everyone]) list.sort(byName);
     this.validate();
   }
 
@@ -102,6 +116,26 @@ export class Catalog {
   operator = (id: string): Operator => this.find(this.operators, id, 'operator');
   technology = (id: string): Technology => this.find(this.technologies, id, 'technology');
   site = (id: string): Site => this.find(this.sites, id, 'site');
+  person = (id: string): Person => this.find(this.everyone, id, 'person');
+
+  // --- Credits ---
+
+  /** Who helped with an entry or a family's article, and how: those it lists, then whoever brought its photographs. */
+  credits(entry: Model | Family): Credit[] {
+    const listed = entry.data.credits.map((line) => ({ person: line.person.id, for: line.for, note: line.note }));
+    const photos = entry.collection === 'models' ? entry.data.photos.map((photo) => photo.contributor?.id) : [];
+    return mergeCredits(listed, photos);
+  }
+
+  /** Everything the archive shows that credits a person: entries by name, then families. */
+  contributionsOf(person: Person | string): Contribution[] {
+    return this.contributionsByPerson.get(typeof person === 'string' ? person : person.id) ?? [];
+  }
+
+  /** The people the archive credits, by name: for an entry or a family it shows, or for help listed in their own file. */
+  get people(): Person[] {
+    return this.everyone.filter((person) => this.contributionsOf(person).length > 0 || person.data.contributions.length > 0);
+  }
 
   entity(collection: CollectionName, id: string): Entity {
     switch (collection) {
@@ -352,6 +386,43 @@ export class Catalog {
       check(`technologies/${technology.id}`, this.technologies, technology.data.kindOf, 'technology');
     }
 
+    // Credits: every person named exists, each entry names a person once, and everyone on file is credited for something shown.
+    for (const person of this.everyone) {
+      const where = `people/${person.id}`;
+      if (!ID_PATTERN.test(person.id)) report(where, 'the file name must be lower-case words joined by hyphens');
+      for (const { href } of person.data.contributions) {
+        if (href !== undefined && !/^https?:\/\//.test(href) && /^[./]/.test(href)) {
+          report(where, `"${href}" must be a full URL or a path of the site without a leading "/" or "."`);
+        }
+      }
+    }
+    const credited: [string, Model | Family][] = [
+      ...this.models.map((model): [string, Model] => [`models/${model.id}`, model]),
+      ...this.withdrawn.map((model): [string, Model] => [`models/${model.id}`, model]),
+      ...this.families.map((family): [string, Family] => [`families/${family.id}`, family]),
+    ];
+    for (const [where, entry] of credited) {
+      for (const line of entry.data.credits) check(where, this.everyone, line.person, 'person');
+      if (entry.collection === 'models') {
+        for (const photo of entry.data.photos) check(`${where}, photo "${photo.id}"`, this.everyone, photo.contributor, 'person');
+      }
+      const listed = entry.data.credits.map((line) => ({ person: line.person.id, for: line.for }));
+      for (const problem of creditProblems(listed)) report(where, problem);
+    }
+    if (problems.length === 0) {
+      // Only what the site shows, by name as the lists already are: an unpublished entry's credits stay on file with it.
+      for (const entry of [...this.models, ...this.families]) {
+        for (const credit of this.credits(entry)) {
+          this.contributionsByPerson.set(credit.person, [...this.contributionsOf(credit.person), { entry, credit }]);
+        }
+      }
+      for (const person of this.everyone) {
+        if (this.contributionsOf(person).length === 0 && person.data.contributions.length === 0) {
+          report(`people/${person.id}`, 'is credited for nothing the archive shows: credit them in an entry, or say what they did in `contributions`');
+        }
+      }
+    }
+
     // Ids and aliases must be unique within each collection that has pages.
     const groups: [string, { id: string; data: { aliases: string[] } }[]][] = [
       ['models', this.models],
@@ -421,18 +492,19 @@ let loading: Promise<Catalog> | undefined;
 /** The validated catalog. Loaded once per build. */
 export function getCatalog(): Promise<Catalog> {
   loading ??= (async () => {
-    const [models, families, manufacturers, operators, technologies, sites] = await Promise.all([
+    const [models, families, manufacturers, operators, technologies, sites, people] = await Promise.all([
       getCollection('models'),
       getCollection('families'),
       getCollection('manufacturers'),
       getCollection('operators'),
       getCollection('technologies'),
       getCollection('sites'),
+      getCollection('people'),
     ]);
     // What the archive shows. An entry with `published: false` is read from its folder and goes no further than here.
     const shown = models.filter((model) => model.data.published);
     const withdrawn = models.filter((model) => !model.data.published);
-    return new Catalog(shown, families, manufacturers, operators, technologies, sites, new Date().getFullYear(), withdrawn);
+    return new Catalog(shown, families, manufacturers, operators, technologies, sites, new Date().getFullYear(), withdrawn, people);
   })();
   return loading;
 }

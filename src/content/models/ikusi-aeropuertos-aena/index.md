@@ -311,6 +311,7 @@ photos:
     source: Enviada al archivo por su autor
     license: rights-reserved-credited
     permission: Su autor la envió para el archivo sin indicar licencia; se publica con su permiso.
+    contributor: richard-coxon
   - id: a-coruna-llegadas-2022
     src: ./a-coruna-llegadas-2022.jpg
     alt: >-
@@ -323,6 +324,7 @@ photos:
     source: Enviada al archivo por su autor
     license: rights-reserved-credited
     permission: Su autor la envió para el archivo sin indicar licencia; se publica con su permiso.
+    contributor: richard-coxon
 cover: valencia
 references:
   - title: Iconos de Aena

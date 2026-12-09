@@ -74,6 +74,13 @@ su autor lo pide. Lo ideal es contar con su permiso.
 
 Los archivos no deben pasar de 1,5 MB aproximadamente.
 
+## Reconocimiento
+
+Quien ayuda figura en el archivo: cada ficha dice quién ha colaborado en ella
+y con qué, y la página de [colaboradores](../colaboradores/) los reúne a
+todos. Figuras con el nombre o el alias que elijas, y solo con los enlaces que
+des. Si prefieres no aparecer, o aparecer de otra manera, dilo al aportar.
+
 ## Más detalle
 
 La guía completa, con todos los campos de una ficha y cómo añadir una réplica

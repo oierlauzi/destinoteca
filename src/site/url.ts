@@ -7,7 +7,10 @@ import { DEFAULT_LOCALE } from '@/i18n';
  * this adds both, and a hand-written "/catalogo/" would get neither.
  */
 export function href(path = '', locale: string = DEFAULT_LOCALE): string {
-  return getRelativeLocaleUrl(locale, path.replace(/^\/+/, ''));
+  // A fragment (`colaboradores/#benson`) is kept out of the path, which gets its trailing slash.
+  const [page = '', fragment] = path.split(/#(.*)/s);
+  const url = getRelativeLocaleUrl(locale, page.replace(/^\/+/, ''));
+  return fragment === undefined ? url : `${url}#${fragment}`;
 }
 
 /** Where the site's own repository lives, for "edit this page" links. */

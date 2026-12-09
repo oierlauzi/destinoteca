@@ -384,7 +384,7 @@ no deja ver ninguna placa del fabricante. Por eso no se añade a la ficha de los
 
 ![Un indicador de vía de ADIF con el número 5 a la izquierda y varias filas de caracteres ámbar, colgado bajo una estructura metálica.](./pendientes/adif-valencia-norte-via-5.jpg)
 
-Fotografía: Benson, noviembre de 2026
+Fotografía: [Benson](../colaboradores/#benson), noviembre de 2026
 ([propuesta en una incidencia](https://github.com/oierlauzi/destinoteca/issues/6)).
 CC BY-SA 4.0.
 
@@ -410,7 +410,7 @@ a la ficha de MP Electronics.
 
 ![Dos tableros de salidas de ADIF colgados uno al lado del otro bajo un techo de vigas blancas.](./pendientes/adif-valencia-joaquin-sorolla-salidas.jpg)
 
-Fotografía: Djordje Antic, 20 de noviembre de 2026
+Fotografía: [Djordje Antic](../colaboradores/#djordje-antic), 20 de noviembre de 2026
 ([propuesta en una incidencia](https://github.com/oierlauzi/destinoteca/issues/8)).
 CC BY-SA 4.0.
 

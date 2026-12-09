@@ -274,6 +274,16 @@ to «Por documentar» among them — each with the page the visitor is sent to.
 `src/lib/catalog/facets.ts` is the single table of organising axes: the
 filterable list and every taxonomy page are generated from it.
 
+### Credits
+
+People who helped are data, `src/content/people/<id>.yaml`, credited from
+the entries and families they helped with (`credits`) and from the photos
+they brought (`contributor`). `src/lib/catalog/credits.ts` merges the two
+into one line per person; `Catalog.credits(entry)` gives an entry's, and
+`Catalog.contributionsOf(person)` everything the site shows that credits
+one, for `/colaboradores/`. Credits of an unpublished entry stay on file
+with it, and a person credited for nothing the site shows fails the build.
+
 ### Installations
 
 A replica is one unit. Units that hung together at one place (four boards

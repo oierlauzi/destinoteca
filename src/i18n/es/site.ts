@@ -21,6 +21,7 @@ export const site: Record<string, string> = {
   'site.footer.license':
     'Código bajo licencia MIT. Textos bajo CC BY-SA 4.0. Las fotografías pertenecen a sus autores y se reproducen con crédito.',
   'site.footer.source': 'Código fuente en GitHub',
+  'site.footer.people': 'Colaboradores',
   'site.footer.edit': 'Editar esta página',
   'site.notFound.title': 'Vía muerta',
   'site.notFound.body': 'Esta página no existe o ha cambiado de sitio.',

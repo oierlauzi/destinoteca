@@ -2,23 +2,30 @@
 import { Image } from 'astro:assets';
 import { t } from '@/i18n';
 import { LICENSE_URLS, formatPartialDate, inlineMarkdown } from '@/lib/catalog';
-import type { Photo } from '@/site/catalog';
+import { getCatalog, type Photo } from '@/site/catalog';
 import { fullPhoto } from '@/site/photo';
-import { REPO_URL } from '@/site/url';
+import { REPO_URL, href } from '@/site/url';
 
 interface Props {
   photos: Photo[];
 }
 
 const { photos } = Astro.props;
+const catalog = await getCatalog();
+/** Whoever brought a photograph to the archive, linked to their line on the contributors' page. */
+const contributor = (photo: Photo) => {
+  if (!photo.contributor) return undefined;
+  const person = catalog.person(photo.contributor.id);
+  return { name: person.data.name, href: href(`colaboradores/#${person.id}`), isAuthor: person.data.name === photo.author };
+};
 
 // Each thumbnail links to the largest rendition the site serves (src/site/photo.ts).
-const items = await Promise.all(photos.map(async (photo) => ({ photo, full: await fullPhoto(photo.src) })));
+const items = await Promise.all(photos.map(async (photo) => ({ photo, full: await fullPhoto(photo.src), by: contributor(photo) })));
 ---
 
 <ul class="gallery">
   {
-    items.map(({ photo, full }) => (
+    items.map(({ photo, full, by }) => (
       <li id={`foto-${photo.id}`}>
         <figure>
           <a href={full.src} title={t('catalog.photo.open')}>
@@ -33,7 +40,20 @@ const items = await Promise.all(photos.map(async (photo) => ({ photo, full: awai
           <figcaption>
             {photo.caption && <p class="caption" set:html={inlineMarkdown(photo.caption)} />}
             <p class="credit">
-              {photo.author && <span>{t('catalog.photo.by', { author: photo.author })}</span>}
+              {photo.author &&
+                (by?.isAuthor ? (
+                  <span>
+                    {t('catalog.photo.by', { author: '' })}
+                    <a href={by.href}>{photo.author}</a>
+                  </span>
+                ) : (
+                  <span>{t('catalog.photo.by', { author: photo.author })}</span>
+                ))}
+              {by && !by.isAuthor && (
+                <span>
+                  {t('catalog.photo.contributedBy')} <a href={by.href}>{by.name}</a>
+                </span>
+              )}
               {photo.ownWork && <span>{t('catalog.photo.ownWork')}</span>}
               {photo.date && <span>{formatPartialDate(photo.date)}</span>}
               {photo.source && <span>{photo.source}</span>}

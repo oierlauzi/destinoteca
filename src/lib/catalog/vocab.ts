@@ -75,6 +75,16 @@ export const LICENSE_URLS: Partial<Record<License, string>> = {
   'cc-by-nc-sa-4.0': 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es',
 };
 
+/**
+ * What a person did for an entry of the archive, for its credits. A
+ * photograph's `contributor` is credited for `photos` without being listed.
+ */
+export const CREDIT_ROLES = ['information', 'photos', 'sources', 'text', 'replica', 'corrections'] as const;
+export type CreditRole = (typeof CREDIT_ROLES)[number];
+
+/** A GitHub user name: letters, digits and single hyphens, at most 39 characters. */
+export const GITHUB_USER_PATTERN = /^[A-Za-z0-9](?:-?[A-Za-z0-9]){0,38}$/;
+
 /** `stub`: enough to be listed. `article`: a full entry, held to the rules in validate.ts. */
 export const STAGES = ['stub', 'article'] as const;
 export type Stage = (typeof STAGES)[number];
