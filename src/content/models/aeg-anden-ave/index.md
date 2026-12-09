@@ -175,6 +175,27 @@ photos:
     author: Mezgrman
     sourceUrl: https://commons.wikimedia.org/wiki/File:Alexander_Laner_Nordbahnhof.jpg
     license: cc-by-sa-4.0
+  - id: via-libre-1993
+    src: ./via-libre-1993.jpg
+    alt: >-
+      Un andén visto desde lo alto, lleno de viajeros junto a un AVE, con un
+      conjunto de reloj y pantalla de marco azul colgado encima.
+    caption: Un andén del AVE. Publicada en 1993.
+    date: '1993-10'
+    author: Vía Libre
+    source: Revista Vía Libre, octubre de 1993
+    license: rights-reserved-credited
+  - id: via-libre-1994-cordoba
+    src: ./via-libre-1994-cordoba.jpg
+    alt: >-
+      Un AVE pasando desenfocado por un andén de Córdoba, con un conjunto de
+      reloj y pantalla de marco azul colgado de la marquesina.
+    caption: Córdoba, cuando la estación se rotulaba «Córdoba Central». Portada de 1994.
+    date: '1994-03'
+    place: Córdoba
+    author: Vía Libre
+    source: Revista Vía Libre, marzo de 1994, portada
+    license: rights-reserved-credited
 cover: cartuja-viaje-inaugural
 references:
   - title: 'Fototeca, FD_06045'
@@ -252,7 +273,9 @@ Las fotografías más antiguas son del día del viaje inaugural, en 1992, en
 Madrid-Puerta de Atocha y en la terminal que el AVE tuvo en el recinto de la
 Expo 92, en La Cartuja. RTVE filmó uno en Ciudad Real en 1999.
 
-Iban colgados de la estructura de la estación o del brazo de un poste. En una
+Iban colgados de la estructura de la estación o del brazo de un poste. En
+Córdoba se fotografiaron en la estación antigua, antes de que abriera la
+nueva, en septiembre de 1994. En una
 fotografía de Sevilla-Santa Justa se ven dos sobre un mismo andén.
 
 En «Por documentar» hay un

@@ -27,5 +27,14 @@ viajero, además de otras de FEVE y de Eusko Trenbideak. En 1995 concibió,
 desarrolló y fabricó la megafonía y los teleindicadores del metro de
 Bilbao, gobernados desde el puesto de mando con un programa propio.
 
-Fuentes: *Vía Libre*, noviembre de 1991, marzo de 1992, diciembre de 1994,
-febrero de 1996 y abril de 1997.
+En diciembre de 1992 llevó a Matelec, la feria de material eléctrico y
+electrónico de Madrid, un estand rotulado «Sistemas de información al
+público».
+
+![El estand de Ikusi en Matelec 92, con un monitor colgado de la estructura y un mostrador con un ordenador.](./matelec-1992.jpg)
+
+Fotografía: Diego F., en *Vía Libre*, diciembre de 1992. Derechos
+reservados, reproducida con crédito.
+
+Fuentes: *Vía Libre*, noviembre de 1991, marzo y diciembre de 1992,
+diciembre de 1994, febrero de 1996 y abril de 1997.

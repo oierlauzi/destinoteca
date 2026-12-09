@@ -114,6 +114,17 @@ photos:
     place: Lisboa-Rossio
     author: Mario Solís
     license: rights-reserved-credited
+  - id: via-libre-1998
+    src: ./via-libre-1998.jpg
+    alt: >-
+      Un pórtico con dos indicadores sobre los andenes de Rossio y, debajo, un
+      reloj digital, con un tren al fondo.
+    caption: Lisboa-Rossio, andenes 3 y 4. Publicada en 1998, con un reloj digital en lugar del de agujas.
+    date: '1998-07'
+    place: Lisboa-Rossio
+    author: Vía Libre
+    source: Revista Vía Libre, julio de 1998
+    license: rights-reserved-credited
 stage: stub
 ---
 
@@ -142,8 +153,15 @@ llevaba otro igual.
 Las medidas del dibujo son proporciones tomadas de las fotografías,
 expresadas en las unidades del dibujo; no son tamaños medidos.
 
+## Dónde y cuándo
+
+Ya estaban en 1998: una fotografía de *Vía Libre* de julio de ese año
+muestra el pórtico de los andenes 3 y 4 con un reloj digital debajo, en lugar
+del de agujas.
+
 ## Lo que no se sabe
 
 - **Cuándo se colgaron.**
+- **Cuándo se cambió el reloj.**
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).

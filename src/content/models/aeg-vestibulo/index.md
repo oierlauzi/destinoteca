@@ -32,6 +32,9 @@ locations:
   - site: es/sevilla-santa-justa
     status: retired
     note: Tableros de llegadas sobre los accesos a los andenes; filmados por RTVE en 1999.
+  - site: es/cordoba
+    status: retired
+    note: En el vestíbulo de la estación nueva, inaugurada en septiembre de 1994; fotografiados ese año.
 photos:
   - id: atocha-rtve
     src: ./atocha-rtve.jpg
@@ -78,6 +81,37 @@ photos:
     sourceUrl: https://www.youtube.com/watch?v=ol_iIjvX5YU
     source: YouTube, «Bienvenidos al AVE»
     license: rights-reserved-credited
+  - id: via-libre-1993
+    src: ./via-libre-1993.jpg
+    alt: >-
+      Viajeros sentados en los bancos de un vestíbulo, entre jardineras, bajo
+      una fila de tableros de cara blanca.
+    caption: El vestíbulo de una estación del AVE. Publicada en 1993.
+    date: '1993-05'
+    author: Vía Libre
+    source: Revista Vía Libre, mayo de 1993
+    license: rights-reserved-credited
+  - id: via-libre-1994-cordoba
+    src: ./via-libre-1994-cordoba.jpg
+    alt: >-
+      El vestíbulo de la nueva estación de Córdoba, con tableros de cara
+      blanca colgados sobre el paso a los andenes.
+    caption: Córdoba, la estación nueva, inaugurada en septiembre de 1994.
+    date: '1994-10'
+    place: Córdoba
+    author: Luna
+    source: Revista Vía Libre, octubre de 1994
+    license: rights-reserved-credited
+  - id: via-libre-1995
+    src: ./via-libre-1995.jpg
+    alt: >-
+      Viajeros en un vestíbulo bajo dos tableros de salidas de cara blanca,
+      colgados uno junto al otro de una viga.
+    caption: El vestíbulo de una estación del AVE. Publicada en 1995.
+    date: '1995-01'
+    author: Luna
+    source: Revista Vía Libre, enero de 1995
+    license: rights-reserved-credited
 cover: atocha-rtve
 references:
   - title: Viajeros al tren. El futuro viaje en tren
@@ -105,7 +139,7 @@ de los vestíbulos de la línea de alta velocidad de Madrid a Sevilla. No se le
 ha visto marca: se atribuye aquí a [AEG](../../fabricantes/aeg/) porque
 escribe como sus indicadores de andén de la misma línea, con las mismas
 columnas de segmentos, que se cuentan en la
-[familia](../../familias/aeg-ave/). RTVE los filmó en 1999.
+[familia](../../familias/aeg-ave/). Se fotografiaron desde 1993, y RTVE los filmó en 1999.
 
 ## Cómo es
 
@@ -135,6 +169,10 @@ Las tomas en que se reconocen son de RTVE, de 1999: seis tableros en Ciudad
 Real, tres de salidas sobre tres de llegadas; los de llegadas de Sevilla-Santa
 Justa, en fila sobre los accesos a los andenes, y uno de Madrid-Puerta de
 Atocha, de cerca.
+
+Antes, *Vía Libre* publicó fotografías de 1993 a 1995. Una es del vestíbulo de
+la estación nueva de Córdoba, inaugurada el 9 de septiembre de 1994; las otras
+no dicen la estación.
 
 ## Lo que no se sabe
 

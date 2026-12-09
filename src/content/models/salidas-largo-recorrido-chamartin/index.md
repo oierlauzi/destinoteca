@@ -61,6 +61,18 @@ photos:
     sourceUrl: https://x.com/ger58056/status/1602384737305513986
     source: X (@ger58056)
     license: rights-reserved-credited
+  - id: via-libre-1999
+    src: ./via-libre-1999.jpg
+    alt: >-
+      Montaje con un reloj de estación en primer plano y, detrás, la fila de
+      paneles de paletas del vestíbulo de Chamartín, bajo el nombre de la
+      revista.
+    caption: Chamartín, en un anuncio de la propia revista. Publicada en 1999.
+    date: '1999-05'
+    place: Madrid Chamartín
+    author: Vía Libre
+    source: Revista Vía Libre, mayo de 1999
+    license: rights-reserved-credited
 stage: stub
 ---
 
@@ -79,8 +91,9 @@ las fotografías, no tamaños medidos.
 
 ## Dónde y cuándo
 
-En las dos fotografías conocidas los pares se suceden en fila a lo largo del
-vestíbulo, sobre las taquillas y los accesos a las vías.
+En las fotografías conocidas, de los años ochenta y de 1999, los pares se
+suceden en fila a lo largo del vestíbulo, sobre las taquillas y los accesos a
+las vías.
 
 ## Lo que no se sabe
 

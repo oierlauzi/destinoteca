@@ -135,6 +135,39 @@ photos:
     sourceUrl: https://www.rtve.es/play/videos/viajeros-al-tren/tren-todos-dias-06-07-1999-caminero/
     source: RTVE Play, «Viajeros al tren», «El tren de todos los días»
     license: rights-reserved-credited
+  - id: via-libre-1989-vias-3-4
+    src: ./via-libre-1989-vias-3-4.jpg
+    alt: >-
+      Un cartel de dos mitades sobre un poste, junto a un tren de coches
+      azules parado en el andén.
+    caption: Atocha Cercanías, vías 3 y 4, en un anuncio de Ikusi. Publicada en 1989.
+    date: '1989-12'
+    place: Atocha Cercanías
+    author: Ikusi
+    source: Revista Vía Libre, diciembre de 1989, anuncio de Ikusi
+    license: rights-reserved-credited
+  - id: via-libre-1990-vias-9-10
+    src: ./via-libre-1990-vias-9-10.jpg
+    alt: >-
+      Un andén bajo una marquesina de hormigón, con un tren de Cercanías y un
+      cartel de dos mitades sobre un poste.
+    caption: Atocha Cercanías, vías 9 y 10. Publicada en 1990.
+    date: '1990-02'
+    place: Atocha Cercanías
+    author: Luna
+    source: Revista Vía Libre, febrero de 1990
+    license: rights-reserved-credited
+  - id: trenes-hoy-1991-via-8
+    src: ./trenes-hoy-1991-via-8.jpg
+    alt: >-
+      Viajeros en un andén abarrotado bajo un cartel de dos mitades colgado de
+      un poste, visto de cerca.
+    caption: Atocha Cercanías, vía 8. Publicada en 1991.
+    date: '1991-11'
+    place: Atocha Cercanías
+    author: Trenes Hoy
+    source: Revista Trenes Hoy, n.º 52, noviembre de 1991
+    license: rights-reserved-credited
 cover: archivo-renfe-vias-7-8
 stage: stub
 ---
@@ -156,7 +189,8 @@ tamaños medidos.
 ## Dónde y cuándo
 
 Así aparecen en todas las fotografías que se conocen, publicadas entre 1989
-y 1997, y en un reportaje de RTVE emitido en 1999.
+y 1997, de las vías 1 a 4 y 7 a 10, y en un reportaje de RTVE emitido en
+1999.
 
 ## Lo que no se sabe
 
