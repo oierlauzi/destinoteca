@@ -3,7 +3,7 @@ name: Tablero de salidas de Ikusi del vestíbulo de Atocha Cercanías
 summary: >-
   El tablero «Próximas salidas» del vestíbulo de Atocha Cercanías, con una
   parte para Cercanías y otra para Regionales y Largo Recorrido,
-  fotografiado de 1989 a 1996.
+  fotografiado en 1995 y 1996.
 kind: departure-board
 technologies:
   - lcd
@@ -23,7 +23,7 @@ status: retired
 locations:
   - site: es/madrid-atocha-cercanias
     status: retired
-    note: En el vestíbulo, junto a los tornos de acceso; fotografiado de 1989 a 1996.
+    note: En el vestíbulo, junto a los tornos de acceso; fotografiado en 1995 y 1996.
 photos:
   - id: via-libre-1995
     src: ./via-libre-1995.jpg
@@ -35,17 +35,6 @@ photos:
     place: Atocha Cercanías
     author: Vía Libre
     source: Revista Vía Libre, enero de 1995
-    license: rights-reserved-credited
-  - id: via-libre-1989
-    src: ./via-libre-1989.jpg
-    alt: >-
-      Dos viajeros de espaldas ante un tablero de salidas de fondo negro y
-      caracteres ámbar.
-    caption: Atocha Cercanías. «Panel de información en la estación de Atocha de Madrid», dice el pie. Publicada en 1989.
-    date: '1989-11'
-    place: Atocha Cercanías
-    author: Vía Libre
-    source: Revista Vía Libre, noviembre de 1989
     license: rights-reserved-credited
   - id: via-libre-1996
     src: ./via-libre-1996.jpg
@@ -79,13 +68,12 @@ pequeña que no se lee en las fotografías.
 ## Cómo es
 
 Cada fila anuncia un tren. La parte de Cercanías tiene la hora, el destino y
-la vía; la de Regionales y Largo Recorrido, además, el tipo de tren. En la
-fotografía de 1989 la cabecera es negra; en las de 1995 y 1996, azul, con el
-título y los nombres de las dos partes impresos.
+la vía; la de Regionales y Largo Recorrido, además, el tipo de tren. La
+cabecera es azul, con el título y los nombres de las dos partes impresos.
 
 ## Dónde y cuándo
 
-Las fotografías van de 1989 a 1996. Lo sustituyó el
+Las fotografías son de 1995 y 1996. Lo sustituyó el
 [panel de PAGE Ibérica](../../pendientes/#panel-del-vestíbulo-de-atocha-cercanías),
 con la misma división.
 

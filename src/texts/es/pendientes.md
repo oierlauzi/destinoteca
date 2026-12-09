@@ -66,25 +66,6 @@ placa llevan la de MP Electronics, como uno de Barcelona-Sants, o la de
 
 ## Ikusi
 
-### Tablero de salidas de alta velocidad
-
-Un tablero azul de ocho líneas titulado «Próximas salidas», que anuncia trenes
-hacia Andalucía y Ciudad Real y los llama «T.A.V.». Está aquí porque sus
-caracteres de cristal líquido son como los de los
-[carteles de andén de Ikusi de Atocha Cercanías](../catalogo/ikusi-anden-atocha/).
-
-Fotografías: Docutren,
-[FD_05733](https://archivo.docutren.com/uploads/r/fototeca-2/d/6/8/d68ec69c2aaa8e9cbea6391c3d8c873522671d1b35c0e3aa6707bbe600a9fe32/FD_05733_141.jpg)
-y
-[FD_05734](https://archivo.docutren.com/uploads/r/fototeca-2/f/3/f/f3ff31e5a6b293d76df2efee7c27c9afb2f41baa9619a8778893244f33d7a5bf/FD_05734_141.jpg).
-
-**Falta:**
-
-- **El lugar.** Debajo del tablero hay una tienda Rail-Press.
-- **La fecha.**
-- **Confirmar el fabricante.**
-- **El autor de las fotografías y sus derechos.**
-
 ### Panel de la pasarela de Atocha Cercanías
 
 En la fotografía que abre el dossier de Cercanías de *Vía Libre* de enero de

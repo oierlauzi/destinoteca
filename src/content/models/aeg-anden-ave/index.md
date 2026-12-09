@@ -278,9 +278,8 @@ Córdoba se fotografiaron en la estación antigua, antes de que abriera la
 nueva, en septiembre de 1994. En una
 fotografía de Sevilla-Santa Justa se ven dos sobre un mismo andén.
 
-En «Por documentar» hay un
-[tablero de salidas de cristal líquido](../../pendientes/#tablero-de-salidas-de-alta-velocidad)
-que anuncia trenes de esta línea y del que no se sabe ni el lugar ni la fecha.
+Un [tablero de salidas de cristal líquido](../ikusi-salidas-atocha/) de
+Atocha anuncia en unas fotografías trenes de esta línea.
 
 ## Una caja parecida en Alemania
 
