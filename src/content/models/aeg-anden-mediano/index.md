@@ -25,6 +25,21 @@ locations:
     status: retired
     note: Colgado de la pared del andén o sobre el andén; fotografiado de 1991 a 1992.
 photos:
+  - id: folleto-tren-ave-via-9
+    src: ./folleto-tren-ave-via-9.jpg
+    alt: >-
+      El indicador claro visto de cerca y en escorzo, con el número de la vía
+      en un círculo a un lado y una ventana oscura al otro, bajo una cubierta
+      de estación.
+    caption: >-
+      Vía 9, en un folleto escolar sobre el AVE, sin fecha. No dice la
+      estación. Detalle de una fotografía de baja resolución.
+    author: Alta Velocidad Española
+    sourceUrl: https://ave-altavelocidad.es/avecedario/pdf/A/FOL01-265.pdf
+    source: >-
+      Folleto «El tren AVE: propuesta de material didáctico para escolares»,
+      hoja 4 (AVEcedario, FOL 01-0265)
+    license: rights-reserved-credited
   - id: trenes-hoy-1991-santa-justa
     src: ./trenes-hoy-1991-santa-justa.jpg
     alt: >-
@@ -69,7 +84,7 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, julio de 1998
     license: rights-reserved-credited
-cover: via-libre-1992-santa-justa
+cover: folleto-tren-ave-via-9
 stage: stub
 ---
 
@@ -86,19 +101,22 @@ castellano e inglés.
 Es una caja alargada clara, colgada de la pared del andén o sobre el andén.
 A un lado lleva «Vía» y «Platform» y el número de la vía en un círculo, como
 los rótulos de vía de las estaciones de la línea; al otro, una ventana
-oscura con dos o tres renglones.
+oscura con una cabecera para la hora y dos renglones debajo.
 
 ## Dónde y cuándo
 
 Las fotografías de Santa Justa son de 1991 y 1992. Una de 1998, publicada en
 un reportaje sobre los Civis de Cercanías Madrid, muestra uno igual sobre la
-vía 9 de una estación que el pie no nombra.
+vía 9 de una estación que el pie no nombra. Otra, sin fecha, ilustra la hoja
+sobre la línea Madrid-Sevilla de un folleto escolar sobre el AVE, también con
+el indicador de la vía 9, y tampoco dice la estación.
 
 ## Lo que no se sabe
 
 - **Quién lo hizo y con qué tecnología escribe.** Se supone de cristal
   líquido, como los demás equipos de la familia.
-- **En qué estación se tomó la fotografía de 1998.**
+- **En qué estación se tomaron las fotografías de la vía 9**, la de 1998 y la
+  del folleto escolar, ni cuándo se publicó este.
 - **Cuándo se retiró.**
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).
