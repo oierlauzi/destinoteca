@@ -32,8 +32,9 @@ photos:
       en un círculo a un lado y una ventana oscura al otro, bajo una cubierta
       de estación.
     caption: >-
-      Vía 9, en un folleto escolar sobre el AVE, sin fecha. No dice la
-      estación. Detalle de una fotografía de baja resolución.
+      Sevilla-Santa Justa, vía 9, en un folleto escolar sobre el AVE, sin
+      fecha. Detalle de una fotografía de baja resolución.
+    place: Sevilla-Santa Justa
     author: Alta Velocidad Española
     sourceUrl: https://ave-altavelocidad.es/avecedario/pdf/A/FOL01-265.pdf
     source: >-
@@ -105,18 +106,18 @@ oscura con una cabecera para la hora y dos renglones debajo.
 
 ## Dónde y cuándo
 
-Las fotografías de Santa Justa son de 1991 y 1992. Una de 1998, publicada en
-un reportaje sobre los Civis de Cercanías Madrid, muestra uno igual sobre la
-vía 9 de una estación que el pie no nombra. Otra, sin fecha, ilustra la hoja
-sobre la línea Madrid-Sevilla de un folleto escolar sobre el AVE, también con
-el indicador de la vía 9, y tampoco dice la estación.
+Las fotografías de Santa Justa son de 1991 y 1992. Otra, sin fecha, es de la
+vía 9 y ilustra la hoja sobre la línea Madrid-Sevilla de un folleto escolar
+sobre el AVE; el folleto no nombra la estación, pero es Santa Justa. Una de
+1998, publicada en un reportaje sobre los Civis de Cercanías Madrid, muestra
+uno igual sobre la vía 9 de una estación que el pie no nombra.
 
 ## Lo que no se sabe
 
 - **Quién lo hizo y con qué tecnología escribe.** Se supone de cristal
   líquido, como los demás equipos de la familia.
-- **En qué estación se tomaron las fotografías de la vía 9**, la de 1998 y la
-  del folleto escolar, ni cuándo se publicó este.
+- **En qué estación se tomó la fotografía de 1998**, y cuándo se publicó el
+  folleto escolar.
 - **Cuándo se retiró.**
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).
