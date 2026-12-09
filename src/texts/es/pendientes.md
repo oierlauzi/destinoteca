@@ -85,23 +85,6 @@ y
 - **Confirmar el fabricante.**
 - **El autor de las fotografías y sus derechos.**
 
-### Tablero del vestíbulo de Atocha Cercanías
-
-En el vestíbulo, junto a los tornos de acceso, colgaba un tablero «Próximas
-salidas» de cristal líquido, con dos partes: «Cercanías» a la izquierda y
-«Regionales y Largo Recorrido» a la derecha. La misma división tenía el
-[panel de PAGE Ibérica](#panel-del-vestíbulo-de-atocha-cercanías) del mismo
-vestíbulo.
-
-Fotografía: Docutren,
-[FD_05799](https://archivo.docutren.com/uploads/r/fototeca-2/3/0/7/307bcb5e27b6f43415501cee63d9ffe39414cbac95b63af6f6d1c0e9462d1c30/FD_05799_141.jpg).
-
-**Falta:**
-
-- **Una fotografía de más calidad.** La que se conoce es demasiado pequeña
-  para leer el tablero.
-- **El autor de la fotografía y sus derechos.**
-
 ### Panel de la pasarela de Atocha Cercanías
 
 En la fotografía que abre el dossier de Cercanías de *Vía Libre* de enero de
@@ -172,16 +155,11 @@ en Alicante, Zaragoza-El Portillo, Gijón e Irún (marzo de 1992) y, con paneles
 de cristal líquido, en Lorca, Logroño, Cáceres, Mérida y Badajoz (diciembre de
 1994).
 
-Para Zaragoza-El Portillo hay una posible fotografía en la
-[Fototeca de Docutren](https://archivo.docutren.com/uploads/r/fototeca-2/a/f/3/af35000579dd22549ca18b0acff17c598195f6791ed315b7ae4f22017958d3b3/FD_05804_141.jpg)
-(referencia FD_05804_141): un panel de salidas y llegadas de cristal líquido de
-caracteres sueltos, como el de AENA. Podría ser el sistema de Ikusi que cita
-*Vía Libre*, pero nada en la imagen lo confirma.
+El tablero de Zaragoza-El Portillo ya tiene
+[ficha](../catalogo/ikusi-zaragoza-el-portillo/).
 
 **Falta:**
 
-- **Confirmar que el panel de Zaragoza-El Portillo es de Ikusi**, y el autor,
-  la fecha y la licencia de la fotografía de Docutren.
 - **Fotografías de las demás estaciones.** No se conoce ninguna.
 
 ## MP Electronics
@@ -266,6 +244,8 @@ de LED bajo cada bloque y a todo lo ancho. Las líneas flip-dot escriben con la
 misma tipografía que los
 [teleindicadores de andén](../catalogo/page-iberica-anden-atocha/) de la
 estación.
+Sustituyó al [tablero de Ikusi](../catalogo/ikusi-vestibulo-atocha/), que
+tenía la misma división.
 
 ![El panel gris del vestíbulo de Atocha Cercanías sobre las taquillas, con gente pasando por delante.](./pendientes/page-iberica-vestibulo-atocha.jpg)
 
