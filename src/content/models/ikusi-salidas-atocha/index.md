@@ -22,7 +22,7 @@ status: retired
 locations:
   - placeName: Madrid-Atocha
     status: retired
-    note: Sobre una tienda Rail-Press; fotografiado en 1989.
+    note: Sobre una tienda Rail-Press; fotografiado en 1989 y con trenes de alta velocidad.
 photos:
   - id: via-libre-1989
     src: ./via-libre-1989.jpg
@@ -35,15 +35,28 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, noviembre de 1989
     license: rights-reserved-credited
-references:
-  - title: Fototeca, FD_05733
+  - id: fototeca-tav
+    src: ./fototeca-tav.jpg
+    alt: >-
+      El tablero «Próximas salidas» encendido, colgado sobre una tienda
+      Rail-Press.
+    caption: Atocha, con trenes de alta velocidad hacia Andalucía.
+    place: Madrid-Atocha
     author: Fundación de los Ferrocarriles Españoles
-    url: https://archivo.docutren.com/uploads/r/fototeca-2/d/6/8/d68ec69c2aaa8e9cbea6391c3d8c873522671d1b35c0e3aa6707bbe600a9fe32/FD_05733_141.jpg
-    note: El tablero anunciando trenes «T.A.V.» hacia Andalucía y Ciudad Real.
-  - title: Fototeca, FD_05734
+    sourceUrl: https://archivo.docutren.com/uploads/r/fototeca-2/d/6/8/d68ec69c2aaa8e9cbea6391c3d8c873522671d1b35c0e3aa6707bbe600a9fe32/FD_05733_141.jpg
+    source: Fototeca, FD_05733
+    license: rights-reserved-credited
+  - id: fototeca-tav-cerca
+    src: ./fototeca-tav-cerca.jpg
+    alt: >-
+      Las líneas del tablero de cerca, con caracteres amarillos sobre módulos
+      oscuros.
+    caption: Atocha. El mismo tablero, de cerca.
+    place: Madrid-Atocha
     author: Fundación de los Ferrocarriles Españoles
-    url: https://archivo.docutren.com/uploads/r/fototeca-2/f/3/f/f3ff31e5a6b293d76df2efee7c27c9afb2f41baa9619a8778893244f33d7a5bf/FD_05734_141.jpg
-    note: Otra fotografía del tablero, con la tienda Rail-Press debajo.
+    sourceUrl: https://archivo.docutren.com/uploads/r/fototeca-2/f/3/f/f3ff31e5a6b293d76df2efee7c27c9afb2f41baa9619a8778893244f33d7a5bf/FD_05734_141.jpg
+    source: Fototeca, FD_05734
+    license: rights-reserved-credited
 stage: stub
 ---
 
@@ -59,12 +72,9 @@ tenía dos partes.
 
 *Vía Libre* lo publicó en noviembre de 1989, con el pie «Panel de información
 en la estación de Atocha de Madrid», anunciando trenes de Cercanías. En dos
-fotografías de la Fototeca de la Fundación de los Ferrocarriles Españoles,
-[FD_05733](https://archivo.docutren.com/uploads/r/fototeca-2/d/6/8/d68ec69c2aaa8e9cbea6391c3d8c873522671d1b35c0e3aa6707bbe600a9fe32/FD_05733_141.jpg)
-y
-[FD_05734](https://archivo.docutren.com/uploads/r/fototeca-2/f/3/f/f3ff31e5a6b293d76df2efee7c27c9afb2f41baa9619a8778893244f33d7a5bf/FD_05734_141.jpg),
-sin fecha, anuncia trenes hacia Andalucía y Ciudad Real, a los que llama
-«T.A.V.», y tiene debajo una tienda Rail-Press.
+fotografías sin fecha de la Fototeca de la Fundación de los Ferrocarriles
+Españoles anuncia trenes de alta velocidad hacia Andalucía y Ciudad Real, así
+que siguió en servicio al menos hasta la apertura de la línea, en 1992.
 
 ## Lo que no se sabe
 
