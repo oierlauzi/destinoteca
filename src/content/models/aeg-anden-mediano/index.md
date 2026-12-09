@@ -23,7 +23,7 @@ status: retired
 locations:
   - site: es/sevilla-santa-justa
     status: retired
-    note: Colgado de la pared del andén o sobre el andén; fotografiado de 1991 a 1992.
+    note: Colgado de la pared del andén o sobre el andén; fotografiado de 1991 a 1998.
 photos:
   - id: folleto-tren-ave-via-9
     src: ./folleto-tren-ave-via-9.jpg
@@ -80,8 +80,9 @@ photos:
     alt: >-
       Un andén visto desde arriba en hora punta, con un tren de Cercanías a la
       izquierda y, a la derecha, un indicador claro con el número de la vía.
-    caption: Vía 9, en un reportaje sobre los Civis de Cercanías Madrid. Publicada en 1998; el pie no dice la estación.
+    caption: Sevilla-Santa Justa, vía 9, en un reportaje sobre los Civis de Cercanías Madrid. Publicada en 1998; el pie no dice la estación.
     date: '1998-07'
+    place: Sevilla-Santa Justa
     author: Vía Libre
     source: Revista Vía Libre, julio de 1998
     license: rights-reserved-credited
@@ -91,8 +92,7 @@ stage: stub
 
 Indicador de andén de caja clara, con el número de la vía impreso a un lado.
 Se fotografió en los andenes de Sevilla-Santa Justa en 1991, el año en que se
-abrió la estación, y en 1992, cuando llegó el AVE. No se le ha visto marca ni
-se lee lo que escribe: se incluye entre los
+abrió la estación, en 1992, cuando llegó el AVE, y aún en 1998. No se le ha visto marca ni se lee lo que escribe: se incluye entre los
 [equipos del AVE](../../familias/aeg-ave/) de [AEG](../../fabricantes/aeg/)
 porque se colgó en la misma línea y con la misma rotulación de vía, en
 castellano e inglés.
@@ -106,18 +106,17 @@ oscura con una cabecera para la hora y dos renglones debajo.
 
 ## Dónde y cuándo
 
-Las fotografías de Santa Justa son de 1991 y 1992. Otra, sin fecha, es de la
+Las fotografías más antiguas son de 1991 y 1992. Otra, sin fecha, es de la
 vía 9 y ilustra la hoja sobre la línea Madrid-Sevilla de un folleto escolar
-sobre el AVE; el folleto no nombra la estación, pero es Santa Justa. Una de
-1998, publicada en un reportaje sobre los Civis de Cercanías Madrid, muestra
-uno igual sobre la vía 9 de una estación que el pie no nombra.
+sobre el AVE. Una de 1998, publicada en un reportaje sobre los Civis de
+Cercanías Madrid, muestra uno igual sobre la vía 9. Ni el folleto ni el pie de
+la de 1998 nombran la estación, pero ambas son de Santa Justa.
 
 ## Lo que no se sabe
 
 - **Quién lo hizo y con qué tecnología escribe.** Se supone de cristal
   líquido, como los demás equipos de la familia.
-- **En qué estación se tomó la fotografía de 1998**, y cuándo se publicó el
-  folleto escolar.
+- **Cuándo se publicó el folleto escolar.**
 - **Cuándo se retiró.**
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).
