@@ -279,30 +279,6 @@ crédito.
   apagadas o apenas se leen.
 - **Más fotografías, sobre todo de cerca.**
 
-### Tablero de llegadas y salidas en castellano y catalán
-
-Un tablero «Próximas llegadas y salidas / Properes arribades i sortides»,
-fotografiado en los anuncios de PAGE Ibérica en *Vía Libre* en 1989. Anuncia
-trenes de Lérida, Cervera, Tarragona y Pobla de Segur. *Trenes Hoy* (n.º 11)
-cuenta que Lleida estrenó teleindicadores automáticos en castellano y catalán.
-
-**Falta:**
-
-- **Confirmar que es Lleida y que es el mismo equipo.**
-- **Fotografías.**
-
-### Indicador de vía de Cercanías con destino Orduña
-
-Un indicador de vía con la placa de PAGE Ibérica, fotografiado en los mismos
-anuncios de 1989. Anuncia un Cercanías a Orduña, destino del núcleo de Bilbao,
-y lleva una fila roja de texto. *Trenes Hoy* (n.º 3) cuenta que Bilbao-Abando
-estrenó teleindicadores en el vestíbulo y los andenes en 1987.
-
-**Falta:**
-
-- **La estación.**
-- **Fotografías.**
-
 ### Alcázar de San Juan
 
 *Trenes Hoy* (n.º 23) menciona una partida de teleindicadores para la

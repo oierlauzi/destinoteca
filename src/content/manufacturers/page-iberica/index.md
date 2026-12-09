@@ -30,3 +30,10 @@ edificios inteligentes.
 
 Su logotipo es un globo cuya mitad derecha es un óvalo blanco dentro de un
 rectángulo azul, junto a la palabra «PAGE» en cursiva.
+
+![Anuncio a toda página de PAGE Ibérica, con un tablero de llegadas y salidas y un indicador de vía.](./anuncio-via-libre-1989.jpg)
+
+Anuncio de PAGE Ibérica en *Vía Libre*, octubre de 1989, con el
+[tablero de Lleida](../../catalogo/page-iberica-lleida/) y un
+[indicador de vía de Bilbao-Abando](../../catalogo/page-iberica-anden-abando/).
+Derechos reservados, reproducido con crédito.

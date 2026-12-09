@@ -36,5 +36,15 @@ público».
 Fotografía: Diego F., en *Vía Libre*, diciembre de 1992. Derechos
 reservados, reproducida con crédito.
 
+En diciembre de 1989 se anunciaba en *Vía Libre* con sus sistemas de
+seguridad integral, sobre una fotografía de los
+[carteles de andén](../../catalogo/ikusi-anden-atocha-dos-vias/) de Atocha
+Cercanías.
+
+![Anuncio a toda página de Ikusi, con una fotografía de un andén de Atocha Cercanías y otra de un pupitre de control con monitores.](./anuncio-via-libre-1989.jpg)
+
+Anuncio de Ikusi en *Vía Libre*, diciembre de 1989. Derechos reservados,
+reproducido con crédito.
+
 Fuentes: *Vía Libre*, noviembre de 1991, marzo y diciembre de 1992,
 diciembre de 1994, febrero de 1996 y abril de 1997.
