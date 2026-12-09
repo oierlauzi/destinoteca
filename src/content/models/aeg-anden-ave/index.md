@@ -158,6 +158,18 @@ photos:
     author: Grupo Joly
     source: grupojoly.com
     license: rights-reserved-credited
+  - id: santa-justa-fcc
+    src: ./santa-justa-fcc.jpg
+    alt: >-
+      Un andén de Santa Justa casi vacío bajo la cubierta de arcos, con un
+      tren AVE al fondo y, colgado en alto a la izquierda, un conjunto de
+      pantalla y reloj.
+    caption: Sevilla-Santa Justa. El reloj va a la derecha de la pantalla.
+    place: Sevilla-Santa Justa
+    author: FCC
+    sourceUrl: https://www.ciudadfcc.com/documents/14171717/18122145/B2%20SantaJusta.jpg/e627bb5f-a9f9-3f1f-4136-3f49b9749467?1.0
+    source: ciudadfcc.com
+    license: rights-reserved-credited
   - id: santa-justa-andenes-2008
     src: ./santa-justa-andenes-2008.jpg
     alt: >-
