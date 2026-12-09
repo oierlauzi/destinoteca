@@ -100,7 +100,7 @@ Se conocen tres en servicio y uno ya retirado:
 En Atocha Cercanías sustituyeron a otros equipos: en los andenes, a los
 [carteles de cristal líquido de Ikusi](../../catalogo/ikusi-anden-atocha/),
 fotografiados en servicio entre 1989 y 1997; en el vestíbulo, a un
-[tablero de Ikusi](../../pendientes/#tablero-del-vestíbulo-de-atocha-cercanías),
+[tablero de Ikusi](../../catalogo/ikusi-vestibulo-atocha/),
 y en la pasarela, a un
 [panel de varias líneas](../../pendientes/#panel-de-la-pasarela-de-atocha-cercanías)
 que todavía está por documentar. No se sabe cuándo: en una fotografía

@@ -66,42 +66,6 @@ placa llevan la de MP Electronics, como uno de Barcelona-Sants, o la de
 
 ## Ikusi
 
-### Tablero de salidas de alta velocidad
-
-Un tablero azul de ocho líneas titulado «Próximas salidas», que anuncia trenes
-hacia Andalucía y Ciudad Real y los llama «T.A.V.». Está aquí porque sus
-caracteres de cristal líquido son como los de los
-[carteles de andén de Ikusi de Atocha Cercanías](../catalogo/ikusi-anden-atocha/).
-
-Fotografías: Docutren,
-[FD_05733](https://archivo.docutren.com/uploads/r/fototeca-2/d/6/8/d68ec69c2aaa8e9cbea6391c3d8c873522671d1b35c0e3aa6707bbe600a9fe32/FD_05733_141.jpg)
-y
-[FD_05734](https://archivo.docutren.com/uploads/r/fototeca-2/f/3/f/f3ff31e5a6b293d76df2efee7c27c9afb2f41baa9619a8778893244f33d7a5bf/FD_05734_141.jpg).
-
-**Falta:**
-
-- **El lugar.** Debajo del tablero hay una tienda Rail-Press.
-- **La fecha.**
-- **Confirmar el fabricante.**
-- **El autor de las fotografías y sus derechos.**
-
-### Tablero del vestíbulo de Atocha Cercanías
-
-En el vestíbulo, junto a los tornos de acceso, colgaba un tablero «Próximas
-salidas» de cristal líquido, con dos partes: «Cercanías» a la izquierda y
-«Regionales y Largo Recorrido» a la derecha. La misma división tenía el
-[panel de PAGE Ibérica](#panel-del-vestíbulo-de-atocha-cercanías) del mismo
-vestíbulo.
-
-Fotografía: Docutren,
-[FD_05799](https://archivo.docutren.com/uploads/r/fototeca-2/3/0/7/307bcb5e27b6f43415501cee63d9ffe39414cbac95b63af6f6d1c0e9462d1c30/FD_05799_141.jpg).
-
-**Falta:**
-
-- **Una fotografía de más calidad.** La que se conoce es demasiado pequeña
-  para leer el tablero.
-- **El autor de la fotografía y sus derechos.**
-
 ### Panel de la pasarela de Atocha Cercanías
 
 En la fotografía que abre el dossier de Cercanías de *Vía Libre* de enero de
@@ -172,16 +136,11 @@ en Alicante, Zaragoza-El Portillo, Gijón e Irún (marzo de 1992) y, con paneles
 de cristal líquido, en Lorca, Logroño, Cáceres, Mérida y Badajoz (diciembre de
 1994).
 
-Para Zaragoza-El Portillo hay una posible fotografía en la
-[Fototeca de Docutren](https://archivo.docutren.com/uploads/r/fototeca-2/a/f/3/af35000579dd22549ca18b0acff17c598195f6791ed315b7ae4f22017958d3b3/FD_05804_141.jpg)
-(referencia FD_05804_141): un panel de salidas y llegadas de cristal líquido de
-caracteres sueltos, como el de AENA. Podría ser el sistema de Ikusi que cita
-*Vía Libre*, pero nada en la imagen lo confirma.
+El tablero de Zaragoza-El Portillo ya tiene
+[ficha](../catalogo/ikusi-zaragoza-el-portillo/).
 
 **Falta:**
 
-- **Confirmar que el panel de Zaragoza-El Portillo es de Ikusi**, y el autor,
-  la fecha y la licencia de la fotografía de Docutren.
 - **Fotografías de las demás estaciones.** No se conoce ninguna.
 
 ## MP Electronics
@@ -266,6 +225,8 @@ de LED bajo cada bloque y a todo lo ancho. Las líneas flip-dot escriben con la
 misma tipografía que los
 [teleindicadores de andén](../catalogo/page-iberica-anden-atocha/) de la
 estación.
+Sustituyó al [tablero de Ikusi](../catalogo/ikusi-vestibulo-atocha/), que
+tenía la misma división.
 
 ![El panel gris del vestíbulo de Atocha Cercanías sobre las taquillas, con gente pasando por delante.](./pendientes/page-iberica-vestibulo-atocha.jpg)
 
@@ -279,30 +240,6 @@ crédito.
   apagadas o apenas se leen.
 - **Más fotografías, sobre todo de cerca.**
 
-### Tablero de llegadas y salidas en castellano y catalán
-
-Un tablero «Próximas llegadas y salidas / Properes arribades i sortides»,
-fotografiado en los anuncios de PAGE Ibérica en *Vía Libre* en 1989. Anuncia
-trenes de Lérida, Cervera, Tarragona y Pobla de Segur. *Trenes Hoy* (n.º 11)
-cuenta que Lleida estrenó teleindicadores automáticos en castellano y catalán.
-
-**Falta:**
-
-- **Confirmar que es Lleida y que es el mismo equipo.**
-- **Fotografías.**
-
-### Indicador de vía de Cercanías con destino Orduña
-
-Un indicador de vía con la placa de PAGE Ibérica, fotografiado en los mismos
-anuncios de 1989. Anuncia un Cercanías a Orduña, destino del núcleo de Bilbao,
-y lleva una fila roja de texto. *Trenes Hoy* (n.º 3) cuenta que Bilbao-Abando
-estrenó teleindicadores en el vestíbulo y los andenes en 1987.
-
-**Falta:**
-
-- **La estación.**
-- **Fotografías.**
-
 ### Alcázar de San Juan
 
 *Trenes Hoy* (n.º 23) menciona una partida de teleindicadores para la
@@ -314,44 +251,6 @@ estación de Alcázar de San Juan, a cargo de PAGE Ibérica.
 - **Fotografías.**
 
 ## Solari
-
-### Barcelona-Sants
-
-Según *Vía Libre* (noviembre de 1989), el sistema de información al público
-de Barcelona-Sants lo instaló en 1980 VEMISA, representante de Solari. El
-artículo muestra un tablero de paletas «Sortides trajecte llarg» y los doce
-indicadores de vía nuevos, de doble cara, con matriz de puntos
-electromecánicos y una línea de diodos.
-
-**Falta:**
-
-- **Fotografías de los equipos.**
-- **Cuándo se retiraron.**
-
-### Tablero de llegadas de Rodalies de Barcelona
-
-Un tablero de paletas de llegadas, con las columnas «Tren» y
-«Procedencia / Procedència» y placas rojas de «Rodalies». Sale en un reportaje
-de RTVE emitido en 1999, hacia el minuto 23:51, que no dice en qué estación
-está. Unos primeros planos dejan ver el orden de las cuarenta paletas de un
-carácter: el blanco, las cifras, el alfabeto y, al final, «-», «.» y «Ñ». Está
-aquí porque sus paletas se parecen a las de los
-[paneles de Chamartín](../catalogo/solari-renfe-largo-recorrido/).
-
-![Un tablero de paletas oscuro de cinco filas, con una placa roja a la izquierda de cada una y nombres en letras blancas a la derecha.](./pendientes/solari-rodalies-procedencia.jpg)
-
-![Las paletas de tres filas de un tablero, de cerca, con las de la fila del medio cayendo.](./pendientes/solari-rodalies-paletas.jpg)
-
-Fotogramas: RTVE, de [«Viajeros al tren», «El tren de todos los días»](https://www.rtve.es/play/videos/viajeros-al-tren/tren-todos-dias-06-07-1999-caminero/),
-emitido en 1999. Derechos reservados, reproducidos con crédito. El del tablero
-entero es un fotograma compuesto.
-
-**Falta:**
-
-- **La estación.**
-- **Confirmar el fabricante.**
-- **Fotografías del tablero entero.**
-- **Cuándo se instaló y cuándo se retiró.**
 
 ### Relojes de andén de Chamartín
 
@@ -453,13 +352,29 @@ Un [tuit de @martnmontn](https://x.com/martnmontn/status/2127352453746085933)
 muestra este mismo cartel; el tuit no se pudo leer al recogerlo, así que no se
 sabe la estación ni el contenido de sus fotografías.
 
+Ya colgaban en 1999. *Carril* publicó en febrero de ese año una fotografía
+de la estación nueva de Avinguda del Cid, en la prolongación de la línea 3,
+y *Vía Libre*, en abril, otra de una estación subterránea del Metro de
+Valencia que el pie no nombra. En las dos, el cartel lleva arriba el reloj y
+el rótulo «Pròximes eixides».
+
+![Un tren de Metrovalencia parado en un andén subterráneo, con un cartel colgado del techo al fondo.](./pendientes/fgv-avinguda-del-cid-1999.jpg)
+
+Fotografía: Carlos Royo Muñoz-Reja, 6 de enero de 1999, en *Carril*, n.º 52,
+febrero de 1999. Derechos reservados, reproducida con crédito.
+
+![Un tren de Metrovalencia en un andén subterráneo, con viajeros y un cartel colgado del techo sobre el andén.](./pendientes/fgv-via-libre-1999.jpg)
+
+Fotografía: *Vía Libre*, abril de 1999. Derechos reservados, reproducida con
+crédito.
+
 **Falta:**
 
 - **El fabricante.** Lo diría una fotografía en la que se lea la placa.
 - **La estación de la fotografía de Reddit y la del tuit.**
 - **En qué otras paradas hay carteles como este.**
-- **Los autores de las fotografías, sus fechas y sus derechos.** Hasta tenerlos
-  no se incluyen en el archivo.
+- **Los autores de las fotografías de Reddit y del blog, sus fechas y sus
+  derechos.** Hasta tenerlos no se incluyen en el archivo.
 - **Más fotografías, de cerca y de frente.**
 - **Si los discos son electromagnéticos.**
 

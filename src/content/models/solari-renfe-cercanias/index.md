@@ -37,6 +37,17 @@ photos:
     author: Archivo Renfe
     source: Facebook (Bvemike)
     license: rights-reserved-credited
+  - id: trenes-hoy-1988
+    src: ./trenes-hoy-1988.jpg
+    alt: >-
+      Viajeros con maletas cruzando el vestíbulo de Chamartín, bajo una larga
+      fila de paneles de paletas.
+    caption: Chamartín, con el panel de Cercanías a la izquierda. Publicada en 1988.
+    date: '1988-06'
+    place: Madrid Chamartín
+    author: Trenes Hoy
+    source: Revista Trenes Hoy, n.º 15, junio de 1988
+    license: rights-reserved-credited
 references:
   - title: Nuevos indicadores de vía en la estación de Sants
     author: José Luis Ordóñez
@@ -80,10 +91,12 @@ Cada fila anuncia un tren a su paso por la estación:
 En la fotografía de 1995 cuelga a la izquierda del panel de largo
 recorrido. El artículo de *Vía Libre*, de 1989, cuenta tableros de cercanías
 entre los equipos de esos sistemas, pero no dice desde cuándo estaba este.
+Ya colgaba en 1988: lo muestra una fotografía de *Trenes Hoy* de ese año.
 
 ## Lo que no se sabe
 
-- **Cuándo se instaló y cuándo se retiró.**
+- **Cuándo se instaló y cuándo se retiró.** Las fotografías van de 1988 a
+  1995.
 - **Con cuánta antelación empezaban a parpadear las luces.**
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).

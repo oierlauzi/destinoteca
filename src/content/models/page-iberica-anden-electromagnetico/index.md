@@ -34,7 +34,7 @@ locations:
     note: Colgado del techo del andén subterráneo. Fotografiado en 1994.
   - site: es/mostoles
     status: retired
-    note: Fotografiado en servicio en 1997.
+    note: Fotografiado aún en montaje en mayo de 1994, y en servicio en 1997.
   - site: es/villalba
     status: retired
     note: Fotografiado en servicio en 1997, montado sobre poste.
@@ -102,7 +102,7 @@ photos:
     alt: >-
       Un cartel colgado del techo del andén subterráneo de Embajadores, con
       dos hombres posando debajo.
-    caption: Embajadores, 1994. La fotografía más antigua que se conoce del cartel.
+    caption: Embajadores, 1994.
     date: '1994'
     place: Embajadores
     author: Luna
@@ -295,6 +295,17 @@ photos:
     sourceUrl: https://maps.app.goo.gl/ZfKrVdkBpczTezoz9
     source: Google Maps
     license: rights-reserved-credited
+  - id: mostoles-1994
+    src: ./mostoles-1994.jpg
+    alt: >-
+      Un viajero leyendo, sentado en un banco del andén de Móstoles, con un
+      tren de Cercanías al fondo y un cartel colgado de la marquesina.
+    caption: Móstoles, con el cartel aún en montaje. Publicada en mayo de 1994.
+    date: '1994-05'
+    place: Móstoles
+    author: Vía Libre
+    source: Revista Vía Libre, mayo de 1994
+    license: rights-reserved-credited
 cover: via-libre-1997
 references:
   - title: renfe-flipdot-re. Ingeniería inversa de un teleindicador PAGE Ibérica PI-T100-M
@@ -394,9 +405,10 @@ tren, separadas por comas, a unas cincuenta columnas de puntos por segundo.
 
 ## Dónde y cuándo
 
-La fotografía más antigua que se conoce es de 1994, en Embajadores, el año de
-la instalación piloto de la línea C-5; las de Móstoles y Villalba son de
-1997. Cuelga de la marquesina o va sobre un poste, y en El Goloso y Tres
+Las fotografías más antiguas que se conocen son de 1994, el año de la
+instalación piloto de la línea C-5: una de Embajadores y otra de Móstoles,
+publicada en mayo, con el cartel todavía en montaje. Las siguientes, de
+Móstoles y Villalba, son de 1997. Cuelga de la marquesina o va sobre un poste, y en El Goloso y Tres
 Cantos, por parejas, uno por vía, con un reloj de estación entre ambos.
 
 El de Pitis se fotografió en servicio en 2026; en junio de ese año se

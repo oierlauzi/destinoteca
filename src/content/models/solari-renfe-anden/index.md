@@ -129,6 +129,28 @@ photos:
     sourceUrl: https://ecomovilidad.net/madrid/imagen-de-la-semana-los-indicadores-de-chamartin/
     source: ecomovilidad.net
     license: rights-reserved-credited
+  - id: trenes-hoy-1987-vias-18-19
+    src: ./trenes-hoy-1987-vias-18-19.jpg
+    alt: >-
+      Dos indicadores de paletas de caja rojiza, colgados uno junto al otro,
+      vistos de cerca desde abajo.
+    caption: Chamartín, vías 18 y 19. Publicada en 1987.
+    date: '1987-10'
+    place: Madrid Chamartín
+    author: MAN
+    source: Revista Trenes Hoy, n.º 7, octubre de 1987
+    license: rights-reserved-credited
+  - id: trenes-hoy-1987-anden
+    src: ./trenes-hoy-1987-anden.jpg
+    alt: >-
+      Viajeros subiendo a un tren de coches azules en un andén, con un
+      indicador de paletas colgado de la marquesina al fondo.
+    caption: Chamartín. Publicada en 1987.
+    date: '1987-10'
+    place: Madrid Chamartín
+    author: MAN
+    source: Revista Trenes Hoy, n.º 7, octubre de 1987
+    license: rights-reserved-credited
 cover: chamartin-anos-90-renfe
 references:
   - title: 'Imagen de la semana: los indicadores de Chamartín'
@@ -153,7 +175,7 @@ Que era de [Solari](../../fabricantes/solari/), como los paneles del
 vestíbulo, lo sostienen solo testimonios orales: *Vía Libre* dice que el
 sistema de información al público de Chamartín lo instaló en 1975 VEMISA,
 representante de Solari en España, pero no quién hizo los indicadores de los
-andenes. Las fotografías van de los años ochenta a 2010.
+andenes. Las fotografías fechadas van de 1987 a 2010.
 
 ## Cómo es
 
@@ -168,8 +190,8 @@ destino.
 
 ## Dónde y cuándo
 
-En Chamartín colgaban de las marquesinas; en las fotografías de los años
-noventa tienen al lado monitores de tubo. En la estación del Norte colgaban
+En Chamartín colgaban de las marquesinas, y así los fotografió *Trenes
+Hoy* en 1987; en las fotografías de los años noventa tienen al lado monitores de tubo. En la estación del Norte colgaban
 del brazo de un poste, y así se fotografiaron en 1989.
 
 Se retiraron de Chamartín a principios de 2010, durante la renovación de las
