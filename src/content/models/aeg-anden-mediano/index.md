@@ -41,6 +41,18 @@ photos:
       Folleto «El tren AVE: propuesta de material didáctico para escolares»,
       hoja 4 (AVEcedario, FOL 01-0265)
     license: rights-reserved-credited
+  - id: santa-justa-via-7-solano
+    src: ./santa-justa-via-7-solano.jpg
+    alt: >-
+      Un andén vacío de Santa Justa bajo la cubierta de arcos y, colgado
+      junto a un pilar, el indicador claro con el número de la vía en un
+      círculo.
+    caption: Sevilla-Santa Justa, vía 7, sin fecha.
+    place: Sevilla-Santa Justa
+    author: Eduardo Sánchez Solano
+    sourceUrl: https://www.facebook.com/photo/?fbid=3857414404331267&set=a.619357628136977
+    source: Facebook, compartida por su hijo Jose Mari Sánchez
+    license: rights-reserved-credited
   - id: trenes-hoy-1991-santa-justa
     src: ./trenes-hoy-1991-santa-justa.jpg
     alt: >-
@@ -101,8 +113,10 @@ castellano e inglés.
 
 Es una caja alargada clara, colgada de la pared del andén o sobre el andén.
 A un lado lleva «Vía» y «Platform» y el número de la vía en un círculo, como
-los rótulos de vía de las estaciones de la línea; al otro, una ventana
-oscura con una cabecera para la hora y dos renglones debajo.
+los rótulos de vía de las estaciones de la línea; al otro, una ventana con
+«Hora» y «Time» impresos junto a un campo para la hora y dos renglones
+debajo. En la fotografía más nítida, la de la vía 7, se ve además una franja
+estrecha al pie de la ventana.
 
 ## Dónde y cuándo
 
@@ -110,7 +124,8 @@ Las fotografías más antiguas son de 1991 y 1992. Otra, sin fecha, es de la
 vía 9 y ilustra la hoja sobre la línea Madrid-Sevilla de un folleto escolar
 sobre el AVE. Una de 1998, publicada en un reportaje sobre los Civis de
 Cercanías Madrid, muestra uno igual sobre la vía 9. Ni el folleto ni el pie de
-la de 1998 nombran la estación, pero ambas son de Santa Justa.
+la de 1998 nombran la estación, pero ambas son de Santa Justa. Otra, sin fecha
+y con el andén vacío, es de la vía 7; la tomó Eduardo Sánchez Solano.
 
 ## Lo que no se sabe
 

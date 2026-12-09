@@ -59,6 +59,7 @@ export const LICENSES = [
   'cc-by-4.0',
   'cc-by-sa-4.0',
   'cc-by-sa-3.0',
+  'cc-by-sa-2.0',
   'cc-by-nc-sa-4.0',
   'rights-reserved-credited',
 ] as const;
@@ -72,6 +73,7 @@ export const LICENSE_URLS: Partial<Record<License, string>> = {
   'cc-by-4.0': 'https://creativecommons.org/licenses/by/4.0/deed.es',
   'cc-by-sa-4.0': 'https://creativecommons.org/licenses/by-sa/4.0/deed.es',
   'cc-by-sa-3.0': 'https://creativecommons.org/licenses/by-sa/3.0/deed.es',
+  'cc-by-sa-2.0': 'https://creativecommons.org/licenses/by-sa/2.0/deed.es',
   'cc-by-nc-sa-4.0': 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es',
 };
 

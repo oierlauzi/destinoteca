@@ -52,6 +52,7 @@ export const catalog: Record<string, string> = {
   'catalog.license.cc-by-4.0': 'CC BY 4.0',
   'catalog.license.cc-by-sa-4.0': 'CC BY-SA 4.0',
   'catalog.license.cc-by-sa-3.0': 'CC BY-SA 3.0',
+  'catalog.license.cc-by-sa-2.0': 'CC BY-SA 2.0',
   'catalog.license.cc-by-nc-sa-4.0': 'CC BY-NC-SA 4.0',
   'catalog.license.rights-reserved-credited': 'Derechos reservados, reproducida con crédito',
   'catalog.stage.stub': 'Esbozo',

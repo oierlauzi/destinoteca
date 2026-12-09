@@ -158,6 +158,19 @@ photos:
     author: Grupo Joly
     source: grupojoly.com
     license: rights-reserved-credited
+  - id: santa-justa-andenes-2008
+    src: ./santa-justa-andenes-2008.jpg
+    alt: >-
+      Los andenes de Santa Justa vistos desde lo alto, bajo la cubierta de
+      arcos, con varios conjuntos de reloj y pantalla de marco azul colgados
+      sobre los andenes, entre trenes de Cercanías y AVE.
+    caption: Sevilla-Santa Justa, 2008. Varios conjuntos en los andenes.
+    date: '2008-01-05'
+    place: Sevilla-Santa Justa
+    author: peribanyez
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Santa_Justa_andenes_general.jpg
+    source: Wikimedia Commons, desde Flickr
+    license: cc-by-sa-2.0
   - id: nuernberg-nordbahnhof
     src: ./nuernberg-nordbahnhof.jpg
     alt: >-
@@ -276,7 +289,8 @@ Expo 92, en La Cartuja. RTVE filmó uno en Ciudad Real en 1999.
 Iban colgados de la estructura de la estación o del brazo de un poste. En
 Córdoba se fotografiaron en la estación antigua, antes de que abriera la
 nueva, en septiembre de 1994. En una
-fotografía de Sevilla-Santa Justa se ven dos sobre un mismo andén.
+fotografía de Sevilla-Santa Justa se ven dos sobre un mismo andén. En otra, de
+2008, siguen colgados en varios andenes de Santa Justa.
 
 Un [tablero de salidas de cristal líquido](../ikusi-salidas-atocha/) de
 Atocha anuncia en unas fotografías trenes de esta línea.
