@@ -371,13 +371,29 @@ Un [tuit de @martnmontn](https://x.com/martnmontn/status/2127352453746085933)
 muestra este mismo cartel; el tuit no se pudo leer al recogerlo, así que no se
 sabe la estación ni el contenido de sus fotografías.
 
+Ya colgaban en 1999. *Carril* publicó en febrero de ese año una fotografía
+de la estación nueva de Avinguda del Cid, en la prolongación de la línea 3,
+y *Vía Libre*, en abril, otra de una estación subterránea del Metro de
+Valencia que el pie no nombra. En las dos, el cartel lleva arriba el reloj y
+el rótulo «Pròximes eixides».
+
+![Un tren de Metrovalencia parado en un andén subterráneo, con un cartel colgado del techo al fondo.](./pendientes/fgv-avinguda-del-cid-1999.jpg)
+
+Fotografía: Carlos Royo Muñoz-Reja, 6 de enero de 1999, en *Carril*, n.º 52,
+febrero de 1999. Derechos reservados, reproducida con crédito.
+
+![Un tren de Metrovalencia en un andén subterráneo, con viajeros y un cartel colgado del techo sobre el andén.](./pendientes/fgv-via-libre-1999.jpg)
+
+Fotografía: *Vía Libre*, abril de 1999. Derechos reservados, reproducida con
+crédito.
+
 **Falta:**
 
 - **El fabricante.** Lo diría una fotografía en la que se lea la placa.
 - **La estación de la fotografía de Reddit y la del tuit.**
 - **En qué otras paradas hay carteles como este.**
-- **Los autores de las fotografías, sus fechas y sus derechos.** Hasta tenerlos
-  no se incluyen en el archivo.
+- **Los autores de las fotografías de Reddit y del blog, sus fechas y sus
+  derechos.** Hasta tenerlos no se incluyen en el archivo.
 - **Más fotografías, de cerca y de frente.**
 - **Si los discos son electromagnéticos.**
 
