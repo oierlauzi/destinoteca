@@ -78,7 +78,7 @@ photos:
     caption: Barcelona-Sants, llegadas. Publicada en 1993.
     date: '1993-06'
     place: Barcelona Sants
-    author: Vía Libre
+    author: Luna
     source: Revista Vía Libre, junio de 1993
     license: rights-reserved-credited
   - id: via-libre-1993-rodalies
