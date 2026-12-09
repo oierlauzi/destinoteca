@@ -315,44 +315,6 @@ estación de Alcázar de San Juan, a cargo de PAGE Ibérica.
 
 ## Solari
 
-### Barcelona-Sants
-
-Según *Vía Libre* (noviembre de 1989), el sistema de información al público
-de Barcelona-Sants lo instaló en 1980 VEMISA, representante de Solari. El
-artículo muestra un tablero de paletas «Sortides trajecte llarg» y los doce
-indicadores de vía nuevos, de doble cara, con matriz de puntos
-electromecánicos y una línea de diodos.
-
-**Falta:**
-
-- **Fotografías de los equipos.**
-- **Cuándo se retiraron.**
-
-### Tablero de llegadas de Rodalies de Barcelona
-
-Un tablero de paletas de llegadas, con las columnas «Tren» y
-«Procedencia / Procedència» y placas rojas de «Rodalies». Sale en un reportaje
-de RTVE emitido en 1999, hacia el minuto 23:51, que no dice en qué estación
-está. Unos primeros planos dejan ver el orden de las cuarenta paletas de un
-carácter: el blanco, las cifras, el alfabeto y, al final, «-», «.» y «Ñ». Está
-aquí porque sus paletas se parecen a las de los
-[paneles de Chamartín](../catalogo/solari-renfe-largo-recorrido/).
-
-![Un tablero de paletas oscuro de cinco filas, con una placa roja a la izquierda de cada una y nombres en letras blancas a la derecha.](./pendientes/solari-rodalies-procedencia.jpg)
-
-![Las paletas de tres filas de un tablero, de cerca, con las de la fila del medio cayendo.](./pendientes/solari-rodalies-paletas.jpg)
-
-Fotogramas: RTVE, de [«Viajeros al tren», «El tren de todos los días»](https://www.rtve.es/play/videos/viajeros-al-tren/tren-todos-dias-06-07-1999-caminero/),
-emitido en 1999. Derechos reservados, reproducidos con crédito. El del tablero
-entero es un fotograma compuesto.
-
-**Falta:**
-
-- **La estación.**
-- **Confirmar el fabricante.**
-- **Fotografías del tablero entero.**
-- **Cuándo se instaló y cuándo se retiró.**
-
 ### Relojes de andén de Chamartín
 
 Relojes de paletas, con la hora y los minutos en una caja clara, colgados
