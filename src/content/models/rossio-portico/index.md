@@ -119,7 +119,7 @@ photos:
     alt: >-
       Un pórtico con dos indicadores sobre los andenes de Rossio y, debajo, un
       reloj digital, con un tren al fondo.
-    caption: Lisboa-Rossio, andenes 3 y 4. Publicada en 1998, con un reloj digital en lugar del de agujas.
+    caption: Lisboa-Rossio, andenes 3 y 4. Publicada en 1998.
     date: '1998-07'
     place: Lisboa-Rossio
     author: Vía Libre
