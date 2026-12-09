@@ -53,20 +53,23 @@ references:
 Las pantallas de [cristal líquido](../../tecnologias/lcd/) de la línea de alta
 velocidad Madrid-Sevilla, abierta en 1992. Los indicadores de andén llevan la
 marca [AEG](../../fabricantes/aeg/) en el marco; a los tableros de los
-vestíbulos no se les ve marca, pero escriben igual. Se conocen tres equipos:
+vestíbulos no se les ve marca, pero escriben igual. Se conocen cuatro equipos:
 
 - **El [indicador de andén](../../catalogo/aeg-anden-ave/)**: tres filas de
   cinco módulos, con un reloj de agujas al lado.
 - **El [indicador de andén pequeño](../../catalogo/aeg-anden-pequeno/)**: casi
   cuadrado, con un módulo arriba y tres filas de dos debajo.
+- **El [indicador de andén mediano](../../catalogo/aeg-anden-mediano/)**: una
+  caja clara con el número de la vía, fotografiada en Sevilla-Santa Justa en
+  1991 y 1992. Ni se le ha visto marca ni se lee lo que escribe.
 - **El [tablero de vestíbulo](../../catalogo/aeg-vestibulo/)**: cinco filas de
   once módulos sobre una cara blanca, con los rótulos impresos en castellano e
   inglés.
 
 ## Cómo son
 
-Los tres equipos están hechos de módulos de cristal líquido del mismo ancho,
-puestos en fila, que escriben en oscuro sobre un cristal gris verdoso.
+Los tres equipos que se ven de cerca están hechos de módulos de cristal
+líquido del mismo ancho, puestos en fila, que escriben en oscuro sobre un cristal gris verdoso.
 
 La banda que escribe no se divide en puntos, sino en columnas estrechas de
 segmentos. Una letra junta varias columnas: la I usa una, casi todas tres, la
@@ -117,14 +120,17 @@ y en Ciudad Real, las letras ensanchadas.
 
 ## Dónde y cuándo
 
-Los indicadores de andén se fotografiaron ya el día del viaje inaugural de la
-línea, en 1992. RTVE filmó los tres equipos en 1999, en Madrid-Puerta de
-Atocha y Ciudad Real, y los tableros también en Sevilla-Santa Justa.
+El indicador mediano colgaba ya en 1991 en Santa Justa, abierta ese año, y los
+demás indicadores de andén se fotografiaron el día del viaje inaugural de la
+línea, en 1992. RTVE filmó en 1999 los indicadores de andén y los tableros en
+Madrid-Puerta de Atocha y Ciudad Real, y los tableros también en Sevilla-Santa
+Justa.
 
 ## Lo que no se sabe
 
-- **Quién hizo los tableros de vestíbulo.** Se atribuyen a AEG porque escriben
-  igual que sus indicadores.
+- **Quién hizo los tableros de vestíbulo y el indicador mediano.** Los
+  tableros se atribuyen a AEG porque escriben igual que sus indicadores; el
+  indicador mediano, porque se colgó en la misma línea.
 - **Si la columna es la del modelo de 1985.** Las fotografías muestran los
   segmentos encendidos, nunca los cortes entre ellos.
 - **Cuántas columnas exactas tienen los módulos.** Los bajos del indicador de
