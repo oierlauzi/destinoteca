@@ -221,6 +221,55 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, marzo de 1994, portada
     license: rights-reserved-credited
+  - id: via-libre-2001-santa-justa
+    src: ./via-libre-2001-santa-justa.jpg
+    alt: >-
+      Un andén bajo la cubierta de lamas de Santa Justa, con un conjunto
+      colgado de un pilar de hormigón y un tren regional al fondo.
+    caption: >-
+      Sevilla-Santa Justa, reconocible por la cubierta. Publicada en febrero
+      de 2001; contraste realzado.
+    date: '2001-02'
+    place: Sevilla-Santa Justa
+    author: Luna
+    source: Revista Vía Libre, febrero de 2001
+    license: rights-reserved-credited
+  - id: via-libre-2002-atocha
+    src: ./via-libre-2002-atocha.jpg
+    alt: >-
+      Una locomotora de vapor echando humo en un andén, con un conjunto de
+      pantalla y reloj de marco azul colgado arriba a la izquierda.
+    caption: >-
+      Madrid-Puerta de Atocha, con la salida del Tren de la Fresa. Publicada
+      en marzo de 2002.
+    date: '2002-03'
+    place: Madrid Puerta de Atocha
+    author: Vía Libre
+    source: Revista Vía Libre, marzo de 2002
+    license: rights-reserved-credited
+  - id: via-libre-2004
+    src: ./via-libre-2004.jpg
+    alt: >-
+      Coches Talgo en un andén, con un conjunto de reloj y pantalla de marco
+      azul colgado bajo una pasarela.
+    caption: Un andén con un Talgo; el pie no dice la estación. Publicada en febrero de 2004.
+    date: '2004-02'
+    author: Vía Libre
+    source: Revista Vía Libre, febrero de 2004
+    license: rights-reserved-credited
+  - id: via-libre-2021-atocha
+    src: ./via-libre-2021-atocha.jpg
+    alt: >-
+      Tres trenes AVE con su librea original bajo la cubierta de los andenes,
+      con un conjunto de pantalla y reloj de marco azul colgado a la
+      izquierda.
+    caption: >-
+      Madrid-Puerta de Atocha, sin fecha, con tres AVE de la librea
+      original. Publicada en enero de 2021.
+    place: Madrid Puerta de Atocha
+    author: Vía Libre
+    source: Revista Vía Libre, enero de 2021
+    license: rights-reserved-credited
 cover: cartuja-viaje-inaugural
 references:
   - title: 'Fototeca, FD_06045'
@@ -301,8 +350,10 @@ Expo 92, en La Cartuja. RTVE filmó uno en Ciudad Real en 1999.
 Iban colgados de la estructura de la estación o del brazo de un poste. En
 Córdoba se fotografiaron en la estación antigua, antes de que abriera la
 nueva, en septiembre de 1994. En una
-fotografía de Sevilla-Santa Justa se ven dos sobre un mismo andén. En otra, de
-2008, siguen colgados en varios andenes de Santa Justa.
+fotografía de Sevilla-Santa Justa se ven dos sobre un mismo andén. *Vía
+Libre* los muestra todavía en Santa Justa en 2001 y en Madrid-Puerta de
+Atocha en 2002, y en una fotografía de 2008 siguen colgados en varios andenes
+de Santa Justa.
 
 Un [tablero de salidas de cristal líquido](../ikusi-salidas-atocha/) de
 Atocha anuncia en unas fotografías trenes de esta línea.

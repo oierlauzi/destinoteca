@@ -48,11 +48,13 @@ mismos en las fotografías de una y de otra: se cambió la cara.
 ## Dónde y cuándo
 
 Los dos se han fotografiado sobre todo en Lleida Pirineus, y los carteles de
-andén también en Camp de Tarragona y, fuera de la línea, en Tarragona.
+andén también en Camp de Tarragona, en Madrid-Puerta de Atocha y, fuera de la
+línea, en Tarragona.
 
 La línea llegó a Lleida en 2003, dos años antes de que se creara
 [ADIF](../../operadores/adif/). Las primeras fotografías de estos equipos, de
-2005 y 2006, los muestran con la cara blanca y sin nada de ADIF; en las de
+diciembre de 2004 en Atocha y de 2005 y 2006 en Lleida, los muestran con la
+cara blanca y sin nada de ADIF; en las de
 2008 los carteles de andén ya tienen la cara de ADIF, y en la de 2009, el
 tablero de Lleida.
 
@@ -62,7 +64,7 @@ misma cara blanca, en el de ADIF.
 
 ## Lo que no se sabe
 
-- **Cuándo se instalaron.** Las primeras fotografías son de 2005.
+- **Cuándo se instalaron.** Las primeras fotografías son de diciembre de 2004.
 - **Cuándo se cambió la cara, entre 2006 y 2008, y quién lo hizo.**
 - **En qué otras estaciones de la línea los hubo.**
 

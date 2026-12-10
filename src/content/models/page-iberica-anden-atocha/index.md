@@ -88,6 +88,18 @@ photos:
     sourceUrl: https://maps.app.goo.gl/WkaaceeY7TcYMtiR6
     source: Google Maps
     license: rights-reserved-credited
+  - id: via-libre-2002
+    src: ./via-libre-2002.jpg
+    alt: >-
+      Dos carteles con un reloj entre ellos, sobre un pie metálico en un
+      andén con bancos rojos, mientras pasa un tren.
+    caption: >-
+      En un anuncio de PAGE, que no dice la estación. Publicada en mayo de
+      2002.
+    date: '2002-05'
+    author: PAGE
+    source: Revista Vía Libre, mayo de 2002, anuncio de PAGE
+    license: rights-reserved-credited
 cover: atocha-via-4
 replica:
   id: page-iberica-anden-atocha
@@ -138,9 +150,13 @@ fotografía publicada en abril de 1997 seguían sobre los andenes.
 En Getafe Centro se ha fotografiado sobre pies en los andenes, también de dos
 en dos con un reloj entre ellos.
 
+Ya estaban en servicio en mayo de 2002: PAGE mostraba dos sobre un pie, con
+el reloj entre ellos, en un anuncio publicado entonces en *Vía Libre*, que no
+dice de qué estación es la fotografía.
+
 ## Lo que no se sabe
 
-- **Cuándo se instalaron.**
+- **Cuándo se instalaron.** En 2002 ya estaban en servicio.
 - **En qué otras estaciones hay.**
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).

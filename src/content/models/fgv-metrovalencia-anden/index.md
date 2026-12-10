@@ -1,0 +1,152 @@
+---
+name: Indicador de andén de Metrovalencia
+summary: >-
+  El cartel colgado del techo en los andenes subterráneos de Metrovalencia:
+  un reloj de LED rojos arriba y, debajo, los próximos trenes en caracteres
+  ámbar, con su hora, su destino y su vía. Fotografiado desde 1999.
+kind: platform-indicator
+technologies:
+  - led
+transportModes:
+  - metro
+manufacturerUnknown: true
+operators:
+  - ref: fgv
+    role: operator
+countries:
+  - es
+status: in-service
+locations:
+  - site: es/avinguda-del-cid
+    status: unknown
+    note: Fotografiado en 1999, cuando abrió la estación, y en 2001.
+  - site: es/bailen-valencia
+    status: unknown
+    note: Fotografiado en 2010.
+  - site: es/xativa-valencia
+    status: in-service
+    note: Según una fotografía de 2023 que el archivo enlaza pero no incluye.
+photos:
+  - id: carril-1999-avinguda-del-cid
+    src: ./carril-1999-avinguda-del-cid.jpg
+    alt: >-
+      Un tren de Metrovalencia parado en un andén subterráneo de columnas
+      verdes, con un cartel colgado del techo al fondo.
+    caption: Avinguda del Cid, el 6 de enero de 1999. Publicada en febrero de 1999.
+    date: '1999-01-06'
+    place: Avinguda del Cid
+    author: Carlos Royo Muñoz-Reja
+    source: Revista Carril, n.º 52, febrero de 1999
+    license: rights-reserved-credited
+  - id: via-libre-1999
+    src: ./via-libre-1999.jpg
+    alt: >-
+      Un tren de Metrovalencia en un andén subterráneo, con viajeros y un
+      cartel colgado del techo sobre el andén.
+    caption: Una estación subterránea que el pie no nombra. Publicada en abril de 1999.
+    date: '1999-04'
+    author: Vía Libre
+    source: Revista Vía Libre, abril de 1999
+    license: rights-reserved-credited
+  - id: via-libre-2001-avinguda-del-cid
+    src: ./via-libre-2001-avinguda-del-cid.jpg
+    alt: >-
+      Una unidad de la serie 3900 parada en un andén subterráneo de columnas
+      verdes, con un cartel encendido colgado arriba a la derecha.
+    caption: >-
+      Avinguda del Cid, reconocible por las columnas, con una unidad de la
+      serie 3900. Publicada en marzo de 2001.
+    date: '2001-03'
+    place: Avinguda del Cid
+    author: Luna
+    source: Revista Vía Libre, marzo de 2001
+    license: rights-reserved-credited
+  - id: via-libre-2001
+    src: ./via-libre-2001.jpg
+    alt: >-
+      Un andén subterráneo con una viajera sentada y gente pasando, con un
+      cartel encendido colgado del techo al fondo.
+    caption: Una estación subterránea, en un dossier sobre FGV. Publicada en marzo de 2001.
+    date: '2001-03'
+    author: Vía Libre
+    source: Revista Vía Libre, marzo de 2001
+    license: rights-reserved-credited
+  - id: via-libre-2003
+    src: ./via-libre-2003.jpg
+    alt: >-
+      Una unidad de Metrovalencia en un andén subterráneo, con dos carteles
+      encendidos colgados del techo sobre el andén.
+    caption: «Metro de Valencia», dice el pie, sin nombrar la estación. Publicada en mayo de 2003.
+    date: '2003-05'
+    author: Vía Libre
+    source: Revista Vía Libre, mayo de 2003
+    license: rights-reserved-credited
+  - id: via-libre-2010-bailen
+    src: ./via-libre-2010-bailen.jpg
+    alt: >-
+      Un andén subterráneo con viajeros esperando junto a un tren y un cartel
+      encendido colgado del techo, reflejado en una mampara de cristal.
+    caption: Bailén, estación abierta en 2005, según el pie. Publicada en abril de 2010.
+    date: '2010-04'
+    place: Bailén
+    author: Vía Libre
+    source: Revista Vía Libre, abril de 2010
+    license: rights-reserved-credited
+cover: via-libre-2001-avinguda-del-cid
+references:
+  - title: Metrovalencia, tanto cuesta arreglar esto
+    publication: Reddit
+    url: https://preview.redd.it/metrovalencia-tanto-cuesta-arreglar-esto-v0-nzip5di3w8uf1.jpeg?width=1080&crop=smart&auto=webp&s=0c147d6508f11f3fe42b72462b02bf3e3ae0547d
+    note: >-
+      Un cartel con varios caracteres a medio girar; no se sabe la estación
+      ni el autor.
+  - title: How to get to Castellón from Valencia
+    author: The GF Sojourner
+    date: '2023-09'
+    url: https://thegfsojourner.com/how-to-get-to-castellon-from-valencia/
+    note: >-
+      Una fotografía tomada en la parada de Xàtiva, con una placa pequeña en
+      una esquina del cartel que no se lee.
+  - title: Tuit de @martnmontn
+    publication: X
+    url: https://x.com/martnmontn/status/2127352453746085933
+    note: Muestra este mismo cartel; no se pudo leer al recogerlo.
+stage: stub
+---
+
+Cartel de andén de los túneles de
+[Ferrocarrils de la Generalitat Valenciana](../../operadores/fgv/) en
+València, colgado del techo sobre el andén. No se sabe quién lo hizo.
+
+## Cómo es
+
+Una caja negra apaisada. Arriba, un reloj de
+[LED](../../tecnologias/led/) rojos; debajo, dos filas de caracteres ámbar,
+una por tren, con la hora, el destino y la vía, y una franja roja abajo. En
+las fotografías de 1999 a 2003, entre el reloj y las filas va el título
+«Pròximes eixides», en valenciano; en las de Reddit y de Xàtiva, más
+recientes, las columnas «Hores», «Destinació» y «Via» van impresas en
+amarillo.
+
+En una fotografía de Reddit varios caracteres se ven a medio girar, como si
+fueran de discos.
+
+## Dónde y cuándo
+
+Las fotografías más antiguas son de 1999: una de la estación de Avinguda del
+Cid, en la prolongación de la línea 3, tomada el 6 de enero, y otra de una
+estación subterránea que el pie no nombra. *Vía Libre* los volvió a
+fotografiar en 2001, también en Avinguda del Cid, y en 2003; en 2010, en
+Bailén, una estación abierta en 2005. En 2023 se fotografió uno en la parada
+de Xàtiva.
+
+## Lo que no se sabe
+
+- **El fabricante.** Lo diría una fotografía en la que se lea la placa.
+- **Si los caracteres son de discos** electromagnéticos, y desde cuándo.
+- **Si el título y las columnas impresas son dos épocas del mismo cartel**
+  o dos modelos distintos.
+- **En qué otras paradas hay carteles como este.**
+- **Más fotografías, de cerca y de frente.**
+
+Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).

@@ -171,6 +171,16 @@ abajo son de carteles antiguos.
 Fotografías: Oier Lauzirika Zarrabeitia, 8 de diciembre de 2026, en la
 estación de Colombia. CC BY-SA 4.0.
 
+Los de marco grueso ya colgaban en 2001. Un anuncio de FCC Construcción
+publicado en *Vía Libre* en octubre de ese año, sobre la prolongación de la
+línea 8 entre Recintos Feriales y el aeropuerto de Barajas, muestra uno
+colgado sobre un andén de ese tramo, sin decir de qué estación.
+
+![Un andén subterráneo de metro, amplio y de suelo brillante, con un tren parado y un cartel encendido colgado arriba a la derecha.](./pendientes/mp-electronics-metro-madrid-fcc-2001.jpg)
+
+Anuncio de FCC Construcción en *Vía Libre*, octubre de 2001. Derechos
+reservados, reproducido con crédito.
+
 Otras fotografías, que se enlazan y no se incluyen en el archivo:
 
 - [Vivir el Tren](https://www.vivireltren.es/wp-content/uploads/2012/05/Panel-Metro-Madrid.jpg)
@@ -191,7 +201,7 @@ Otras fotografías, que se enlazan y no se incluyen en el archivo:
 **Falta:**
 
 - **Cuándo se instaló cada generación** y cuándo se pasó de la pegatina
-  antigua a la nueva.
+  antigua a la nueva. Los de marco grueso ya estaban en 2001.
 - **Qué más distingue a las dos generaciones**, además del marco y de la
   pegatina, y cuál de ellas lleva los LED azules a los dos lados.
 - **El modelo de cada variante y generación.** Lo diría la placa de características o una
@@ -213,32 +223,29 @@ Otras fotografías, que se enlazan y no se incluyen en el archivo:
 
 ## PAGE Ibérica
 
-### Panel del vestíbulo de Atocha Cercanías
+### Teleindicador de andén de marco rojo
 
-El gran panel del vestíbulo de Atocha Cercanías, colgado sobre las taquillas
-y ya retirado. Reunía en una sola caja gris lo que en otras estaciones de la
-[familia](../familias/page-iberica-electromagneticos-cercanias-madrid/)
-ocupaba varios carteles: a la izquierda, diez líneas flip-dot de Cercanías; a
-la derecha, cuatro de salidas y cuatro de llegadas de Largo Recorrido y
-Regionales; en medio, un reloj y cuatro pantallas de cristal líquido, y filas
-de LED bajo cada bloque y a todo lo ancho. Las líneas flip-dot escriben con la
-misma tipografía que los
-[teleindicadores de andén](../catalogo/page-iberica-anden-atocha/) de la
-estación.
-Sustituyó al [tablero de Ikusi](../catalogo/ikusi-vestibulo-atocha/), que
-tenía la misma división.
+Un cartel de andén de Cercanías Madrid colgado en un andén subterráneo, con
+una caja oscura de marco rojo y, abajo, una fila de texto en rojo; lo de
+arriba no se distingue en la fotografía. No es ninguno de los que tienen
+ficha en la
+[familia](../familias/page-iberica-electromagneticos-cercanias-madrid/).
+Salió en *Vía Libre* en octubre de 2003, en un artículo sobre Cercanías, en
+la misma página que un anuncio de PAGE.
 
-![El panel gris del vestíbulo de Atocha Cercanías sobre las taquillas, con gente pasando por delante.](./pendientes/page-iberica-vestibulo-atocha.jpg)
+![Viajeros saliendo de un tren de Cercanías en un andén subterráneo abovedado, con un cartel de marco rojo colgado arriba a la izquierda.](./pendientes/page-iberica-marco-rojo-2003.jpg)
 
-Fotografía: Gonzalo Vázquez Hidalgo. Derechos reservados, reproducida con
-crédito.
+Fotografía: *Vía Libre*, octubre de 2003. Derechos reservados, reproducida
+con crédito.
 
 **Falta:**
 
-- **Cuándo se instaló, cuándo se retiró y qué lo sustituyó.**
-- **Qué mostraban las filas de LED y las pantallas.** En la fotografía están
-  apagadas o apenas se leen.
-- **Más fotografías, sobre todo de cerca.**
+- **La estación.** El pie no la nombra.
+- **Qué muestra arriba** y de qué tecnología es.
+- **Si es el mismo cartel** que el
+  [de laterales rojos](../catalogo/page-iberica-anden-led/) fotografiado en
+  2019, u otro.
+- **Más fotografías.**
 
 ### Alcázar de San Juan
 
@@ -322,6 +329,55 @@ CC BY-SA 4.0.
   fabricante de los de Valencia, esta fotografía pasará a la ficha que le
   corresponda.
 
+### Indicador de acceso a andén de València Nord
+
+Una columna negra en la cabecera de un andén de València Nord, bajo el
+[tablero de llegadas y salidas de ODECO](../catalogo/odeco-valencia-nord/),
+con dos caras iguales, una encima de otra, rotuladas en blanco con «Vía» y el
+número, «Sector» y «Hora». Bajo los rótulos de cada cara van unas líneas de
+caracteres rojos y una franja; en la fotografía solo está encendida la de
+abajo. En la
+[fotografía de septiembre de 1994](../catalogo/odeco-valencia-nord/) del
+tablero se ven columnas como esta bajo él, en los andenes.
+
+![La cabecera de los andenes de València Nord, con una columna negra de dos caras colgada sobre los viajeros y un tren al fondo.](./pendientes/valencia-nord-acceso-anden-2004.jpg)
+
+Fotografía: *Vía Libre*, marzo de 2004. Derechos reservados, reproducida con
+crédito.
+
+**Falta:**
+
+- **Quién lo fabricó.** Que cuelgue bajo el tablero de ODECO no basta para
+  decir que sea suyo.
+- **Por qué tiene dos caras** y si la de arriba se encendía.
+- **Cuándo se instaló y cuándo se retiró.**
+- **Más fotografías, de cerca.**
+
+### Indicador de andén de Toledo
+
+Un indicador de andén colgado en la estación de Toledo, de caja verde, con
+los rótulos «Hora», «Tren», «Destino» y «Vía» en castellano y en inglés, dos
+filas de caracteres ámbar, la primera partida entre la hora y el tren, y una
+fila roja debajo, el número de vía en blanco y un reloj de agujas a la
+derecha. *Vía Libre* lo publicó en diciembre de 2005, en su informe sobre la
+línea de alta velocidad de Madrid a Toledo, recién abierta. El mismo número muestra en la estación una pantalla de
+ADIF, de otro tipo.
+
+![Un indicador de andén verde, con tres filas de caracteres ámbar, una roja, el número 3 y un reloj de agujas, colgado de un techo de lamas.](./pendientes/toledo-via-libre-2005.jpg)
+
+![Viajeros en un andén junto a un tren, con el mismo indicador verde asomando arriba, cortado por el borde.](./pendientes/toledo-via-libre-2005-anden.jpg)
+
+Fotografías: *Vía Libre*, diciembre de 2005. Derechos reservados,
+reproducidas con crédito. La primera no dice la estación, pero ilustra el
+informe sobre la línea y muestra el mismo indicador de la vía 3 que la
+segunda, que es de Toledo según el artículo.
+
+**Falta:**
+
+- **Quién lo fabricó.**
+- **Si sigue en servicio** y si los hay en otras estaciones.
+- **Más fotografías, de cerca y de frente.**
+
 ### León
 
 *Trenes Hoy* (n.º 3) da noticia de teleindicadores electrónicos en la
@@ -331,52 +387,6 @@ estación de León, con indicadores en los andenes.
 
 - **Quién los fabricó.**
 - **Fotografías.**
-
-### Indicador de andén de Metrovalencia
-
-Un cartel de andén de Ferrocarrils de la Generalitat Valenciana, colgado
-del techo, con un reloj de LED rojos arriba y, debajo, las columnas «Hores»,
-«Destinació» y «Via» impresas en amarillo, dos filas de caracteres ámbar y
-una franja roja. En la fotografía de
-Reddit varios caracteres se ven a medio girar, como si fueran de discos; la de
-Xàtiva deja ver una placa pequeña en una esquina, que no se lee con esa
-resolución.
-
-Fotografías: una de un
-[mensaje de Reddit](https://preview.redd.it/metrovalencia-tanto-cuesta-arreglar-esto-v0-nzip5di3w8uf1.jpeg?width=1080&crop=smart&auto=webp&s=0c147d6508f11f3fe42b72462b02bf3e3ae0547d)
-sobre Metrovalencia, sin estación conocida, y
-[otra](https://thegfsojourner.com/wp-content/uploads/2023/09/PXL_20230312_072717646-772x1024.jpg)
-de la entrada «[How to get to Castellón from Valencia](https://thegfsojourner.com/how-to-get-to-castellon-from-valencia/)»
-del blog The GF Sojourner (septiembre de 2023), tomada en la parada de Xàtiva.
-Un [tuit de @martnmontn](https://x.com/martnmontn/status/2127352453746085933)
-muestra este mismo cartel; el tuit no se pudo leer al recogerlo, así que no se
-sabe la estación ni el contenido de sus fotografías.
-
-Ya colgaban en 1999. *Carril* publicó en febrero de ese año una fotografía
-de la estación nueva de Avinguda del Cid, en la prolongación de la línea 3,
-y *Vía Libre*, en abril, otra de una estación subterránea del Metro de
-Valencia que el pie no nombra. En las dos, el cartel lleva arriba el reloj y
-el rótulo «Pròximes eixides».
-
-![Un tren de Metrovalencia parado en un andén subterráneo, con un cartel colgado del techo al fondo.](./pendientes/fgv-avinguda-del-cid-1999.jpg)
-
-Fotografía: Carlos Royo Muñoz-Reja, 6 de enero de 1999, en *Carril*, n.º 52,
-febrero de 1999. Derechos reservados, reproducida con crédito.
-
-![Un tren de Metrovalencia en un andén subterráneo, con viajeros y un cartel colgado del techo sobre el andén.](./pendientes/fgv-via-libre-1999.jpg)
-
-Fotografía: *Vía Libre*, abril de 1999. Derechos reservados, reproducida con
-crédito.
-
-**Falta:**
-
-- **El fabricante.** Lo diría una fotografía en la que se lea la placa.
-- **La estación de la fotografía de Reddit y la del tuit.**
-- **En qué otras paradas hay carteles como este.**
-- **Los autores de las fotografías de Reddit y del blog, sus fechas y sus
-  derechos.** Hasta tenerlos no se incluyen en el archivo.
-- **Más fotografías, de cerca y de frente.**
-- **Si los discos son electromagnéticos.**
 
 ### Paneles de LED del metro de Barcelona (TMB)
 
@@ -407,6 +417,16 @@ Fotografías:
   [«TMB, frecuencia de paso del metro de Barcelona»](https://beteve.cat/mobilitat/tmb-frequencia-pas-metro-barcelona/),
   [miniatura](https://cdnapisec.kaltura.com/html5/html5lib/v2.104/modules/KalturaSupport/thumbnail.php/p/2346171/uiconf_id/42600891/entry_id/1_z86s4zwg/height/480?&flashvars[parentDomain]=https%3A%2F%2Fbeteve.cat%2Fmobilitat%2Ftmb-frequencia-pas-metro-barcelona%2F),
   con la placa «Line» y el indicador del próximo tren.
+
+Ya había paneles en 2001: *Vía Libre* publicó en mayo de ese año la
+fotografía de un andén del metro de Barcelona, sin nombrar la estación, con
+un indicador de próximo tren colgado de la bóveda: un rótulo pequeño en dos
+líneas y, a su lado, el tiempo de espera en grande, en verde.
+
+![Viajeros borrosos en un andén de metro junto a un tren, con un indicador encendido colgado del techo al fondo.](./pendientes/tmb-via-libre-2001.jpg)
+
+Fotografía: Luna, *Vía Libre*, mayo de 2001. Derechos reservados,
+reproducida con crédito.
 
 **Falta:**
 
