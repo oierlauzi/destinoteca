@@ -1,5 +1,5 @@
 ---
-name: Teleindicador de andén de PAGE Ibérica para Cercanías Madrid, de flip-dot y LED en caja negra
+name: Teleindicador de andén de PAGE Ibérica para Cercanías Madrid, de caja negra de cantos rectos
 summary: >-
   Un cartel de andén de Cercanías Madrid, de caja negra de cantos rectos, con
   una fila superior que combina flip-dot y LED y, debajo, una matriz de LED
@@ -19,6 +19,7 @@ operators:
     role: operator
 aliases:
   - page-iberica-anden-led
+  - page-iberica-anden-flip-dot-led
 countries:
   - es
 status: unknown

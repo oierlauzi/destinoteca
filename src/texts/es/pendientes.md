@@ -243,7 +243,7 @@ con crédito.
 - **La estación.** El pie no la nombra.
 - **Qué muestra arriba** y de qué tecnología es.
 - **Si es el mismo cartel** que el
-  [de flip-dot y LED en caja negra](../catalogo/page-iberica-anden-flip-dot-led/)
+  [de caja negra de cantos rectos](../catalogo/page-iberica-anden-cantos-rectos/)
   fotografiado en Nuevos Ministerios en 2019, u otro.
 - **Más fotografías.**
 
