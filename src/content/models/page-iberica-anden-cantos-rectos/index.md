@@ -27,8 +27,9 @@ locations:
   - site: es/nuevos-ministerios
     status: unknown
     note: >-
-      Colgado de dos montantes bajo un reloj de esfera iluminada. Se sabe de
-      él por la fotografía de *Vía Libre* de 2019; no se sabe si sigue ahí.
+      Colgado de dos montantes bajo un reloj de esfera iluminada. Se
+      sabe de él por la fotografía de *Vía Libre* de 2019 y por las de Gonzalo
+      Vázquez Hidalgo; no se sabe si sigue ahí.
 photos:
   - id: via-libre-2019
     src: ./via-libre-2019.jpg
@@ -50,7 +51,8 @@ photos:
       Un cartel de caja negra con el canto rojo, apagado, colgado de dos
       montantes bajo la bóveda de un andén subterráneo; sobre él, un reloj de
       esfera iluminada.
-    caption: El cartel, apagado, bajo su reloj.
+    caption: Nuevos Ministerios. El cartel, apagado, bajo su reloj.
+    place: Nuevos Ministerios
     author: Gonzalo Vázquez Hidalgo
     license: rights-reserved-credited
   - id: etiqueta-page
@@ -60,8 +62,9 @@ photos:
       PAGE y, detrás del cristal, la rejilla perforada que cubre la matriz de
       LED.
     caption: >-
-      Esquina de la luna, con la etiqueta de PAGE y la rejilla perforada ante
-      la matriz de LED.
+      Nuevos Ministerios. Esquina de la luna, con la etiqueta de PAGE y la
+      rejilla perforada ante la matriz de LED.
+    place: Nuevos Ministerios
     author: Gonzalo Vázquez Hidalgo
     license: rights-reserved-credited
 stage: stub
@@ -71,7 +74,7 @@ Cartel de andén de [PAGE Ibérica](../../fabricantes/page-iberica/) para
 Cercanías Madrid, distinto de los de la
 [familia](../../familias/page-iberica-electromagneticos-cercanias-madrid/).
 Se conoce por una fotografía de *Vía Libre* y por otras dos de Gonzalo
-Vázquez Hidalgo.
+Vázquez Hidalgo, todas de Nuevos Ministerios.
 
 ## Cómo es
 
@@ -95,9 +98,11 @@ andén de Nuevos Ministerios. El pie no lo dice, y la fotografía ilustra un
 artículo sobre la reapertura del túnel de Recoletos, que Cercanías reabrió el
 17 de noviembre de 2019 tras cinco meses de obras.
 
+Las dos fotografías de Gonzalo Vázquez Hidalgo son también de Nuevos
+Ministerios.
+
 ## Lo que no se sabe
 
-- **Dónde se hicieron las dos fotografías de Gonzalo Vázquez Hidalgo.**
 - **Cuándo se instaló y en qué otras estaciones hay.**
 - **Cómo se combinan flip-dot y LED en la fila de arriba**, y qué muestra.
 - **Si muestra algo más que el destino.**
