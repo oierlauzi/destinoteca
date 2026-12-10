@@ -92,10 +92,9 @@ Se conocen tres en servicio y uno ya retirado:
   una fila de LED roja.
 - El [panel de la pasarela](../../catalogo/page-iberica-pasarela-atocha/) de
   Atocha Cercanías, con dos pantallas de cinco líneas para toda la estación.
-- El antiguo panel del vestíbulo de Atocha Cercanías, con columnas para
-  Cercanías y para Largo Recorrido y Regionales, que todavía no tiene ficha:
-  está
-  [por documentar](../../pendientes/#panel-del-vestíbulo-de-atocha-cercanías).
+- El antiguo [panel del vestíbulo](../../catalogo/page-iberica-vestibulo-atocha/)
+  de Atocha Cercanías, con columnas para Cercanías y para Largo Recorrido y
+  Regionales.
 
 En Atocha Cercanías sustituyeron a otros equipos: en los andenes, a los
 [carteles de cristal líquido de Ikusi](../../catalogo/ikusi-anden-atocha/),
@@ -104,7 +103,9 @@ fotografiados en servicio entre 1989 y 1997; en el vestíbulo, a un
 y en la pasarela, a un
 [panel de varias líneas](../../pendientes/#panel-de-la-pasarela-de-atocha-cercanías)
 que todavía está por documentar. No se sabe cuándo: en una fotografía
-publicada en abril de 1997, los andenes tenían todavía los carteles de Ikusi.
+publicada en abril de 1997, los andenes tenían todavía los carteles de Ikusi,
+y en mayo de 2002 PAGE mostraba ya en un anuncio el panel del vestíbulo y dos
+carteles de andén de caja gris.
 
 ### La tipografía de trazo fino
 

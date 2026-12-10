@@ -74,8 +74,8 @@ cabecera es azul, con el título y los nombres de las dos partes impresos.
 ## Dónde y cuándo
 
 Las fotografías son de 1995 y 1996. Lo sustituyó el
-[panel de PAGE Ibérica](../../pendientes/#panel-del-vestíbulo-de-atocha-cercanías),
-con la misma división.
+[panel de PAGE Ibérica](../page-iberica-vestibulo-atocha/), con la misma
+división, que ya colgaba en mayo de 2002.
 
 ## Lo que no se sabe
 

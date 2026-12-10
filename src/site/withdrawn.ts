@@ -10,7 +10,6 @@
  */
 export const WITHDRAWN: Readonly<Record<string, string>> = {
   /** Site path the visitor is sent to, under the base path. */
-  'page-iberica-vestibulo-atocha': 'pendientes/#panel-del-vestíbulo-de-atocha-cercanías',
   /** Its boards carry DSTA's plate, and «Por documentar» is where they are described. */
   'tableros-alta-velocidad-sevilla-santa-justa': 'pendientes/#dsta',
   /** Its boards are the ADIF board of MP Electronics, which has an entry of its own. */
