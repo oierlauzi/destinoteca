@@ -1,9 +1,10 @@
 ---
 name: Teleindicador LED de andén con reloj de MP Electronics de la alta velocidad Madrid-Barcelona
 summary: >-
-  El cartel de andén de Lleida Pirineus, Camp de Tarragona y Tarragona: hora,
-  tren y destino en tres filas de LED, el número de vía impreso en grande y un
-  reloj de agujas. Llevó primero una cara blanca y después la de ADIF.
+  El cartel de andén de Lleida Pirineus, Camp de Tarragona y Tarragona, visto
+  también en Madrid-Puerta de Atocha en 2004: hora, tren y destino en tres
+  filas de LED, el número de vía impreso y un reloj de agujas. Llevó primero
+  una cara blanca y después la de ADIF.
 kind: platform-indicator
 technologies:
   - led
@@ -73,6 +74,9 @@ locations:
     status: in-service
   - site: es/tarragona
     status: unknown
+  - site: es/madrid-puerta-de-atocha
+    status: unknown
+    note: Sobre el andén de las vías 11 y 12, fotografiado en diciembre de 2004.
 photos:
   - id: lleida-2006
     src: ./lleida-2006.jpg
@@ -158,6 +162,30 @@ photos:
     sourceUrl: https://www.minube.com/rincon/estacion-de-tren-de-tarragona-a94369
     source: minube
     license: rights-reserved-credited
+  - id: atocha-2004-locomotora
+    src: ./atocha-2004-locomotora.jpg
+    alt: >-
+      Invitados de abrigo junto a una locomotora antigua, en un andén de
+      noche, con un cartel de cara blanca colgado arriba a la izquierda.
+    caption: >-
+      Madrid-Puerta de Atocha, vía 12, el 29 de diciembre de 2004, en la
+      despedida de la vieja Renfe. Publicada en enero de 2005.
+    date: '2004-12-29'
+    place: Madrid Puerta de Atocha
+    author: Vía Libre
+    source: Revista Vía Libre, enero de 2005
+    license: rights-reserved-credited
+  - id: atocha-2004-ferroviarios
+    src: ./atocha-2004-ferroviarios.jpg
+    alt: >-
+      Ferroviarios con uniformes antiguos delante de un coche histórico, con
+      el mismo cartel de cara blanca colgado arriba a la izquierda.
+    caption: Madrid-Puerta de Atocha, vía 12, el mismo día. Publicada en enero de 2005.
+    date: '2004-12-29'
+    place: Madrid Puerta de Atocha
+    author: Vía Libre
+    source: Revista Vía Libre, enero de 2005
+    license: rights-reserved-credited
 cover: lleida-2023
 references:
   - title: Lleida Pirineus
@@ -211,9 +239,15 @@ En Lleida Pirineus se ha fotografiado de 2006 a 2023, con carteles de las dos
 manos, a veces en el mismo andén; en Camp de Tarragona, en 2021, bajo la
 marquesina del andén. La fotografía de Tarragona no tiene fecha.
 
+Las fotografías más antiguas que se conocen son de Madrid-Puerta de Atocha,
+del 29 de diciembre de 2004: en el acto con que Renfe se despidió antes de
+dividirse en Renfe y ADIF, *Vía Libre* fotografió en el andén de las vías 11
+y 12 el cartel de la vía 12, con la cara blanca.
+
 ## Lo que no se sabe
 
-- **Cuándo se instalaron.**
+- **Cuándo se instalaron.** En diciembre de 2004 ya había uno en Atocha.
+- **Cuánto tiempo estuvieron en Atocha.**
 - **En qué otras estaciones de la línea los hubo.**
 - **De quién era la esfera blanca del reloj de los primeros años.**
 

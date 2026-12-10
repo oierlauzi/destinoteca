@@ -121,6 +121,29 @@ photos:
     sourceUrl: https://maps.app.goo.gl/THrGAuZ37fsZdt5L6
     source: Google Maps
     license: rights-reserved-credited
+  - id: via-libre-2001-oriente
+    src: ./via-libre-2001-oriente.jpg
+    alt: >-
+      Un tren de cercanías entrando bajo la cubierta de pilares arborescentes
+      de Oriente, con varios indicadores colgados en fila sobre el andén de la
+      derecha.
+    caption: Lisboa-Oriente. Publicada en junio de 2001.
+    date: '2001-06'
+    place: Lisboa-Oriente
+    author: Luna
+    source: Revista Vía Libre, junio de 2001
+    license: rights-reserved-credited
+  - id: via-libre-2002-oriente
+    src: ./via-libre-2002-oriente.jpg
+    alt: >-
+      Una locomotora roja de CP junto a un andén de Oriente con viajeros, y a
+      la izquierda una fila de indicadores colgados.
+    caption: Lisboa-Oriente, en la portada de abril de 2002.
+    date: '2002-04'
+    place: Lisboa-Oriente
+    author: Vía Libre
+    source: Revista Vía Libre, abril de 2002, portada
+    license: rights-reserved-credited
   - id: sacavem
     src: ./sacavem.jpg
     alt: >-
@@ -219,8 +242,8 @@ Ninguna fotografía deja leer la placa del fabricante.
 ## Dónde y cuándo
 
 Cuelgan de las marquesinas o de postes en cuello de cisne, algunos bajo un
-tejadillo. El de Lisboa-Oriente, bajo la cubierta de la estación, ya no
-está.
+tejadillo. Los de Lisboa-Oriente colgaban en fila bajo la cubierta de la
+estación, como se ven en *Vía Libre* en 2001 y 2002; ya no están.
 
 ## Lo que no se sabe
 

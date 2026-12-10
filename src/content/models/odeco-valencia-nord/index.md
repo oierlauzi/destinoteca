@@ -3,7 +3,7 @@ name: Tablero de llegadas y salidas de ODECO de València Nord
 summary: >-
   El gran tablero de LED de llegadas y salidas, con un reloj en medio, que
   colgaba sobre la cabecera de las vías de València Nord en los años
-  noventa. Lleva la placa de ODECO.
+  noventa y en 2004. Lleva la placa de ODECO.
 kind: departure-board
 technologies:
   - led
@@ -24,7 +24,7 @@ status: retired
 locations:
   - site: es/valencia-nord
     status: retired
-    note: Colgado bajo la marquesina, sobre la cabecera de las vías; fotografiado de 1994 a 1999.
+    note: Colgado bajo la marquesina, sobre la cabecera de las vías; fotografiado de 1994 a 2004.
 photos:
   - id: via-libre-1997-02
     src: ./via-libre-1997-02.jpg
@@ -103,13 +103,27 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, febrero de 1999
     license: rights-reserved-credited
+  - id: via-libre-2004
+    src: ./via-libre-2004.jpg
+    alt: >-
+      La mitad de llegadas del tablero, encendida bajo la marquesina, con la
+      placa de ODECO en la esquina y un indicador de andén en una columna
+      debajo.
+    caption: >-
+      València Nord, en la portada de un dossier de marzo de 2004. La placa
+      de ODECO, abajo a la izquierda.
+    date: '2004-03'
+    place: València Nord
+    author: Vía Libre
+    source: Revista Vía Libre, marzo de 2004
+    license: rights-reserved-credited
 cover: via-libre-1997-02
 stage: stub
 ---
 
 Tablero de [LED](../../tecnologias/led/) de llegadas y salidas de València
-Nord, colgado bajo la marquesina, sobre la cabecera de las vías. En una
-fotografía de 1998 se ve en su esquina la placa de
+Nord, colgado bajo la marquesina, sobre la cabecera de las vías. En
+fotografías de 1998 y de 2004 se ve en su esquina la placa de
 [ODECO](../../fabricantes/odeco/).
 
 ## Cómo es
@@ -121,7 +135,7 @@ mitad corre una línea de texto.
 
 ## Dónde y cuándo
 
-Las fotografías, todas de *Vía Libre*, van de enero de 1994 a febrero de 1999.
+Las fotografías, todas de *Vía Libre*, van de enero de 1994 a marzo de 2004.
 
 ## Lo que no se sabe
 
