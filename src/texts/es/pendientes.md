@@ -243,8 +243,8 @@ con crédito.
 - **La estación.** El pie no la nombra.
 - **Qué muestra arriba** y de qué tecnología es.
 - **Si es el mismo cartel** que el
-  [de laterales rojos](../catalogo/page-iberica-anden-led/) fotografiado en
-  2019, u otro.
+  [de flip-dot y LED en caja negra](../catalogo/page-iberica-anden-flip-dot-led/)
+  fotografiado en Nuevos Ministerios en 2019, u otro.
 - **Más fotografías.**
 
 ### Alcázar de San Juan
