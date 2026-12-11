@@ -27,7 +27,9 @@ locations:
     note: Fotografiado en 2010.
   - site: es/xativa-valencia
     status: in-service
-    note: Según una fotografía de 2023 que el archivo enlaza pero no incluye.
+    note: >-
+      Fotografiado en 2025, y en 2023 según una fotografía que el archivo
+      enlaza pero no incluye.
 photos:
   - id: carril-1999-avinguda-del-cid
     src: ./carril-1999-avinguda-del-cid.jpg
@@ -94,14 +96,61 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, abril de 2010
     license: rights-reserved-credited
-cover: via-libre-2001-avinguda-del-cid
+  - id: x-martnmontn-2026
+    src: ./x-martnmontn-2026.jpg
+    alt: >-
+      Un cartel de andén de caja negra colgado de dos soportes bajo un techo
+      de lamas claras, con el reloj apagado y dos filas de caracteres ámbar.
+    caption: >-
+      Vista de frente y entera. La publicación no dice la estación. Publicada
+      en X el 30 de noviembre de 2026.
+    date: '2026-11-30'
+    author: '@martnmontn'
+    source: Publicación en X
+    sourceUrl: https://x.com/martnmontn/status/2127352453746085933
+    license: rights-reserved-credited
+  - id: x-monicaoltra-xativa-2025
+    src: ./x-monicaoltra-xativa-2025.jpg
+    alt: >-
+      Un cartel de andén visto desde abajo, con el reloj encendido en rojo,
+      las dos filas de caracteres apagadas y un mensaje en la fila inferior.
+    caption: >-
+      Xàtiva, por el rótulo de la calle que se ve abajo a la derecha. Publicada
+      en X el 1 de julio de 2025.
+    date: '2025-07-01'
+    place: Xàtiva
+    author: '@monicaoltra'
+    source: Publicación en X
+    sourceUrl: https://x.com/monicaoltra/status/1940039388584427693
+    license: rights-reserved-credited
+  - id: reddit-arreglar-esto
+    src: ./reddit-arreglar-esto.jpg
+    alt: >-
+      Un cartel de andén con el reloj encendido, dos filas de caracteres
+      ámbar de los que varios se ven mal formados y, debajo, el nombre de
+      Ferrocarrils de la Generalitat Valenciana.
+    caption: >-
+      No se sabe la estación. Publicada en r/valencia con el título
+      «Metrovalencia, tanto cuesta arreglar esto».
+    author: Usuario de Reddit
+    source: r/valencia, Reddit
+    sourceUrl: https://www.reddit.com/r/valencia/comments/1o2vbgh/metrovalencia_tanto_cuesta_arreglar_esto/
+    license: rights-reserved-credited
+  - id: reddit-paneles-apagados
+    src: ./reddit-paneles-apagados.jpg
+    alt: >-
+      Un cartel de andén colgado bajo un techo curvo, visto desde abajo, con
+      el reloj encendido, las dos filas de caracteres apagadas y un mensaje
+      en la fila inferior.
+    caption: >-
+      No se sabe la estación: el título del hilo la corta en «Av. del…».
+      Publicada en r/valencia.
+    author: Usuario de Reddit
+    source: r/valencia, Reddit
+    sourceUrl: https://www.reddit.com/r/valencia/comments/1p7vzim/no_funcionan_los_paneles_de_la_parada_de_av_del/
+    license: rights-reserved-credited
+cover: x-martnmontn-2026
 references:
-  - title: Metrovalencia, tanto cuesta arreglar esto
-    publication: Reddit
-    url: https://preview.redd.it/metrovalencia-tanto-cuesta-arreglar-esto-v0-nzip5di3w8uf1.jpeg?width=1080&crop=smart&auto=webp&s=0c147d6508f11f3fe42b72462b02bf3e3ae0547d
-    note: >-
-      Un cartel con varios caracteres a medio girar; no se sabe la estación
-      ni el autor.
   - title: How to get to Castellón from Valencia
     author: The GF Sojourner
     date: '2023-09'
@@ -109,10 +158,6 @@ references:
     note: >-
       Una fotografía tomada en la parada de Xàtiva, con una placa pequeña en
       una esquina del cartel que no se lee.
-  - title: Tuit de @martnmontn
-    publication: X
-    url: https://x.com/martnmontn/status/2127352453746085933
-    note: Muestra este mismo cartel; no se pudo leer al recogerlo.
 stage: stub
 ---
 
@@ -124,14 +169,18 @@ València, colgado del techo sobre el andén. No se sabe quién lo hizo.
 
 Una caja negra apaisada. Arriba, un reloj de
 [LED](../../tecnologias/led/) rojos; debajo, dos filas de caracteres ámbar,
-una por tren, con la hora, el destino y la vía, y una fila de LED rojos
-abajo.
+una por tren, con la hora, el destino y la vía, y una fila de puntos de LED
+tras un filtro rojo abajo, donde salen mensajes de texto.
 
 Los caracteres son módulos de [cristal líquido](../../tecnologias/lcd/)
 iluminados por detrás, de matriz de 9 filas por 7 columnas de puntos y con
 los trazos de dos puntos de ancho. Se parecen a los módulos de
 [Ikusi](../../fabricantes/ikusi/), como los de
 [Euskotren](../ikusi-euskotren-anden/), pero eso no basta para atribuírselos.
+
+En una esquina de la parte baja de la caja hay una placa pequeña con un
+logotipo. Con la resolución de las fotografías parece decir «E/P» o «E y P»,
+pero no se lee con seguridad.
 
 En las fotografías de 1999 a 2003, entre el reloj y las filas va el título
 «Pròximes eixides», en valenciano; en las de Reddit y de Xàtiva, más
@@ -146,12 +195,13 @@ Las fotografías más antiguas son de 1999: una de la estación de Avinguda del
 Cid, en la prolongación de la línea 3, tomada el 6 de enero, y otra de una
 estación subterránea que el pie no nombra. *Vía Libre* los volvió a
 fotografiar en 2001, también en Avinguda del Cid, y en 2003; en 2010, en
-Bailén, una estación abierta en 2005. En 2023 se fotografió uno en la parada
-de Xàtiva.
+Bailén, una estación abierta en 2005. En 2023 y en 2025 se fotografió uno en la
+parada de Xàtiva.
 
 ## Lo que no se sabe
 
-- **El fabricante.** Lo diría una fotografía en la que se lea la placa.
+- **El fabricante.** La placa de la caja parece decir «E/P» o «E y P»; una
+  fotografía de cerca confirmaría la lectura y diría de quién es.
 - **Desde cuándo** son de cristal líquido los caracteres: las fotografías de
   1999 no bastan para distinguirlo.
 - **Si el título y las columnas impresas son dos épocas del mismo cartel**
