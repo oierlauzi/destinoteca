@@ -24,6 +24,9 @@ locations:
   - site: es/avinguda-del-cid
     status: unknown
     note: Fotografiado en 1999, cuando abrió la estación, y en 2001.
+  - site: es/colon-valencia
+    status: unknown
+    note: Fotografiado en 2019.
   - site: es/xativa-valencia
     status: in-service
     note: >-
@@ -84,6 +87,19 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, mayo de 2003
     license: rights-reserved-credited
+  - id: wikimedia-colon-2019
+    src: ./wikimedia-colon-2019.jpg
+    alt: >-
+      Un cartel de andén visto de cerca y de frente, con el reloj de LED rojos
+      encendido y dos filas de módulos de cristal líquido ámbar con la hora, la
+      vía y el destino de dos trenes.
+    caption: Colón, el 3 de octubre de 2019. Publicada en Wikimedia Commons.
+    date: '2019-10-03'
+    place: Colón
+    author: Brateevsky
+    source: Wikimedia Commons
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Электронное_табло_на_станции_Колон_в_метрополитене_Валенсии_(03.10.2019).jpg
+    license: cc-by-sa-4.0
   - id: x-martnmontn-2026
     src: ./x-martnmontn-2026.jpg
     alt: >-
@@ -168,11 +184,13 @@ tras un filtro rojo abajo, donde salen mensajes de texto.
 
 Los caracteres son módulos de [cristal líquido](../../tecnologias/lcd/)
 iluminados por detrás, de matriz de 9 filas por 7 columnas de puntos y con
-los trazos de dos puntos de ancho.
+los trazos de dos puntos de ancho. Cada fila tiene 20: cinco para la hora,
+uno en blanco y catorce para la vía y el destino.
 
 El pliego de FGV para el TRAM d'Alacant describe, en sus estaciones
 subterráneas, un cartel de la misma composición: reloj de LED, dos líneas de
-cristal líquido de 21 caracteres y una de LED con desplazamiento. Es de
+cristal líquido de 21 caracteres (aquí son 20) y una de LED con
+desplazamiento. Es de
 Laforja, modelo PAN-AND2C, y de doble cara. Habla de LED amarillos; aquí se
 ven rojos. No menciona Metrovalencia: la atribución se basa en esa
 coincidencia.
