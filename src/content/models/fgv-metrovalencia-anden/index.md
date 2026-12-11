@@ -3,9 +3,11 @@ name: Indicador de andén de Metrovalencia
 summary: >-
   El cartel colgado del techo en los andenes subterráneos de Metrovalencia:
   un reloj de LED rojos arriba y, debajo, los próximos trenes en caracteres
-  ámbar, con su hora, su destino y su vía. Fotografiado desde 1999.
+  ámbar de cristal líquido, con su hora, su destino y su vía. Fotografiado
+  desde 1999.
 kind: platform-indicator
 technologies:
+  - lcd
   - led
 transportModes:
   - metro
@@ -122,14 +124,21 @@ València, colgado del techo sobre el andén. No se sabe quién lo hizo.
 
 Una caja negra apaisada. Arriba, un reloj de
 [LED](../../tecnologias/led/) rojos; debajo, dos filas de caracteres ámbar,
-una por tren, con la hora, el destino y la vía, y una franja roja abajo. En
-las fotografías de 1999 a 2003, entre el reloj y las filas va el título
+una por tren, con la hora, el destino y la vía, y una fila de LED rojos
+abajo.
+
+Los caracteres son módulos de [cristal líquido](../../tecnologias/lcd/)
+iluminados por detrás, de matriz de 9 filas por 7 columnas de puntos y con
+los trazos de dos puntos de ancho. Se parecen a los módulos de
+[Ikusi](../../fabricantes/ikusi/), como los de
+[Euskotren](../ikusi-euskotren-anden/), pero eso no basta para atribuírselos.
+
+En las fotografías de 1999 a 2003, entre el reloj y las filas va el título
 «Pròximes eixides», en valenciano; en las de Reddit y de Xàtiva, más
 recientes, las columnas «Hores», «Destinació» y «Via» van impresas en
 amarillo.
 
-En una fotografía de Reddit varios caracteres se ven a medio girar, como si
-fueran de discos.
+En una fotografía de Reddit varios caracteres se ven incompletos.
 
 ## Dónde y cuándo
 
@@ -143,7 +152,8 @@ de Xàtiva.
 ## Lo que no se sabe
 
 - **El fabricante.** Lo diría una fotografía en la que se lea la placa.
-- **Si los caracteres son de discos** electromagnéticos, y desde cuándo.
+- **Desde cuándo** son de cristal líquido los caracteres: las fotografías de
+  1999 no bastan para distinguirlo.
 - **Si el título y las columnas impresas son dos épocas del mismo cartel**
   o dos modelos distintos.
 - **En qué otras paradas hay carteles como este.**
