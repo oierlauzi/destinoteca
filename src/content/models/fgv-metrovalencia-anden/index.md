@@ -11,7 +11,9 @@ technologies:
   - led
 transportModes:
   - metro
-manufacturerUnknown: true
+manufacturers:
+  - ref: laforja
+    role: manufacturer
 operators:
   - ref: fgv
     role: operator
@@ -151,6 +153,12 @@ photos:
     license: rights-reserved-credited
 cover: x-martnmontn-2026
 references:
+  - title: Pliego de prescripciones técnicas para el mantenimiento de los sistemas SAE, TETRA y SIV del TRAM d'Alacant
+    author: Ferrocarrils de la Generalitat Valenciana
+    url: https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&DocumentIdParam=48fff2a7-9dfb-4953-bf95-a004a1573cca
+    note: >-
+      Apartado 3.1.3: cartel de las estaciones subterráneas del TRAM d'Alacant,
+      de Laforja, modelo PAN-AND2C. No menciona Metrovalencia.
   - title: How to get to Castellón from Valencia
     author: The GF Sojourner
     date: '2023-09'
@@ -163,7 +171,7 @@ stage: stub
 
 Cartel de andén de los túneles de
 [Ferrocarrils de la Generalitat Valenciana](../../operadores/fgv/) en
-València, colgado del techo sobre el andén. No se sabe quién lo hizo.
+València, colgado del techo sobre el andén. Lo fabricó [Laforja](../../fabricantes/laforja/), según un documento de FGV.
 
 ## Cómo es
 
@@ -174,13 +182,17 @@ tras un filtro rojo abajo, donde salen mensajes de texto.
 
 Los caracteres son módulos de [cristal líquido](../../tecnologias/lcd/)
 iluminados por detrás, de matriz de 9 filas por 7 columnas de puntos y con
-los trazos de dos puntos de ancho. Se parecen a los módulos de
-[Ikusi](../../fabricantes/ikusi/), como los de
-[Euskotren](../ikusi-euskotren-anden/), pero eso no basta para atribuírselos.
+los trazos de dos puntos de ancho.
 
-En una esquina de la parte baja de la caja hay una placa pequeña con un
-logotipo. Con la resolución de las fotografías parece decir «E/P» o «E y P»,
-pero no se lee con seguridad.
+El pliego de FGV para el TRAM d'Alacant describe, en sus estaciones
+subterráneas, un cartel de la misma composición: reloj de LED, dos líneas de
+cristal líquido de 21 caracteres y una de LED con desplazamiento. Es de
+Laforja, modelo PAN-AND2C, y de doble cara. Habla de LED amarillos; aquí se
+ven rojos. No menciona Metrovalencia: la atribución se basa en esa
+coincidencia.
+
+En una esquina de la parte baja de la caja hay una placa pequeña que parece
+decir «E/P» o «E y P»; no se lee con seguridad.
 
 En las fotografías de 1999 a 2003, entre el reloj y las filas va el título
 «Pròximes eixides», en valenciano; en las de Reddit y de Xàtiva, más
@@ -200,8 +212,8 @@ parada de Xàtiva.
 
 ## Lo que no se sabe
 
-- **El fabricante.** La placa de la caja parece decir «E/P» o «E y P»; una
-  fotografía de cerca confirmaría la lectura y diría de quién es.
+- **Si es de Laforja** de forma documentada para Metrovalencia, y qué
+  significa la placa «E/P» o «E y P».
 - **Desde cuándo** son de cristal líquido los caracteres: las fotografías de
   1999 no bastan para distinguirlo.
 - **Si el título y las columnas impresas son dos épocas del mismo cartel**
