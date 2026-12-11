@@ -460,3 +460,15 @@ Fotografía: Mezgrman,
 - **Quién hizo el indicador y su caja, y cuándo.**
 - **Dónde estuvo en servicio.**
 - **Si AEG usó la misma caja para pantallas de paletas y de cristal líquido.**
+
+### Fotografía de un cartel de Metrovalencia en la prensa
+
+Una [fotografía en la web de Prensa Ibérica](https://estaticos-cdn.prensaiberica.es/clip/42adda3e-c91d-4301-85c9-a591f648b321_source-aspect-ratio_default_0_x1000y500.webp)
+del [indicador de andén de Metrovalencia](../catalogo/fgv-metrovalencia-anden/),
+de frente, con los caracteres apagados y un mensaje en la fila inferior.
+
+**Falta:**
+
+- **El artículo en que salió, su autor y sus derechos.** Hasta tenerlos no se
+  incluye en el archivo.
+- **La estación.**
