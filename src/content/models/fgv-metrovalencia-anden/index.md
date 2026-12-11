@@ -24,9 +24,6 @@ locations:
   - site: es/avinguda-del-cid
     status: unknown
     note: Fotografiado en 1999, cuando abrió la estación, y en 2001.
-  - site: es/bailen-valencia
-    status: unknown
-    note: Fotografiado en 2010.
   - site: es/xativa-valencia
     status: in-service
     note: >-
@@ -86,17 +83,6 @@ photos:
     date: '2003-05'
     author: Vía Libre
     source: Revista Vía Libre, mayo de 2003
-    license: rights-reserved-credited
-  - id: via-libre-2010-bailen
-    src: ./via-libre-2010-bailen.jpg
-    alt: >-
-      Un andén subterráneo con viajeros esperando junto a un tren y un cartel
-      encendido colgado del techo, reflejado en una mampara de cristal.
-    caption: Bailén, estación abierta en 2005, según el pie. Publicada en abril de 2010.
-    date: '2010-04'
-    place: Bailén
-    author: Vía Libre
-    source: Revista Vía Libre, abril de 2010
     license: rights-reserved-credited
   - id: x-martnmontn-2026
     src: ./x-martnmontn-2026.jpg
@@ -206,9 +192,8 @@ En una fotografía de Reddit varios caracteres se ven incompletos.
 Las fotografías más antiguas son de 1999: una de la estación de Avinguda del
 Cid, en la prolongación de la línea 3, tomada el 6 de enero, y otra de una
 estación subterránea que el pie no nombra. *Vía Libre* los volvió a
-fotografiar en 2001, también en Avinguda del Cid, y en 2003; en 2010, en
-Bailén, una estación abierta en 2005. En 2023 y en 2025 se fotografió uno en la
-parada de Xàtiva.
+fotografiar en 2001, también en Avinguda del Cid, y en 2003. En 2023 y en
+2025 se fotografió uno en la parada de Xàtiva.
 
 ## Lo que no se sabe
 
