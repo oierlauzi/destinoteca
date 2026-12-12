@@ -170,6 +170,7 @@ photos:
     date: '2026'
     place: Pitis
     author: Gonzalo Vázquez Hidalgo
+    contributor: gonzalo-vazquez-hidalgo
     license: rights-reserved-credited
   - id: aravaca-2026
     src: ./aravaca-retired.jpg

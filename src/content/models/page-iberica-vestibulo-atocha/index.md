@@ -38,7 +38,8 @@ photos:
       venta de billetes del vestíbulo de Atocha Cercanías.
     caption: El vestíbulo de Atocha Cercanías.
     place: Atocha Cercanías
-    author: Gonzalo Vázquez Hidalgo
+    author: Autor desconocido
+    contributor: gonzalo-vazquez-hidalgo
     license: rights-reserved-credited
   - id: via-libre-2002
     src: ./via-libre-2002.jpg
