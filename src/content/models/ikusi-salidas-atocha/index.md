@@ -37,6 +37,7 @@ photos:
     license: rights-reserved-credited
   - id: fototeca-tav
     src: ./fototeca-tav.jpg
+    focus: 50% 0%
     alt: >-
       El tablero «Próximas salidas» encendido, colgado sobre una tienda
       Rail-Press.
@@ -57,6 +58,7 @@ photos:
     sourceUrl: https://archivo.docutren.com/uploads/r/fototeca-2/f/3/f/f3ff31e5a6b293d76df2efee7c27c9afb2f41baa9619a8778893244f33d7a5bf/FD_05734_141.jpg
     source: Fototeca, FD_05734
     license: rights-reserved-credited
+cover: fototeca-tav
 stage: stub
 ---
 

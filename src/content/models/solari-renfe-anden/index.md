@@ -74,7 +74,6 @@ photos:
     license: rights-reserved-credited
   - id: chamartin-anos-90-renfe
     src: ./chamartin-anos-90-renfe.jpg
-    focus: 50% 0%
     alt: >-
       Un indicador de paletas con un monitor al lado, sobre un andén de noche
       con un tren detenido y viajeros.
@@ -98,6 +97,7 @@ photos:
     license: cc-by-sa-4.0
   - id: chamartin-anos-90
     src: ./chamartin-anos-90.jpg
+    focus: 50% 0%
     alt: >-
       Un indicador de paletas con un monitor de tubo al lado, sobre un andén
       al anochecer.
@@ -152,7 +152,7 @@ photos:
     author: MAN
     source: Revista Trenes Hoy, n.º 7, octubre de 1987
     license: rights-reserved-credited
-cover: chamartin-anos-90-renfe
+cover: chamartin-anos-90
 references:
   - title: 'Imagen de la semana: los indicadores de Chamartín'
     author: Fernando de Córdoba
