@@ -1,0 +1,9 @@
+name: Leganés
+alsoKnownAs:
+  - Leganés Central
+type: station
+country: es
+region: ES-MD
+town: Leganés
+codes:
+  adif: "35001"

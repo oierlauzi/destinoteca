@@ -17,6 +17,8 @@ manufacturers:
 operators:
   - ref: renfe-cercanias-madrid
     role: operator
+families:
+  - page-iberica-cantos-rectos-cercanias-madrid
 aliases:
   - page-iberica-anden-led
   - page-iberica-anden-flip-dot-led
@@ -69,12 +71,19 @@ photos:
     author: Gonzalo Vázquez Hidalgo
     contributor: gonzalo-vazquez-hidalgo
     license: rights-reserved-credited
+credits:
+  - person: gonla
+    for:
+      - information
+    note: Contó que forma una familia con dos carteles grandes.
 stage: stub
 ---
 
 Cartel de andén de [PAGE Ibérica](../../fabricantes/page-iberica/) para
-Cercanías Madrid, distinto de los de la
-[familia](../../familias/page-iberica-electromagneticos-cercanias-madrid/).
+Cercanías Madrid, el pequeño de la
+[familia](../../familias/page-iberica-cantos-rectos-cercanias-madrid/) de caja
+negra de cantos rectos, distinta de la de los
+[carteles electromagnéticos](../../familias/page-iberica-electromagneticos-cercanias-madrid/).
 Se conoce por una fotografía de *Vía Libre* y por otras dos de Gonzalo
 Vázquez Hidalgo, todas de Nuevos Ministerios.
 
@@ -105,7 +114,8 @@ Ministerios.
 
 ## Lo que no se sabe
 
-- **Cuándo se instaló y en qué otras estaciones hay.**
+- **Cuándo se instaló y en qué otras estaciones hay.** Los dos carteles
+  grandes de la familia se han visto en Leganés, Fuencarral y Laguna.
 - **Cómo se combinan flip-dot y LED en la fila de arriba**, y qué muestra.
 - **Si muestra algo más que el destino.**
 - **Cuántos puntos tiene la matriz de LED.**
