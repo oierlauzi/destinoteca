@@ -228,7 +228,7 @@ Otras fotografías, que se enlazan y no se incluyen en el archivo:
 Carteles de andén de Cercanías Madrid que se instalaron en la línea C-5: una
 caja oscura de cantos redondeados dentro de un ancho marco rojo, colgada de la
 marquesina, a menudo junto a un reloj de estación. Son distintos del
-[de caja negra de cantos rectos](../catalogo/page-iberica-anden-cantos-rectos/)
+[de caja negra de cantos rectos](../catalogo/cercanias-madrid-cantos-rectos-anden-pequeno/)
 de Nuevos Ministerios y de los que tienen ficha en la
 [familia](../familias/page-iberica-electromagneticos-cercanias-madrid/).
 

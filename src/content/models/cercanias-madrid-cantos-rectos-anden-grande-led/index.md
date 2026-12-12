@@ -1,5 +1,5 @@
 ---
-name: Teleindicador de andén grande de LED de PAGE Ibérica para Cercanías Madrid, de caja negra de cantos rectos
+name: Teleindicador de andén grande de LED de caja negra de cantos rectos de Cercanías Madrid
 summary: >-
   Un cartel de andén de Cercanías Madrid, de caja negra de cantos rectos, con
   rótulos impresos y dos filas de LED: la de arriba verde, con el destino y
@@ -11,14 +11,13 @@ transportModes:
   - rail
 features:
   - printed-legends
-manufacturers:
-  - ref: page-iberica
-    role: manufacturer
 operators:
   - ref: renfe-cercanias-madrid
     role: operator
+aliases:
+  - page-iberica-anden-cantos-rectos-led
 families:
-  - page-iberica-cantos-rectos-cercanias-madrid
+  - cercanias-madrid-cantos-rectos
 countries:
   - es
 status: unknown
@@ -66,16 +65,16 @@ stage: stub
 
 Cartel de andén de Cercanías Madrid, el que es todo de
 [LED](../../tecnologias/led/) en la
-[familia](../../familias/page-iberica-cantos-rectos-cercanias-madrid/) de caja
-negra de cantos rectos. Que es de
-[PAGE Ibérica](../../fabricantes/page-iberica/) se sabe por esa familia, según
-[Gonla](../../colaboradores/#gonla): en las fotografías no se ve ninguna
-etiqueta.
+[familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
+negra de cantos rectos, según [Gonla](../../colaboradores/#gonla). No se sabe
+quién lo hizo: los demás miembros de la familia, que llevan flip-dot, son de
+[PAGE Ibérica](../../fabricantes/page-iberica/), pero en las fotografías de
+este no se ve ninguna etiqueta.
 
 ## Cómo es
 
 De la misma forma que el
-[grande](../page-iberica-anden-cantos-rectos-grande/), con los rótulos
+[grande](../cercanias-madrid-cantos-rectos-anden-grande/), con los rótulos
 «Destino» y «Próximo tren» impresos en la parte de arriba, pero sin
 flip-dot: las dos filas son de LED. La de arriba, en verde, da el destino a
 la izquierda y los minutos que faltan a la derecha; la de abajo es roja. Bajo la pantalla, el canto de la caja es rojo.
@@ -87,6 +86,8 @@ de enero de 2023, y otra del andén subterráneo de Laguna, en la línea C-5.
 
 ## Lo que no se sabe
 
+- **Quién lo hizo.** Si es de PAGE Ibérica, como los demás de la familia, o
+  de otro fabricante.
 - **Cuándo se instaló, y si sustituyó a carteles de flip-dot.**
 - **En qué otras estaciones hay.**
 - **Cuántos puntos tiene cada fila.**

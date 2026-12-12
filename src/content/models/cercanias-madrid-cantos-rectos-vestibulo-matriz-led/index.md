@@ -1,0 +1,76 @@
+---
+name: Panel de vestíbulo con matriz de LED de caja negra de cantos rectos de Cercanías Madrid
+summary: >-
+  Un panel de vestíbulo de Cercanías Madrid, de caja negra de cantos rectos,
+  con rótulos impresos, dos filas de flip-dot, una por tren, y una matriz de
+  LED alta debajo. Visto en Zarzaquemada.
+kind: concourse-board
+technologies:
+  - flip-dot
+  - led
+transportModes:
+  - rail
+features:
+  - printed-legends
+manufacturers:
+  - ref: page-iberica
+    role: manufacturer
+operators:
+  - ref: renfe-cercanias-madrid
+    role: operator
+families:
+  - cercanias-madrid-cantos-rectos
+countries:
+  - es
+status: unknown
+locations:
+  - site: es/zarzaquemada
+    status: unknown
+    note: >-
+      Colgado del techo del vestíbulo, bajo el rótulo de una de las vías.
+      Fotografiado en 2025.
+photos:
+  - id: zarzaquemada
+    src: ./zarzaquemada.jpg
+    alt: >-
+      Un panel de caja negra colgado del techo de un vestíbulo, bajo un rótulo
+      de vía; dos filas de puntos verdes y, debajo, una matriz apagada.
+    caption: Zarzaquemada. El panel, en el vestíbulo, bajo el rótulo de la vía 2.
+    date: '2025'
+    place: Zarzaquemada
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/mQzZPXfYnMaGrL2s6
+    source: Google Maps
+    license: rights-reserved-credited
+stage: stub
+---
+
+Panel de vestíbulo de Cercanías Madrid de la
+[familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
+negra de cantos rectos de [PAGE Ibérica](../../fabricantes/page-iberica/). En
+la fotografía no se ve ninguna etiqueta del fabricante. Es distinto del
+[de Fuenlabrada](../cercanias-madrid-cantos-rectos-vestibulo-fila-led/), de la
+misma familia.
+
+## Cómo es
+
+Una caja negra con una luna por delante y los rótulos «Vía», «Destino» y
+«Próximo tren» impresos arriba. Debajo hay dos filas de
+[flip-dot](../../tecnologias/flip-dot/), una por tren, con la vía, el destino
+y los minutos que faltan, y bajo ellas una matriz de
+[LED](../../tecnologias/led/) más alta que las dos filas juntas, apagada en la
+fotografía.
+
+## Dónde y cuándo
+
+Se conoce por una fotografía de Google Maps de 2025, en el vestíbulo de
+Zarzaquemada, en la línea C-5.
+
+## Lo que no se sabe
+
+- **Cuándo se instaló, y si sigue en servicio.**
+- **Qué muestra la matriz de LED**, y de cuántos puntos es.
+- **Si las filas combinan flip-dot y LED**, como las de los carteles de andén
+  de la familia.
+
+Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).

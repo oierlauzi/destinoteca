@@ -1,0 +1,7 @@
+name: Zarzaquemada
+type: station
+country: es
+region: ES-MD
+town: Leganés
+codes:
+  adif: "35009"

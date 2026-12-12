@@ -1,0 +1,7 @@
+name: Doce de Octubre
+type: station
+country: es
+region: ES-MD
+town: Madrid
+codes:
+  adif: "35702"

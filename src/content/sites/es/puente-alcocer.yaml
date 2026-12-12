@@ -1,0 +1,7 @@
+name: Puente Alcocer
+type: station
+country: es
+region: ES-MD
+town: Madrid
+codes:
+  adif: "35704"

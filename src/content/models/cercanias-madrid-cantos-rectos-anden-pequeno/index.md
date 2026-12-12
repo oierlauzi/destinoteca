@@ -1,16 +1,18 @@
 ---
-name: Teleindicador de andén de PAGE Ibérica para Cercanías Madrid, de caja negra de cantos rectos
+name: Teleindicador de andén pequeño de caja negra de cantos rectos de Cercanías Madrid
 summary: >-
   Un cartel de andén de Cercanías Madrid, de caja negra de cantos rectos, con
   una fila superior que combina flip-dot y LED y, debajo, una matriz de LED
-  con el logotipo de Cercanías en rojo y el destino en dos líneas. Conocido
-  en Nuevos Ministerios.
+  con el logotipo de Cercanías en rojo y el destino en dos líneas. Visto en
+  Nuevos Ministerios y en otras estaciones de la línea C-5.
 kind: platform-indicator
 technologies:
   - flip-dot
   - led
 transportModes:
   - rail
+features:
+  - printed-legends
 manufacturers:
   - ref: page-iberica
     role: manufacturer
@@ -18,8 +20,9 @@ operators:
   - ref: renfe-cercanias-madrid
     role: operator
 families:
-  - page-iberica-cantos-rectos-cercanias-madrid
+  - cercanias-madrid-cantos-rectos
 aliases:
+  - page-iberica-anden-cantos-rectos
   - page-iberica-anden-led
   - page-iberica-anden-flip-dot-led
 countries:
@@ -32,6 +35,22 @@ locations:
       Colgado de dos montantes bajo un reloj de esfera iluminada. Se
       sabe de él por la fotografía de *Vía Libre* de 2019 y por las de Gonzalo
       Vázquez Hidalgo; no se sabe si sigue ahí.
+  - site: es/doce-de-octubre
+    status: unknown
+    note: >-
+      Colgado de la bóveda del andén subterráneo, sobre un bastidor rojo.
+      Fotografiado en diciembre de 2022.
+  - site: es/orcasitas
+    status: unknown
+    note: >-
+      Colgado de dos montantes bajo la marquesina de un andén, sobre un
+      bastidor rojo, junto a un reloj. Se sabe de él por una fotografía de
+      Google Maps sin fecha.
+  - site: es/puente-alcocer
+    status: unknown
+    note: >-
+      En el andén subterráneo, sobre un bastidor rojo, junto a un reloj. Se
+      sabe de él por una fotografía de Google Maps sin fecha.
 photos:
   - id: via-libre-2019
     src: ./via-libre-2019.jpg
@@ -71,6 +90,42 @@ photos:
     author: Gonzalo Vázquez Hidalgo
     contributor: gonzalo-vazquez-hidalgo
     license: rights-reserved-credited
+  - id: puente-alcocer
+    src: ./puente-alcocer.jpg
+    alt: >-
+      Un cartel de caja negra sobre un bastidor rojo, visto desde abajo bajo
+      la bóveda de un andén subterráneo, con el logotipo de Cercanías y un
+      destino en rojo; a un lado, un reloj.
+    caption: Puente Alcocer. El cartel, sobre su bastidor rojo, junto al reloj.
+    place: Puente Alcocer
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/nuRN2E4yQbjkJo4f9
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: orcasitas
+    src: ./orcasitas.jpg
+    alt: >-
+      Un cartel de caja negra sobre un bastidor rojo, colgado de dos montantes
+      bajo la marquesina de un andén, junto a un reloj de estación; abajo, un
+      tren de Cercanías.
+    caption: Orcasitas. El cartel, bajo la marquesina, junto al reloj.
+    place: Orcasitas
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/Sz8Lg5ZfxZLNwTAL9
+    source: Google Maps
+    license: rights-reserved-credited
+  - id: doce-de-octubre
+    src: ./doce-de-octubre.jpg
+    alt: >-
+      Un cartel de caja negra sobre un bastidor rojo, encendido, colgado de la
+      bóveda de un andén subterráneo.
+    caption: Doce de Octubre. El cartel, en el andén subterráneo.
+    date: '2022-12'
+    place: Doce de Octubre
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/SC6eBcuTi6kjSfXAA
+    source: Google Maps
+    license: rights-reserved-credited
 credits:
   - person: gonla
     for:
@@ -81,11 +136,12 @@ stage: stub
 
 Cartel de andén de [PAGE Ibérica](../../fabricantes/page-iberica/) para
 Cercanías Madrid, el pequeño de la
-[familia](../../familias/page-iberica-cantos-rectos-cercanias-madrid/) de caja
+[familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
 negra de cantos rectos, distinta de la de los
 [carteles electromagnéticos](../../familias/page-iberica-electromagneticos-cercanias-madrid/).
 Se conoce por una fotografía de *Vía Libre* y por otras dos de Gonzalo
-Vázquez Hidalgo, todas de Nuevos Ministerios.
+Vázquez Hidalgo, todas de Nuevos Ministerios, y por fotografías de Google
+Maps de otras tres estaciones de la línea C-5.
 
 ## Cómo es
 
@@ -99,8 +155,11 @@ Cercanías aparece en rojo a la izquierda y el nombre de la estación a su lado,
 en dos líneas y en verde amarillento. En una esquina de la luna lleva la
 etiqueta de PAGE.
 
-Cuelga de dos montantes metálicos, con un reloj de esfera iluminada entre
-ellos.
+En Nuevos Ministerios cuelga de dos montantes metálicos, con un reloj de
+esfera iluminada entre ellos, y la luna no lleva rótulos. En las otras
+estaciones lleva impresos en blanco, sobre la pantalla, los rótulos «Destino»
+y «Próximo Tren», y la caja va montada sobre un bastidor rojo, con un reloj de
+estación al lado.
 
 ## Dónde y cuándo
 
@@ -110,12 +169,12 @@ artículo sobre la reapertura del túnel de Recoletos, que Cercanías reabrió e
 17 de noviembre de 2019 tras cinco meses de obras.
 
 Las dos fotografías de Gonzalo Vázquez Hidalgo son también de Nuevos
-Ministerios.
+Ministerios. En Google Maps hay otras de los andenes de Doce de Octubre, de
+diciembre de 2022, Orcasitas y Puente Alcocer, las tres de la línea C-5.
 
 ## Lo que no se sabe
 
-- **Cuándo se instaló y en qué otras estaciones hay.** Los dos carteles
-  grandes de la familia se han visto en Leganés, Fuencarral y Laguna.
+- **Cuándo se instaló y en qué otras estaciones hay.**
 - **Cómo se combinan flip-dot y LED en la fila de arriba**, y qué muestra.
 - **Si muestra algo más que el destino.**
 - **Cuántos puntos tiene la matriz de LED.**

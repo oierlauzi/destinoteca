@@ -1,0 +1,7 @@
+name: Las Retamas
+type: station
+country: es
+region: ES-MD
+town: Alcorcón
+codes:
+  adif: "35610"
