@@ -8,6 +8,7 @@ import { CELLS, CLOCK, FACE_WIDTH, FIELD_X, panelCols } from '../src/lib/replica
 import { present, trainField, trainFor } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona/presenter';
 import { renderToString } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona/render';
 import { mpElectronicsAveMadridBarcelonaAnden as anden, type AveAndenOptions } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona-anden/def';
+import { mpElectronicsAdif as ledFont, scrolls, textStrip } from '../src/lib/hardware';
 import { layout, ROWS_WIDTH } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona-anden/geometry';
 import { present as presentAnden } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona-anden/presenter';
 import { renderToString as renderAnden } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona-anden/render';
@@ -100,10 +101,10 @@ describe('Madrid-Barcelona platform sign', () => {
 
   it('shows the next train, its stops, and station time for the clock', () => {
     expect(presentAnden(view([ave]), andenOptions)).toEqual({
-      time: '14:31', train: 'AVE  03082', destination: 'MADRID PTA. ATOCHA', line: 'Zaragoza Delicias I Calatayud', platform: '1', clock: NOW, zone: 'Europe/Madrid',
+      time: '14:31', train: 'AVE  03082', destination: 'MADRID PTA. ATOCHA', line: 'EFECTUA PARADA EN: Zaragoza Delicias I Calatayud', platform: '1', clock: NOW, zone: 'Europe/Madrid',
     });
     expect(presentAnden(view([{ ...ave, callsAfter: [] }]), { ...andenOptions, face: 'white' })).toMatchObject({ train: 'AVE 03082', line: 'AVE' });
-    expect(presentAnden(view([ave]), { ...andenOptions, regional: '' }).line).toBe('Zaragoza Delicias Y Calatayud');
+    expect(presentAnden(view([ave]), { ...andenOptions, regional: '' }).line).toBe('EFECTUA PARADA EN: Zaragoza Delicias Y Calatayud');
   });
 
   it('draws the two faces and the two clocks', () => {
@@ -115,6 +116,12 @@ describe('Madrid-Barcelona platform sign', () => {
     expect(andenDefaults.plate).toBe('mark');
     expect(festina).not.toEqual(renderAnden(frame, { ...andenOptions, face: 'white' }));
     expect(festina).not.toEqual(renderAnden(frame, { ...andenOptions, clockSide: 'right' }));
+  });
+
+  it('runs «EFECTUA PARADA EN:» and the next stops along the third row, even with one stop', () => {
+    const one = presentAnden(view([{ ...ave, callsAfter: [{ place: { name: 'Calatayud' } }] }]), andenOptions).line;
+    expect(one).toBe('EFECTUA PARADA EN: Calatayud');
+    expect(scrolls(textStrip(ledFont.fold(one), ledFont), ROWS_WIDTH)).toBe(true);
   });
 
   it('draws the first clock smaller than the later ones, which keep their size', () => {

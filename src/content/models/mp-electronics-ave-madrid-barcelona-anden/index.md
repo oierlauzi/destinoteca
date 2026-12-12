@@ -258,9 +258,10 @@ MP Electronics, sin números.
 ## Qué muestra
 
 En la primera fila van dos paneles, la hora y el tren; en la segunda, el
-destino; la tercera, del mismo ancho, recorre las paradas o da avisos. En los
-de llegadas, la segunda fila es la procedencia. En Camp de Tarragona la tercera
-fila se ha fotografiado en rojo; en Lleida, en ámbar.
+destino; la tercera, del mismo ancho, recorre «EFECTUA PARADA EN:» y las paradas
+siguientes, o da avisos. En los de llegadas, la segunda fila es la
+procedencia. En Camp de Tarragona la tercera fila se ha fotografiado en rojo;
+en Lleida, en ámbar.
 
 ## Dónde y cuándo
 

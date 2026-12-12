@@ -5,10 +5,12 @@ import { boltedPlatform } from '../page-iberica-anden-electromagnetico/presenter
 import type { AveAndenFrame, AveAndenOptions } from './def';
 
 const fold = font.fold;
+/** What the running line says before the stops. */
+const STOPS_AT = 'EFECTUA PARADA EN:';
 
 /**
- * The running line: the stops, joined as photographed at Lleida in 2023
- * («…ZARAGOZA DELICIAS I CALATAYUD»), with «Y» on a sign without Catalan;
+ * The running line: «EFECTUA PARADA EN:» and the stops, joined as photographed
+ * at Lleida in 2023 («…ZARAGOZA DELICIAS I CALATAYUD»), with «Y» on a sign without Catalan;
  * with no stops, the product, as in 2006 («AVE»); then the station's notices.
  * On arrivals the stops ahead are of no use to anyone waiting: the product.
  */
@@ -23,7 +25,7 @@ function line(view: View, options: AveAndenOptions): string {
     .filter(Boolean);
   if (stops.length) {
     const last = stops.pop()!;
-    return stops.length ? `${stops.join(', ')} ${options.regional === 'ca' ? 'I' : 'Y'} ${last}` : last;
+    return `${STOPS_AT} ${stops.length ? `${stops.join(', ')} ${options.regional === 'ca' ? 'I' : 'Y'} ${last}` : last}`;
   }
   const product = service?.product?.shortName ?? text(service?.product?.name);
   if (product) return product;
