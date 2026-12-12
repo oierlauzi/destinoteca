@@ -33,8 +33,9 @@ locations:
     status: unknown
     note: >-
       Colgado de dos montantes bajo un reloj de esfera iluminada. Se
-      sabe de él por la fotografía de *Vía Libre* de 2019 y por las de Gonzalo
-      Vázquez Hidalgo; no se sabe si sigue ahí.
+      sabe de él por la fotografía de *Vía Libre* de 2019, por las de Gonzalo
+      Vázquez Hidalgo y por una de Google Maps sin fecha; no se sabe si sigue
+      ahí.
   - site: es/doce-de-octubre
     status: unknown
     note: >-
@@ -77,6 +78,18 @@ photos:
     place: Nuevos Ministerios
     author: Gonzalo Vázquez Hidalgo
     contributor: gonzalo-vazquez-hidalgo
+    license: rights-reserved-credited
+  - id: nuevos-ministerios-logotipo
+    src: ./nuevos-ministerios-logotipo.jpg
+    alt: >-
+      Un cartel de caja negra con el canto rojo, encendido, colgado de dos
+      montantes bajo un reloj de esfera iluminada, en un andén subterráneo
+      abovedado; su matriz de LED muestra el logotipo de Cercanías en rojo.
+    caption: Nuevos Ministerios. El cartel encendido, bajo su reloj.
+    place: Nuevos Ministerios
+    author: Usuario de Google Maps
+    sourceUrl: https://maps.app.goo.gl/aR8cA1LVVQC9MfL47
+    source: Google Maps
     license: rights-reserved-credited
   - id: etiqueta-page
     src: ./etiqueta-page.jpg
@@ -143,7 +156,7 @@ negra de cantos rectos, distinta de la de los
 [carteles electromagnéticos](../../familias/page-iberica-electromagneticos-cercanias-madrid/).
 Se conoce por una fotografía de *Vía Libre* y por otras dos de Gonzalo
 Vázquez Hidalgo, todas de Nuevos Ministerios, y por fotografías de Google
-Maps de otras tres estaciones de la línea C-5.
+Maps de Nuevos Ministerios y de otras tres estaciones de la línea C-5.
 
 ## Cómo es
 
@@ -171,7 +184,7 @@ artículo sobre la reapertura del túnel de Recoletos, que Cercanías reabrió e
 17 de noviembre de 2019 tras cinco meses de obras.
 
 Las dos fotografías de Gonzalo Vázquez Hidalgo son también de Nuevos
-Ministerios. En Google Maps hay otras de los andenes de Doce de Octubre, de
+Ministerios, como una de Google Maps sin fecha. En Google Maps hay otras de los andenes de Doce de Octubre, de
 diciembre de 2022, Orcasitas y Puente Alcocer, las tres de la línea C-5.
 
 ## Lo que no se sabe
