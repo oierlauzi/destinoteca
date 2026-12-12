@@ -221,19 +221,6 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, marzo de 1994, portada
     license: rights-reserved-credited
-  - id: via-libre-2001-santa-justa
-    src: ./via-libre-2001-santa-justa.jpg
-    alt: >-
-      Un andén bajo la cubierta de lamas de Santa Justa, con un conjunto
-      colgado de un pilar de hormigón y un tren regional al fondo.
-    caption: >-
-      Sevilla-Santa Justa, reconocible por la cubierta. Publicada en febrero
-      de 2001; contraste realzado.
-    date: '2001-02'
-    place: Sevilla-Santa Justa
-    author: Luna
-    source: Revista Vía Libre, febrero de 2001
-    license: rights-reserved-credited
   - id: via-libre-2002-atocha
     src: ./via-libre-2002-atocha.jpg
     alt: >-
