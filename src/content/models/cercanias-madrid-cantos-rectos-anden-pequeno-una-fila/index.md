@@ -29,6 +29,7 @@ locations:
 photos:
   - id: las-retamas
     src: ./las-retamas.jpg
+    focus: 50% 48%
     alt: >-
       Un cartel apaisado de caja negra con los costados rojos, encendido en
       verde, colgado bajo la marquesina de un andén al atardecer; encima, un

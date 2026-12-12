@@ -161,6 +161,14 @@ const models = defineCollection({
             permission: z.string().optional(),
             /** The person who brought it to the archive, whether or not they took it; credited on the entry. */
             contributor: reference('people').optional(),
+            /**
+             * Where a card's 16:9 crop of it is centred, as CSS object-position
+             * ("50% 30%": across, then down), so that the sign fills the card.
+             */
+            focus: z
+              .string()
+              .regex(/^(100|\d{1,2})% (100|\d{1,2})%$/, { error: 'two percentages, "across% down%"' })
+              .optional(),
           }),
         )
         .default([]),

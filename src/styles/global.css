@@ -356,6 +356,7 @@ hr {
 }
 
 .card-media {
+  position: relative;
   background: var(--housing);
   aspect-ratio: 16 / 9;
   display: grid;
@@ -371,21 +372,25 @@ hr {
   display: block;
 }
 
+/*
+ * Pinned to the 16:9 box: as a grid item, a height of 100% falls back to
+ * the picture's own proportions, so a tall photograph overflowed the box
+ * and showed only its top, and a tall sign drawn by its replica (a clock, a
+ * vertical indicator) lost its bottom. Pinned, a photograph is cropped
+ * around its centre, or its `focus`.
+ */
+.card-media img {
+  position: absolute;
+  inset: 0;
+}
+
 /* A replica on a card: the whole sign, on the same ground as the stage of its page, rather than a crop. */
 .card-media.is-replica {
-  position: relative;
   background: var(--stage);
   border-bottom: 1px solid var(--line);
 }
 
-/*
- * Pinned to the 16:9 box: as a grid item, a height of 100% falls back to
- * the drawing's own proportions, and a tall sign (a clock, a vertical
- * indicator) overflowed the box and lost its bottom to the crop.
- */
 .card-media.is-replica img {
-  position: absolute;
-  inset: 0;
   object-fit: contain;
   padding: 7%;
 }

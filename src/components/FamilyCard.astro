@@ -28,7 +28,7 @@ const Heading = `h${level}` as 'h3';
       poster ? (
         <img src={poster} alt="" loading="lazy" decoding="async" />
       ) : photo ? (
-        <Image src={photo.src} alt="" widths={[320, 640]} sizes="(min-width: 40rem) 20rem, 100vw" width={640} loading="lazy" />
+        <Image src={photo.src} alt="" widths={[320, 640]} sizes="(min-width: 40rem) 20rem, 100vw" width={640} loading="lazy" style={photo.focus ? `object-position: ${photo.focus}` : undefined} />
       ) : (
         <PlaceholderArt seed={family.id} />
       )

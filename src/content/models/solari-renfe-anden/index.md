@@ -74,6 +74,7 @@ photos:
     license: rights-reserved-credited
   - id: chamartin-anos-90-renfe
     src: ./chamartin-anos-90-renfe.jpg
+    focus: 50% 0%
     alt: >-
       Un indicador de paletas con un monitor al lado, sobre un andén de noche
       con un tren detenido y viajeros.

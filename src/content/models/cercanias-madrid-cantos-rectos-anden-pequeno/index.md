@@ -54,6 +54,7 @@ locations:
 photos:
   - id: via-libre-2019
     src: ./via-libre-2019.jpg
+    focus: 50% 27%
     alt: >-
       Un cartel de caja negra con el canto rojo, colgado bajo un reloj de
       agujas en un andén subterráneo abovedado, de paredes rojas y blancas.

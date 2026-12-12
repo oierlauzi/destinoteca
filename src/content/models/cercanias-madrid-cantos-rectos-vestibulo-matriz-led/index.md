@@ -32,6 +32,7 @@ locations:
 photos:
   - id: zarzaquemada
     src: ./zarzaquemada.jpg
+    focus: 50% 67%
     alt: >-
       Un panel de caja negra colgado del techo de un vestíbulo, bajo un rótulo
       de vía; dos filas de puntos verdes y, debajo, una matriz apagada.

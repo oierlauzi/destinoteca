@@ -93,6 +93,12 @@ replicas, a suggestion that changed an entry.
 ## Photographs
 
 - Downscale to at most 2400 px, JPEG quality 85, EXIF stripped.
+- **Frame the card.** Cards crop an entry's cover photo (its `cover`, or
+  the first) to 16:9 around its centre. Check every card in the browser:
+  the sign must fill it, not the ceiling or a clock beside it. Pick as
+  `cover` a photo that crops well, or give it a `focus` (CSS
+  object-position, `"50% 30%"`: across, then down) that centres the crop
+  on the sign.
 - Credit every photo: `author`, and `sourceUrl` or `source`, plus `license`;
   one somebody sent also gets its `contributor` (see «Credits»).
   Photos from Google Maps are credited to "Usuario de Google Maps".

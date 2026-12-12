@@ -34,7 +34,7 @@ const search = [facts.name, ...model.data.alsoKnownAs, facts.summary].join(' ');
       poster ? (
         <img src={poster} alt="" loading="lazy" decoding="async" />
       ) : cover ? (
-        <Image src={cover.src} alt="" widths={[320, 640]} sizes="(min-width: 40rem) 20rem, 100vw" width={640} loading="lazy" />
+        <Image src={cover.src} alt="" widths={[320, 640]} sizes="(min-width: 40rem) 20rem, 100vw" width={640} loading="lazy" style={cover.focus ? `object-position: ${cover.focus}` : undefined} />
       ) : (
         <PlaceholderArt seed={model.id} />
       )

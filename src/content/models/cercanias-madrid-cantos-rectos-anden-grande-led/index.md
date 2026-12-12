@@ -35,6 +35,7 @@ locations:
 photos:
   - id: fuencarral
     src: ./fuencarral.jpg
+    focus: 50% 0%
     alt: >-
       Un cartel de caja negra con el canto inferior rojo, encendido, colgado
       de dos montantes bajo la marquesina de un andén al aire libre.

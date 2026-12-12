@@ -28,6 +28,7 @@ locations:
 photos:
   - id: anuncio-1989
     src: ./anuncio-1989.jpg
+    focus: 50% 22%
     alt: >-
       Un indicador de vía negro colgado bajo la cubierta, sobre unas plantas,
       con la placa del fabricante en una esquina.
