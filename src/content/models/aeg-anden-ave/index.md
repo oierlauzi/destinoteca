@@ -37,7 +37,7 @@ locations:
     note: Bajo la marquesina del andén, cuando la estación se rotulaba «Córdoba Central».
   - site: es/ciudad-real
     status: retired
-    note: Bajo la marquesina del andén; filmado por RTVE en 1999.
+    note: Bajo la marquesina del andén; filmado por RTVE en 1999 y fotografiado en una imagen de archivo sin fecha.
   - placeName: Terminal del AVE de la Expo 92, La Cartuja (Sevilla)
     status: retired
     note: Fotografiados el día del viaje inaugural.
@@ -101,6 +101,21 @@ photos:
     sourceUrl: https://www.rtve.es/play/videos/viajeros-al-tren/futuro-viaje-tren-lorenzo-mila-03-08-1999/
     source: RTVE Play, «Viajeros al tren», «El futuro viaje en tren»
     license: rights-reserved-credited
+  - id: ciudad-real-abc
+    src: ./ciudad-real-abc.jpg
+    alt: >-
+      Un tren AVE llegando a un andén de la estación de Ciudad Real, con un
+      reloj y una pantalla de marco azul colgados de la marquesina, arriba a la
+      izquierda.
+    caption: >-
+      Ciudad Real. Fotografía de archivo, sin fecha, publicada por ABC en
+      noviembre de 2026. El reloj va a la derecha de la pantalla.
+    place: Ciudad Real
+    author: ABC
+    sourceUrl: https://www.abc.es/espana/castilla-la-mancha/sos-usuarios-tren-ciudad-real-madrid-tras-20261128080005-nt.html
+    source: abc.es
+    license: rights-reserved-credited
+    contributor: borja-aguado
   - id: atocha-primer-viaje
     src: ./atocha-primer-viaje.jpg
     alt: >-
@@ -332,7 +347,8 @@ anuncia también un tren que llega, con la palabra «PROCEDE».
 
 Las fotografías más antiguas son del día del viaje inaugural, en 1992, en
 Madrid-Puerta de Atocha y en la terminal que el AVE tuvo en el recinto de la
-Expo 92, en La Cartuja. RTVE filmó uno en Ciudad Real en 1999.
+Expo 92, en La Cartuja. RTVE filmó uno en Ciudad Real en 1999, y una fotografía de archivo sin fecha,
+que ABC publicó en 2026, lo muestra en otro andén de esa estación.
 
 Iban colgados de la estructura de la estación o del brazo de un poste. En
 Córdoba se fotografiaron en la estación antigua, antes de que abriera la
