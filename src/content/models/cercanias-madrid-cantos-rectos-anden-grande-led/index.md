@@ -66,10 +66,9 @@ stage: stub
 Cartel de andén de Cercanías Madrid, el que es todo de
 [LED](../../tecnologias/led/) en la
 [familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
-negra de cantos rectos, según [Gonla](../../colaboradores/#gonla). No se sabe
-quién lo hizo: los demás miembros de la familia, que llevan flip-dot, son de
-[PAGE Ibérica](../../fabricantes/page-iberica/), pero en las fotografías de
-este no se ve ninguna etiqueta.
+negra de cantos rectos. No se sabe quién lo hizo: los miembros de la familia
+que llevan flip-dot son de [PAGE Ibérica](../../fabricantes/page-iberica/),
+pero este no lleva, y en las fotografías no se ve ninguna etiqueta.
 
 ## Cómo es
 

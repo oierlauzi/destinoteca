@@ -20,8 +20,7 @@ Carteles de andén y paneles de vestíbulo de Cercanías Madrid. Los que llevan
 flip-dot son de [PAGE Ibérica](../../fabricantes/page-iberica/), y distintos
 de sus
 [carteles electromagnéticos](../page-iberica-electromagneticos-cercanias-madrid/);
-de los demás no se sabe quién los hizo. Que los tres carteles de andén principales son una familia lo
-contó [Gonla](../../colaboradores/#gonla).
+de los demás no se sabe quién los hizo.
 
 ## Cómo son
 

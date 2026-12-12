@@ -105,9 +105,8 @@ stage: stub
 Cartel de andén de Cercanías Madrid, el grande de la
 [familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
 negra de cantos rectos. Que es de
-[PAGE Ibérica](../../fabricantes/page-iberica/) se sabe por esa familia, según
-[Gonla](../../colaboradores/#gonla): en las fotografías no se ve ninguna
-etiqueta.
+[PAGE Ibérica](../../fabricantes/page-iberica/) se sabe por esa familia: en
+las fotografías no se ve ninguna etiqueta.
 
 ## Cómo es
 
