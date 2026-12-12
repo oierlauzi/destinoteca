@@ -2,7 +2,7 @@
 name: Teleindicadores de caja negra de cantos rectos de Cercanías Madrid
 summary: >-
   Carteles de andén y paneles de vestíbulo de Cercanías Madrid, de caja negra
-  de cantos rectos, con filas de flip-dot, de LED o de las dos cosas. Vistos
+  de cantos rectos, con filas de flip-dot, de LED o de cristal líquido. Vistos
   sobre todo en la línea C-5.
 manufacturers:
   - page-iberica
@@ -20,7 +20,7 @@ Carteles de andén y paneles de vestíbulo de Cercanías Madrid. Los que llevan
 flip-dot son de [PAGE Ibérica](../../fabricantes/page-iberica/), y distintos
 de sus
 [carteles electromagnéticos](../page-iberica-electromagneticos-cercanias-madrid/);
-del que es todo de LED no se sabe quién lo hizo. Que los tres carteles de andén principales son una familia lo
+de los demás no se sabe quién los hizo. Que los tres carteles de andén principales son una familia lo
 contó [Gonla](../../colaboradores/#gonla).
 
 ## Cómo son
@@ -39,17 +39,18 @@ tienen el canto rojo, o van montados sobre un bastidor rojo. Se conocen estos:
   [de caja gris de Atocha Cercanías](../page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-caja-gris),
   y una fila de LED roja debajo.
 - **El [grande de LED](../../catalogo/cercanias-madrid-cantos-rectos-anden-grande-led/)**,
-  con las dos filas de LED. Es el único sin flip-dot, y no se sabe si es
-  también de PAGE.
+  con las dos filas de LED. No lleva flip-dot, y no se sabe si es también de
+  PAGE.
 - **El [pequeño de una fila](../../catalogo/cercanias-madrid-cantos-rectos-anden-pequeno-una-fila/)**,
   con una sola fila de flip-dot.
-- **Dos paneles de vestíbulo** con dos filas de flip-dot, una por tren: el
+- **Dos paneles de vestíbulo** con dos filas, una por tren: el
   [de matriz de LED](../../catalogo/cercanias-madrid-cantos-rectos-vestibulo-matriz-led/),
-  con una matriz alta debajo, y el
+  con filas de flip-dot y una matriz alta debajo, y el
   [de fila de LED](../../catalogo/cercanias-madrid-cantos-rectos-vestibulo-fila-led/),
-  con una sola fila roja.
+  con filas que parecen de cristal líquido y una sola fila roja debajo. Este
+  tampoco lleva flip-dot, y no se sabe quién lo hizo.
 
-En todos, el texto del tren, el destino y los minutos, va en verde, y el de
+Donde se ha visto encendido, el texto del tren, el destino y los minutos, va en verde, y el de
 la fila o la matriz de LED de debajo, en rojo.
 
 ## Dónde y cuándo
@@ -61,7 +62,7 @@ Ministerios y en Fuencarral.
 
 ## Lo que no se sabe
 
-- **Quién hizo el cartel de LED.**
+- **Quién hizo los que no llevan flip-dot.**
 - **Cuándo se instalaron**, y en qué orden.
 - **Si los de LED sustituyeron a los de flip-dot** o se instalaron a la vez,
   en otras estaciones.

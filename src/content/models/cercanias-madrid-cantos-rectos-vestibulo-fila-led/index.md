@@ -2,19 +2,16 @@
 name: Panel de vestíbulo con fila de LED de caja negra de cantos rectos de Cercanías Madrid
 summary: >-
   Un panel de vestíbulo de Cercanías Madrid, de caja negra de cantos rectos,
-  con rótulos impresos, dos filas de flip-dot, una por tren, y una fila de LED
-  roja debajo. Visto en Fuenlabrada.
+  con rótulos impresos, dos filas que parecen de módulos de cristal líquido,
+  una por tren, y una fila de LED roja debajo. Visto en Fuenlabrada.
 kind: concourse-board
 technologies:
-  - flip-dot
+  - lcd
   - led
 transportModes:
   - rail
 features:
   - printed-legends
-manufacturers:
-  - ref: page-iberica
-    role: manufacturer
 operators:
   - ref: renfe-cercanias-madrid
     role: operator
@@ -47,17 +44,19 @@ stage: stub
 
 Panel de vestíbulo de Cercanías Madrid de la
 [familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
-negra de cantos rectos de [PAGE Ibérica](../../fabricantes/page-iberica/). En
-la fotografía no se ve ninguna etiqueta del fabricante. Es distinto del
+negra de cantos rectos. No se sabe quién lo hizo: los miembros de la familia
+que llevan flip-dot son de [PAGE Ibérica](../../fabricantes/page-iberica/),
+pero este no lleva, y en la fotografía no se ve ninguna etiqueta. Es distinto del
 [de Zarzaquemada](../cercanias-madrid-cantos-rectos-vestibulo-matriz-led/), de la misma
 familia.
 
 ## Cómo es
 
 Una caja negra apaisada, con una luna por delante y los rótulos «Vía»,
-«Destino» y «Próximo tren» impresos arriba. Debajo hay dos filas de
-[flip-dot](../../tecnologias/flip-dot/), una por tren, en las que se
-distinguen los módulos de cada carácter, y bajo ellas una sola fila de
+«Destino» y «Próximo tren» impresos arriba. Debajo hay dos filas, una por tren,
+apagadas en la fotografía, en las que cada carácter es una casilla
+rectangular separada de las demás, sin puntos: parecen módulos de
+[cristal líquido](../../tecnologias/lcd/). Bajo ellas hay una sola fila de
 [LED](../../tecnologias/led/) roja, en la que se ha visto el logotipo de
 Cercanías junto al destino.
 
@@ -70,7 +69,8 @@ en la línea C-5.
 
 - **Cuándo se instaló, y si sigue en servicio.**
 - **En qué otras estaciones hay.**
-- **Si las filas combinan flip-dot y LED**, como las de los carteles de andén
-  de la familia.
+- **Quién lo hizo.**
+- **Si las dos filas de arriba son de cristal líquido**, como parecen, y cómo
+  son sus caracteres.
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).
