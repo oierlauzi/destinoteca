@@ -35,7 +35,6 @@ locations:
 photos:
   - id: fuencarral
     src: ./fuencarral.jpg
-    focus: 50% 0%
     alt: >-
       Un cartel de caja negra con el canto inferior rojo, encendido, colgado
       de dos montantes bajo la marquesina de un andén al aire libre.
@@ -48,6 +47,7 @@ photos:
     license: rights-reserved-credited
   - id: laguna
     src: ./laguna.jpg
+    focus: 50% 22%
     alt: >-
       Un cartel de caja negra con el canto inferior rojo, encendido, colgado
       de la bóveda de un andén subterráneo de paredes blancas.
@@ -61,6 +61,7 @@ credits:
   - person: gonla
     for:
       - information
+cover: laguna
 stage: stub
 ---
 

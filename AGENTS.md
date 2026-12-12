@@ -93,8 +93,12 @@ replicas, a suggestion that changed an entry.
 ## Photographs
 
 - Downscale to at most 2400 px, JPEG quality 85, EXIF stripped.
-- **Frame the card.** Cards crop an entry's cover photo (its `cover`, or
-  the first) to 16:9 around its centre. Check every card in the browser:
+- **Choose the cover.** Without a replica, an entry is pictured by its
+  cover photo (its `cover`, or the first): name as `cover` the most
+  representative one, the sharpest and best lit, with the sign seen whole
+  and from the front, lit if it can be; not merely the oldest or the first
+  found.
+- **Frame the card.** Cards crop the cover photo to 16:9 around its centre. Check every card in the browser:
   the sign must fill it, not the ceiling or a clock beside it. Pick as
   `cover` a photo that crops well, or give it a `focus` (CSS
   object-position, `"50% 30%"`: across, then down) that centres the crop

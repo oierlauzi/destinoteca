@@ -132,6 +132,7 @@ credits:
     for:
       - information
     note: Contó que forma una familia con dos carteles grandes.
+cover: puente-alcocer
 stage: stub
 ---
 
