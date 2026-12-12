@@ -76,7 +76,9 @@ locations:
     status: unknown
   - site: es/madrid-puerta-de-atocha
     status: unknown
-    note: Sobre el andén de las vías 11 y 12, fotografiado en diciembre de 2004.
+    note: >-
+      En el andén de las vías 11 y 12, fotografiado en diciembre de 2004, y
+      en la vía 6.
 photos:
   - id: lleida-2006
     src: ./lleida-2006.jpg
@@ -186,6 +188,20 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, enero de 2005
     license: rights-reserved-credited
+  - id: atocha-via-6
+    src: ./atocha-via-6.jpg
+    alt: >-
+      Un cartel de andén de cara blanca, apagado, con el reloj a la derecha,
+      colgado en lo alto de la nave de una estación, ante sus ventanales.
+    caption: >-
+      Madrid-Puerta de Atocha, vía 6, con la cara blanca y los rótulos en
+      castellano e inglés.
+    place: Madrid Puerta de Atocha
+    author: Borja Aguado
+    source: Enviada al archivo por su autor
+    license: rights-reserved-credited
+    permission: Su autor la envió para el archivo sin indicar licencia; se publica con su permiso.
+    contributor: borja-aguado
 cover: lleida-2023
 references:
   - title: Lleida Pirineus
@@ -243,6 +259,10 @@ Las fotografías más antiguas que se conocen son de Madrid-Puerta de Atocha,
 del 29 de diciembre de 2004: en el acto con que Renfe se despidió antes de
 dividirse en Renfe y ADIF, *Vía Libre* fotografió en el andén de las vías 11
 y 12 el cartel de la vía 12, con la cara blanca.
+
+Otra fotografía de Atocha, sin fecha, muestra el de la vía 6 con la cara
+blanca, pero con los rótulos en castellano e inglés, sin catalán, y
+«Procedencia» en la segunda fila: anunciaba llegadas.
 
 ## Lo que no se sabe
 
