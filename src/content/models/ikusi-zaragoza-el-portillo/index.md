@@ -49,6 +49,7 @@ photos:
     license: rights-reserved-credited
   - id: via-libre-1993-turismo
     src: ./via-libre-1993-turismo.jpg
+    focus: 50% 31%
     alt: >-
       Viajeros ante la oficina de turismo de la estación, sobre la que cuelga
       el tablero de llegadas y salidas.
@@ -58,7 +59,7 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, octubre de 1993
     license: rights-reserved-credited
-cover: via-libre-1993
+cover: via-libre-1993-turismo
 references:
   - title: La estación de El Portillo de Zaragoza se renovará en un año
     author: Julio César Rivas

@@ -29,6 +29,7 @@ locations:
 photos:
   - id: trenes-hoy-1991-via-6
     src: ./trenes-hoy-1991-via-6.jpg
+    focus: 50% 0%
     alt: >-
       Viajeros subiendo a un tren en un andén subterráneo, bajo un indicador
       de caja negra colgado de un soporte verde.

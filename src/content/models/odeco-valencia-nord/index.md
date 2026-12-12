@@ -117,7 +117,7 @@ photos:
     author: Vía Libre
     source: Revista Vía Libre, marzo de 2004
     license: rights-reserved-credited
-cover: via-libre-1997-02
+cover: via-libre-1994-01
 stage: stub
 ---
 
