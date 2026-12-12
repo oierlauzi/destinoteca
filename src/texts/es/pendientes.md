@@ -223,29 +223,40 @@ Otras fotografías, que se enlazan y no se incluyen en el archivo:
 
 ## PAGE Ibérica
 
-### Teleindicador de andén de marco rojo
+### Teleindicador de andén de marco rojo de la línea C-5
 
-Un cartel de andén de Cercanías Madrid colgado en un andén subterráneo, con
-una caja oscura de marco rojo y, abajo, una fila de texto en rojo; lo de
-arriba no se distingue en la fotografía. No es ninguno de los que tienen
-ficha en la
+Carteles de andén de Cercanías Madrid que se instalaron en la línea C-5: una
+caja oscura de cantos redondeados dentro de un ancho marco rojo, colgada de la
+marquesina, a menudo junto a un reloj de estación. Son distintos del
+[de caja negra de cantos rectos](../catalogo/page-iberica-anden-cantos-rectos/)
+de Nuevos Ministerios y de los que tienen ficha en la
 [familia](../familias/page-iberica-electromagneticos-cercanias-madrid/).
-Salió en *Vía Libre* en octubre de 2003, en un artículo sobre Cercanías, en
-la misma página que un anuncio de PAGE.
+
+Uno de ellos salió en *Vía Libre* en octubre de 2003, en un artículo sobre
+Cercanías, en la misma página que un anuncio de PAGE, colgado en un andén
+subterráneo; abajo se ve una fila de texto en rojo. La otra fotografía,
+de autor desconocido, muestra varios en un andén al aire libre.
 
 ![Viajeros saliendo de un tren de Cercanías en un andén subterráneo abovedado, con un cartel de marco rojo colgado arriba a la izquierda.](./pendientes/page-iberica-marco-rojo-2003.jpg)
 
 Fotografía: *Vía Libre*, octubre de 2003. Derechos reservados, reproducida
 con crédito.
 
+![Un andén de Cercanías al aire libre bajo marquesinas, con carteles de marco rojo y relojes de estación colgados a lo largo de los dos andenes.](./pendientes/page-iberica-marco-rojo-c5.jpg)
+
+Fotografía: autor desconocido; enviada por
+[Gonzalo Vázquez Hidalgo](../colaboradores/#gonzalo-vazquez-hidalgo).
+Derechos reservados, reproducida con crédito.
+
 **Falta:**
 
-- **La estación.** El pie no la nombra.
-- **Qué muestra arriba** y de qué tecnología es.
-- **Si es el mismo cartel** que el
-  [de caja negra de cantos rectos](../catalogo/page-iberica-anden-cantos-rectos/)
-  fotografiado en Nuevos Ministerios en 2019, u otro.
-- **Más fotografías.**
+- **Las estaciones.** No se sabe en cuáles de la C-5 estaban, ni cuáles son
+  las de las fotografías.
+- **Quién los fabricó.** Que *Vía Libre* publicara la fotografía junto a un
+  anuncio de PAGE no lo prueba.
+- **Qué muestran** y de qué tecnología son.
+- **Cuándo se instalaron y cuándo se retiraron.**
+- **Más fotografías**, mejor de cerca y con autor.
 
 ### Alcázar de San Juan
 
