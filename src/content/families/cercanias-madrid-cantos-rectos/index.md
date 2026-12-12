@@ -60,6 +60,10 @@ Cuatro Vientos, Doce de Octubre, Fuenlabrada, Laguna, Las Retamas, Leganés,
 Orcasitas, Puente Alcocer y Zarzaquemada. Fuera de ella se conocen en Nuevos
 Ministerios y en Fuencarral.
 
+La fotografía más antigua que se conoce es de diciembre de 2005, y muestra
+el [cartel de andén grande](../../catalogo/cercanias-madrid-cantos-rectos-anden-grande/)
+ya en servicio.
+
 ## Lo que no se sabe
 
 - **Quién hizo los que no llevan flip-dot.**

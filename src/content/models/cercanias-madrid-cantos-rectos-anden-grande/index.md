@@ -74,6 +74,27 @@ photos:
     sourceUrl: https://maps.app.goo.gl/PRbgTyR6GjfCP6qD6
     source: Google Maps
     license: rights-reserved-credited
+  - id: flickr-2005
+    src: ./flickr-2005.jpg
+    alt: >-
+      Un cartel ancho de caja negra con el canto rojo, encendido, colgado bajo
+      un reloj de esfera iluminada en un andén cubierto, con tubos
+      fluorescentes en el techo.
+    caption: >-
+      Un andén de Cercanías Madrid, en diciembre de 2005; no se sabe de qué
+      estación.
+    date: '2005-12'
+    author: Daniel Lobo (Daquella manera)
+    sourceUrl: https://www.flickr.com/photos/daquellamanera/85856352/
+    source: Flickr
+    license: cc0
+references:
+  - title: 'Propuesta: mostrar la línea en los trenes de cercanías'
+    author: Adrián Fernández Carrasco
+    publication: ecomovilidad.net
+    date: '2012-12-20'
+    url: https://www.ecomovilidad.net/madrid/propuesta-mostrar-la-linea-en-los-trenes-de-cercanias/
+    note: Ilustrado con la fotografía de Daniel Lobo de diciembre de 2005.
 credits:
   - person: gonla
     for:
@@ -101,13 +122,19 @@ rojo.
 
 ## Dónde y cuándo
 
-Se conoce por fotografías de Google Maps de dos estaciones de la línea C-5:
-una de Leganés, con dos colgados uno al lado del otro, y dos de Cuatro
-Vientos, con uno bajo un reloj.
+La fotografía más antigua que se conoce es de diciembre de 2005: la tomó
+Daniel Lobo en un andén cuya estación no se sabe, y la publicó en Flickr. En
+2012 ilustró un artículo de *ecomovilidad.net* que proponía mostrar la línea
+en los trenes de Cercanías.
+
+Las demás son de Google Maps, de dos estaciones de la línea C-5: una de
+Leganés, con dos colgados uno al lado del otro, y dos de Cuatro Vientos, con
+uno bajo un reloj.
 
 ## Lo que no se sabe
 
-- **Cuándo se instaló, y si sigue en servicio.**
+- **Cuándo se instaló**, aunque en diciembre de 2005 ya estaba en servicio, **y
+  si sigue en servicio.**
 - **En qué otras estaciones hay.**
 - **Cómo se combinan flip-dot y LED en la fila de arriba.**
 
