@@ -8,7 +8,7 @@ import { CELLS, CLOCK, FACE_WIDTH, FIELD_X, panelCols } from '../src/lib/replica
 import { present, trainField, trainFor } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona/presenter';
 import { renderToString } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona/render';
 import { mpElectronicsAveMadridBarcelonaAnden as anden, type AveAndenOptions } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona-anden/def';
-import { layout } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona-anden/geometry';
+import { layout, ROWS_WIDTH } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona-anden/geometry';
 import { present as presentAnden } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona-anden/presenter';
 import { renderToString as renderAnden } from '../src/lib/replicas/mp-electronics-ave-madrid-barcelona-anden/render';
 
@@ -115,6 +115,54 @@ describe('Madrid-Barcelona platform sign', () => {
     expect(andenDefaults.plate).toBe('mark');
     expect(festina).not.toEqual(renderAnden(frame, { ...andenOptions, face: 'white' }));
     expect(festina).not.toEqual(renderAnden(frame, { ...andenOptions, clockSide: 'right' }));
+  });
+
+  it('draws the first clock smaller than the later ones, which keep their size', () => {
+    const small = layout('right', 'original').clock;
+    for (const dial of ['festina', 'mp'] as const) {
+      const large = layout('right', dial).clock;
+      expect(small.diameter).toBeLessThan(large.diameter * 0.7);
+      expect(large).toEqual({ cx: layout('right').clock.cx, cy: layout('right').clock.cy, diameter: 56 });
+    }
+    // Still at the end of the face, with the number between it and the rows.
+    expect(small.cx).toBeGreaterThan(layout('right', 'original').platform.cx);
+    expect(layout('left', 'original').clock.cx).toBeLessThan(layout('left', 'original').platform.cx);
+    // The number stays centred in the gap between the rows and the clock.
+    const mid = (side: 'left' | 'right') => {
+      const l = layout(side, 'original');
+      const rows = side === 'right' ? l.rowsX + ROWS_WIDTH : l.rowsX;
+      const clock = side === 'right' ? l.clock.cx - l.clock.diameter / 2 : l.clock.cx + l.clock.diameter / 2;
+      return { number: l.platform.cx, middle: (rows + clock) / 2 };
+    };
+    for (const side of ['left', 'right'] as const) expect(mid(side).number).toBeCloseTo(mid(side).middle, 6);
+  });
+
+  it('announces arrivals on request: the origin, under «Procedencia»', () => {
+    const arriving: Service = { ...ave, origin: { name: 'Lleida Pirineus' }, here: { arrival: { scheduled: NOW + 12 * 60000 }, departure: { scheduled: NOW + 15 * 60000 }, platform: { name: '6', confirmed: true } } };
+    const options: AveAndenOptions = { ...andenOptions, face: 'white', clockSide: 'right', mode: 'arrivals', regional: '', english: true };
+    expect(presentAnden(view([arriving]), options)).toMatchObject({ time: '14:12', destination: 'LLEIDA PIRINEUS', line: 'AVE', platform: '6' });
+    expect(presentAnden(view([arriving]), { ...options, mode: 'departures' })).toMatchObject({ time: '14:15' });
+    const frame = { time: '14:12', train: 'AVE 3082', destination: 'LLEIDA PIRINEUS', line: 'AVE', platform: '6' };
+    const arrivals = renderAnden(frame, options);
+    expect(arrivals).toContain('Procedencia');
+    expect(arrivals).not.toContain('Destino');
+    // English, where asked for; the Catalan stays as it was.
+    expect(arrivals).toContain('/Time');
+    expect(arrivals).toContain('/Coming from');
+    expect(arrivals).toContain('Platform');
+    expect(renderAnden(frame, { ...options, english: false })).not.toContain('Coming from');
+    expect(renderAnden(frame, { ...options, english: false, regional: 'ca' })).toContain('Procedència');
+    expect(renderAnden(frame, { ...options, regional: 'ca' })).toContain('Procedència');
+    expect(renderAnden(frame, { ...options, mode: 'departures' })).toContain('Destino');
+    // And in departures: «Destino» comes with «Destination».
+    const departures = renderAnden(frame, { ...options, mode: 'departures' });
+    expect(departures).toContain('/Time');
+    expect(departures).toContain('/Destination');
+    expect(renderAnden(frame, { ...options, mode: 'departures', english: false })).not.toContain('/Destination');
+    expect(andenDefaults.english).toBe(false);
+    expect(andenDefaults.mode).toBe('departures');
+    expect(anden.selection(options).events).toBe('arrivals');
+    expect(anden.selection({ ...options, mode: 'departures' }).events).toBe('departures');
   });
 
   it('keeps its settings in the URL', () => {

@@ -62,6 +62,17 @@ variants:
     description: El reloj a la izquierda, y a su derecha el número de vía y las filas.
     replicaPreset:
       lado: left
+  - id: llegadas
+    name: De llegadas
+    description: >-
+      Con la segunda fila bajo «Procedencia» en vez de «Destino» y el inglés
+      como segundo idioma, como en la vía 6 de Madrid-Puerta de Atocha.
+    replicaPreset:
+      modo: arrivals
+      cara: white
+      lengua: ''
+      ingles: true
+      esfera: original
   - id: tercera-fila-roja
     name: Tercera fila en rojo
     description: Como se ha fotografiado en Camp de Tarragona.
@@ -228,8 +239,10 @@ de Lleida se cuenta en la
 
 Tiene tres filas de paneles de LED, cada panel con su rótulo impreso encima.
 Al lado de las filas, el número de vía, impreso en grande bajo la palabra
-«Vía», y un reloj redondo de agujas, con aro metálico. Se hace en dos manos:
-con el reloj en el extremo derecho o en el izquierdo.
+«Vía», y un reloj redondo de agujas. Se hace en dos manos: con el reloj en el
+extremo derecho o en el izquierdo. El reloj blanco de los primeros años es
+pequeño frente a la cara; los de Festina y MP Electronics, de aro metálico,
+ocupan casi todo su alto.
 
 No es el
 [cartel de andén de MP Electronics para ADIF](../mp-electronics-adif-anden-reloj/):
@@ -245,9 +258,9 @@ MP Electronics, sin números.
 ## Qué muestra
 
 En la primera fila van dos paneles, la hora y el tren; en la segunda, el
-destino; la tercera, del mismo ancho, recorre las paradas o da avisos. En
-Camp de Tarragona la tercera fila se ha fotografiado en rojo; en Lleida, en
-ámbar.
+destino; la tercera, del mismo ancho, recorre las paradas o da avisos. En los
+de llegadas, la segunda fila es la procedencia. En Camp de Tarragona la tercera
+fila se ha fotografiado en rojo; en Lleida, en ámbar.
 
 ## Dónde y cuándo
 
@@ -262,7 +275,10 @@ y 12 el cartel de la vía 12, con la cara blanca.
 
 Otra fotografía de Atocha, sin fecha, muestra el de la vía 6 con la cara
 blanca, pero con los rótulos en castellano e inglés, sin catalán, y
-«Procedencia» en la segunda fila: anunciaba llegadas.
+«Procedencia» en la segunda fila: anunciaba llegadas. Su segundo idioma es
+el inglés, en letra más pequeña y clara; el de la segunda fila no se lee, y la
+réplica pone el que ADIF usa en sus tableros («Coming from»). El reloj, el
+primero, blanco, es pequeño frente a la cara.
 
 ## Lo que no se sabe
 

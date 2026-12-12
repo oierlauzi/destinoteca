@@ -59,10 +59,10 @@ export function trainCells(value: string, cells: number): string {
 export const trainField = (value: string, cells: number, face: AveOptions['face']): string =>
   face === 'adif' ? trainCells(value, cells).trimEnd() : value;
 
-const eventOf = (service: Service, mode: Mode): EventTime | undefined =>
+export const eventOf = (service: Service, mode: Mode): EventTime | undefined =>
   mode === 'arrivals' ? (service.here?.arrival ?? service.here?.departure) : (service.here?.departure ?? service.here?.arrival);
 
-function originsOf(service: Service): Place[] {
+export function originsOf(service: Service): Place[] {
   const origins = portionsOf(service)
     .map((portion) => portion.origin ?? service.origin ?? portion.callsBefore?.[0]?.place ?? service.callsBefore?.[0]?.place)
     .filter((place): place is Place => place !== undefined);

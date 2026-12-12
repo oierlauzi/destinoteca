@@ -13,6 +13,8 @@ import { PANEL_ROWS } from '../mp-electronics-adif/geometry';
  */
 export { PANEL_ROWS };
 export type ClockSide = 'left' | 'right';
+/** The clocks the sign has carried: the first, white one, and the later ones of Festina and MP Electronics. */
+export type ClockDial = 'original' | 'festina' | 'mp';
 
 export const FRAME = 6;
 export const FACE_WIDTH = 241;
@@ -38,6 +40,15 @@ export const LEGEND_Y = { top: 10, destination: { adif: 35, white: 36.2 } };
 const MARGIN = 4;
 /** With the clock on the left: clock, platform, rows. With it on the right, the mirror image. */
 const CLOCK_CX = 32;
+/**
+ * The first clock is the small one: in the photographs of Lleida (2006) and
+ * Madrid-Puerta de Atocha its case spans about a sixth of the face's width
+ * and half its height or a little less, sitting nearer the end than the later
+ * ones. Festina's and MP Electronics' are wider, near the full height of the
+ * face.
+ */
+const CLOCK_SMALL = { cx: 26, diameter: 38 };
+const CLOCK_LARGE = { cx: CLOCK_CX, diameter: 56 };
 const NUMBER_CX = 77;
 const PLATE_X = 117;
 
@@ -50,12 +61,15 @@ export interface Layout {
   plateX: number;
 }
 
-export function layout(side: ClockSide): Layout {
+export function layout(side: ClockSide, dial: ClockDial = 'festina'): Layout {
+  const clock = dial === 'original' ? CLOCK_SMALL : CLOCK_LARGE;
   const mirror = (x: number): number => (side === 'left' ? x : FACE_WIDTH - x);
-  const numberCx = mirror(NUMBER_CX);
+  // The number stands at 77 from the clock's end for the large clocks, and is kept midway between the rows and the clock for the small one.
+  const between = (FACE_WIDTH - MARGIN - ROWS_WIDTH + clock.cx + clock.diameter / 2) / 2;
+  const numberCx = mirror(dial === 'original' ? between : NUMBER_CX);
   return {
     rowsX: side === 'left' ? FACE_WIDTH - MARGIN - ROWS_WIDTH : MARGIN,
-    clock: { cx: mirror(CLOCK_CX), cy: FACE_HEIGHT / 2, diameter: 56 },
+    clock: { cx: mirror(clock.cx), cy: FACE_HEIGHT / 2, diameter: clock.diameter },
     platform: { cx: numberCx, legendX: numberCx - 10, baseline: 58.6 },
     plateX: mirror(PLATE_X),
   };

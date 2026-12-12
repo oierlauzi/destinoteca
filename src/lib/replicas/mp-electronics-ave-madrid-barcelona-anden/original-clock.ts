@@ -4,7 +4,7 @@ import type { HandRefs } from '../festina-adif/render';
 
 /**
  * The clock the signs carried in their first years (Lleida, 2006 and 2008):
- * a wide case of light grey plastic, a white dial with a bar at every hour
+ * a case of light grey plastic with a narrow bezel, a white dial with a bar at every hour
  * and a short tick at every minute, and plain black hands; no second hand
  * shows in the photographs. A word under the centre, the maker's, cannot be
  * read in any of them and is not drawn.
@@ -12,7 +12,8 @@ import type { HandRefs } from '../festina-adif/render';
  * In the same 240-unit square as Festina's clock, centred on (120, 120).
  */
 const C = 120;
-const R = 100;
+/** The dial's radius is just under R, the case just over it: the bezel is narrow, as photographed. */
+const R = 112;
 const INK = '#16181b';
 const fmt = (n: number): string => String(Math.round(n * 1000) / 1000);
 const r = (k: number): number => k * R;
@@ -24,7 +25,7 @@ const hand = (length: number, tail: number, width: number): VNode[] => [
 export function originalClock(a: Angles, refs?: HandRefs): VNode[] {
   const rotate = (deg: number) => `rotate(${fmt(deg)} ${C} ${C})`;
   const nodes: VNode[] = [
-    h('circle', { cx: C, cy: C, r: r(1.18), fill: '#d7d8d2', stroke: '#a9aba6', 'stroke-width': 1.2 }),
+    h('circle', { cx: C, cy: C, r: r(1.065), fill: '#d7d8d2', stroke: '#a9aba6', 'stroke-width': 1.2 }),
     h('circle', { cx: C, cy: C, r: r(1.0), fill: '#bfc1bb' }),
     h('circle', { cx: C, cy: C, r: r(0.97), fill: '#fbfbf8' }),
   ];

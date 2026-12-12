@@ -2,7 +2,7 @@ import type { SelectionPolicy } from '../../model';
 import type { ParamSchema, Values } from '../../params';
 import { motionField, type HandMotion } from '../clock-hands';
 import { AMBER, GREEN, RED } from '../mp-electronics-adif/def';
-import type { Face, Regional } from '../mp-electronics-ave-madrid-barcelona/labels';
+import type { Face, Mode, Regional } from '../mp-electronics-ave-madrid-barcelona/labels';
 import type { ReplicaDef } from '../types';
 import { HEIGHT, WIDTH, type ClockSide } from './geometry';
 
@@ -25,9 +25,13 @@ export interface AveAndenFrame {
 }
 
 export interface AveAndenOptions {
+  /** Departures, or arrivals, whose second row says «Procedencia» (Madrid-Puerta de Atocha, vía 6). */
+  mode: Mode;
   face: Face;
   clockSide: ClockSide;
   regional: Regional;
+  /** English as a second language on the white face (Madrid-Puerta de Atocha); ADIF's face always prints it. */
+  english: boolean;
   /** The first white clock, Festina's, or MP Electronics' own dial. */
   dial: 'festina' | 'original' | 'mp';
   /** MP Electronics on the frame: its mark alone on a plate, or the whole logo printed (Tarragona). */
@@ -58,6 +62,10 @@ export const optionsSchema: ParamSchema = {
   ],
   fields: [
     {
+      key: 'mode', urlKey: 'modo', type: 'select', label: 'adif.opt.mode', default: 'departures', group: 'board',
+      choices: [{ value: 'departures', label: 'adif.mode.departures' }, { value: 'arrivals', label: 'adif.mode.arrivals' }],
+    },
+    {
       key: 'face', urlKey: 'cara', type: 'select', label: 'ave.mp.opt.face', help: 'ave.mp.opt.face.help', default: 'white', group: 'board',
       choices: [{ value: 'white', label: 'ave.mp.face.white' }, { value: 'adif', label: 'ave.mp.face.adif' }],
     },
@@ -69,6 +77,7 @@ export const optionsSchema: ParamSchema = {
       key: 'regional', urlKey: 'lengua', type: 'select', label: 'adif.opt.regional', help: 'ave.mp.opt.regional.help', default: 'ca', group: 'board',
       choices: [{ value: '', label: 'adif.regional.none' }, { value: 'ca', label: 'adif.regional.ca' }],
     },
+    { key: 'english', urlKey: 'ingles', type: 'boolean', label: 'ave.mp.opt.english', help: 'ave.mp.opt.english.help', default: false, group: 'board' },
     {
       key: 'dial', urlKey: 'esfera', type: 'select', label: 'ave.mp.opt.dial', help: 'ave.mp.opt.dial.help', default: 'original', group: 'board',
       choices: [
@@ -105,15 +114,15 @@ export const frameSchema: ParamSchema = {
   ],
 };
 
-const selection: SelectionPolicy = {
-  events: 'departures',
+const selection = (options: Values): SelectionPolicy => ({
+  events: options.mode === 'arrivals' ? 'arrivals' : 'departures',
   platforms: 'one',
   portions: 'merge',
   sortBy: 'scheduled',
   keepAfterMs: 60_000,
   includeCancelled: false,
   window: { size: 1, mode: 'top', dwellMs: 0 },
-};
+});
 
 export const mpElectronicsAveMadridBarcelonaAnden: ReplicaDef = {
   id: 'mp-electronics-ave-madrid-barcelona-anden',
@@ -122,7 +131,7 @@ export const mpElectronicsAveMadridBarcelonaAnden: ReplicaDef = {
   needs: { services: 1, calls: true },
   options: optionsSchema,
   frame: frameSchema,
-  selection: (_options: Values) => selection,
+  selection,
   sourceDefaults: { demo: { network: 'long-distance' }, adif: { traffic: 'RL' } },
   load: async () => (await import('./index')).default,
 };

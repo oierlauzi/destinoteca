@@ -33,6 +33,7 @@ const LEGEND_STRONG = '#eef0ec';
 const NUMBER = '#e4e6e2';
 const WHITE = '#f3f3ee';
 const BLUE = '#1f5aa6';
+const BLUE_LIGHT = '#5f86bd';
 const FRAME_COLOR = { adif: '#d3d5d9', white: '#e6e6e0' } as const;
 const LINE_GAP = 32;
 const CLOCK_BOX = 240;
@@ -68,7 +69,7 @@ function lineBits(strip: number[], cols: number, options: AveAndenOptions, offse
 
 function litPaths(frame: AveAndenFrame, options: AveAndenOptions, offset: number): string[] {
   const strip = lineStrip(frame.line);
-  return panels(layout(options.clockSide)).map((panel, i) => {
+  return panels(layout(options.clockSide, options.dial)).map((panel, i) => {
     let bits: number[];
     if (panel.key === 'line') bits = lineBits(strip, panel.cols, options, offset);
     else bits = panelBits(font.fold(frame[panel.key]), panel.cols);
@@ -81,14 +82,14 @@ function litPaths(frame: AveAndenFrame, options: AveAndenOptions, offset: number
 /** ADIF's face: «Hora | Hora | TIME» over the panels, and «Vía», «Via», «PLATFORM» stacked over the number. */
 function adifFace(options: AveAndenOptions, l: Layout, frame: AveAndenFrame, refs?: Refs): VNode[] {
   const inline = (x: number, y: number, column: 'time' | 'train' | 'place'): VNode => {
-    const w = legend(column, 'departures', options.regional, 'REMARKS');
+    const w = legend(column, options.mode, options.regional, 'REMARKS');
     const bar = () => h('tspan', { fill: LEGEND, dx: 1.2 }, ['|']);
     const parts: VNode[] = [h('tspan', { 'font-weight': w.ca ? 400 : 700, fill: w.ca ? LEGEND : LEGEND_STRONG }, [w.es])];
     if (w.ca) parts.push(bar(), h('tspan', { 'font-weight': 700, fill: LEGEND_STRONG, dx: 1.2 }, [w.ca]));
     parts.push(bar(), h('tspan', { 'font-size': 2.8, 'font-weight': 700, fill: LEGEND, dx: 1.2, 'letter-spacing': 0.15 }, [w.en]));
     return h('text', { x, y, 'font-size': 5 }, parts);
   };
-  const via = legend('platform', 'departures', options.regional, 'REMARKS');
+  const via = legend('platform', options.mode, options.regional, 'REMARKS');
   const p = l.platform;
   const stack: VNode[] = [];
   let y = 13;
@@ -111,13 +112,20 @@ function adifFace(options: AveAndenOptions, l: Layout, frame: AveAndenFrame, ref
   ];
 }
 
-/** The white face: blue italics, «Hora», «Tren», «Destinació / Destino», «Via/Vía» over a blue number. */
+/**
+ * The white face: blue italics, «Hora», «Tren», «Destinació / Destino», «Via/Vía» over a blue number.
+ * English, where asked for (Madrid-Puerta de Atocha, in place of Catalan), comes lighter and
+ * smaller («Hora/Time», «Procedencia/…», «Vía» over «Platform»).
+ */
 function whiteFace(options: AveAndenOptions, l: Layout, frame: AveAndenFrame, refs?: Refs): VNode[] {
   const style = { 'font-family': SERIF, 'font-style': 'italic', fill: BLUE };
+  const english = options.english;
+  const sentence = (text: string): string => text.charAt(0) + text.slice(1).toLowerCase();
   const two = (x: number, y: number, column: 'time' | 'train' | 'place' | 'platform', separator: string, size: number, anchor = 'start'): VNode => {
-    const w = legend(column, 'departures', options.regional, 'REMARKS');
+    const w = legend(column, options.mode, options.regional, 'REMARKS');
     const parts: VNode[] = [h('tspan', { 'font-weight': 700 }, [w.ca ?? w.es])];
     if (w.ca && w.ca !== w.es) parts.push(h('tspan', {}, [`${separator}${w.es}`]));
+    if (english && column !== 'platform') parts.push(h('tspan', { 'font-size': size * 0.7, fill: BLUE_LIGHT }, [`/${sentence(w.en)}`]));
     return h('text', { x, y, 'font-size': size, 'text-anchor': anchor, ...style }, parts);
   };
   const p = l.platform;
@@ -127,6 +135,7 @@ function whiteFace(options: AveAndenOptions, l: Layout, frame: AveAndenFrame, re
     two(l.rowsX + TIME_COLS + TIME_TRAIN_GAP + 1, LEGEND_Y.top, 'train', ' / ', 7.5),
     two(l.rowsX + 1, LEGEND_Y.destination.white, 'place', ' / ', 7.5),
     two(p.cx, 22, 'platform', '/', 8, 'middle'),
+    ...(english ? [h('text', { x: p.cx, y: 26.2, 'font-size': 5, 'text-anchor': 'middle', ...style, fill: BLUE_LIGHT }, [sentence(legend('platform', options.mode, options.regional, 'REMARKS').en)])] : []),
     h('text', { x: p.cx, y: p.baseline, 'text-anchor': 'middle', 'font-size': 27, 'font-weight': 700, ...style }, [frame.platform], refs ? (element) => (refs.platform = element) : undefined),
   ];
 }
@@ -150,7 +159,7 @@ interface Refs {
 }
 
 function scene(frame: AveAndenFrame, options: AveAndenOptions, seconds: number, ids: Ids, paths: string[], refs?: Refs): VNode[] {
-  const l = layout(options.clockSide);
+  const l = layout(options.clockSide, options.dial);
   const all = panels(l);
   const defs = h('defs', {}, [
     ledPattern(ids.unlit, UNLIT, false),
