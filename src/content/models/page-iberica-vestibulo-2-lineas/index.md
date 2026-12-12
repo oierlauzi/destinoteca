@@ -70,6 +70,7 @@ photos:
     caption: Delicias. Con «Próxima Llegada» en la cabecera.
     place: Delicias
     author: Gonzalo Vázquez Hidalgo
+    contributor: gonzalo-vazquez-hidalgo
     license: rights-reserved-credited
   - id: nuevos-ministerios-1999
     src: ./nuevos-ministerios.jpg

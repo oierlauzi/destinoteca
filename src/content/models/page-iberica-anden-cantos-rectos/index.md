@@ -54,6 +54,7 @@ photos:
     caption: Nuevos Ministerios. El cartel, apagado, bajo su reloj.
     place: Nuevos Ministerios
     author: Gonzalo Vázquez Hidalgo
+    contributor: gonzalo-vazquez-hidalgo
     license: rights-reserved-credited
   - id: etiqueta-page
     src: ./etiqueta-page.jpg
@@ -66,6 +67,7 @@ photos:
       rejilla perforada ante la matriz de LED.
     place: Nuevos Ministerios
     author: Gonzalo Vázquez Hidalgo
+    contributor: gonzalo-vazquez-hidalgo
     license: rights-reserved-credited
 stage: stub
 ---
