@@ -240,8 +240,9 @@ de autor desconocido, muestra varios en un andén al aire libre.
 
 ![Viajeros saliendo de un tren de Cercanías en el andén subterráneo abovedado de Puente Alcocer, con un cartel de marco rojo colgado arriba a la izquierda.](./pendientes/page-iberica-marco-rojo-2003.jpg)
 
-Fotografía: *Vía Libre*, octubre de 2003, Puente Alcocer. Derechos reservados, reproducida
-con crédito.
+Fotografía: José Manuel García Toresano, *Vía Libre*, octubre de 2003, Puente
+Alcocer. Enviada por [Gonzalo Vázquez Hidalgo](../colaboradores/#gonzalo-vazquez-hidalgo).
+Derechos reservados, reproducida con crédito.
 
 ![Un andén de Cercanías al aire libre bajo marquesinas, con carteles de marco rojo y relojes de estación colgados a lo largo de los dos andenes.](./pendientes/page-iberica-marco-rojo-c5.jpg)
 
@@ -254,7 +255,11 @@ Derechos reservados, reproducida con crédito.
 - **Las estaciones.** Aparte de Puente Alcocer, no se sabe en cuáles de la
   C-5 estaban, ni cuál es la de la segunda fotografía.
 - **Quién los fabricó.** Que *Vía Libre* publicara la fotografía junto a un
-  anuncio de PAGE no lo prueba.
+  anuncio de PAGE no lo prueba. Sí lo hace que *Vía Libre* contaba que PAGE
+  Ibérica suministró a Renfe sistemas de información al viajero para Cercanías
+  Madrid, entre ellos una instalación piloto en la línea C-5 de la que dio
+  noticia en octubre de 1994. Es probable que estos sean de esa prueba, pero no
+  está comprobado.
 - **Qué muestran** y de qué tecnología son.
 - **Cuándo se instalaron y cuándo se retiraron.**
 - **Más fotografías**, mejor de cerca y con autor.
