@@ -39,6 +39,11 @@ variants:
       lado: right
 cover: atocha-vias-3-4
 references:
+  - title: Sistemas de Información al Público
+    author: Ikusi
+    url: https://web.archive.org/web/20010709151348/http://www.ikusi.es/is/sipcas.htm
+    date: '2001-07'
+    note: Web de Ikusi, en el Internet Archive; Atocha (Madrid) encabeza su lista de estaciones ferroviarias de referencia.
   - title: Las pequeña y mediana empresa del ferrocarril busca el mercado exterior
     publication: Vía Libre
     date: '1992-03'

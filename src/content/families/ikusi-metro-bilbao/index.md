@@ -16,6 +16,11 @@ references:
     publication: Vía Libre
     date: '1996-02'
     note: Ikusi concibió, desarrolló y fabricó la megafonía y los teleindicadores; 53 paneles de cristal líquido en 26 estaciones, con dos líneas de 19 caracteres y un reloj analógico cada uno (Breves, p. 42).
+  - title: Sistemas de Información al Público
+    author: Ikusi
+    url: https://web.archive.org/web/20010709151348/http://www.ikusi.es/is/sipcas.htm
+    date: '2001-07'
+    note: Web de Ikusi, en el Internet Archive; el metro de Bilbao, entre sus instalaciones de referencia.
   - title: Metro Bilbao instala un sistema de guiado para personas con discapacidad visual con códigos QR
     publication: Casadomo
     date: '2024-05-28'
@@ -50,7 +55,9 @@ cartel.
 
 ## Dónde y cuándo
 
-En febrero de 1996 *Vía Libre* contaba 53 paneles en 26 estaciones. Los
+En febrero de 1996 *Vía Libre* contaba 53 paneles en 26 estaciones, y en
+2001 Ikusi seguía contando el metro de Bilbao entre sus instalaciones de
+referencia. Los
 códigos NaviLens están en todas las estaciones desde mayo de 2024.
 
 ## Lo que no se sabe

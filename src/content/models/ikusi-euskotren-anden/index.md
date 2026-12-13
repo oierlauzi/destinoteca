@@ -126,6 +126,11 @@ references:
     note: >-
       Una fotografía del andén de Bermeo con uno de estos carteles, sin
       placa de vía (p. 174).
+  - title: Sistemas de Información al Público
+    author: Ikusi
+    url: https://web.archive.org/web/20010709151348/http://www.ikusi.es/is/sipcas.htm
+    date: '2001-07'
+    note: Web de Ikusi, en el Internet Archive; entre sus estaciones ferroviarias de referencia, Atxuri (Bilbao) y Amara (San Sebastián).
 replica:
   id: ikusi-euskotren-anden
   poster:
@@ -169,6 +174,11 @@ destino, con su nombre en euskera.
 Había uno por vía, colgado de la marquesina o del techo del andén. Las
 fotografías lo muestran en Bermeo, en Atxuri, en Anoeta y en Hendaia; la más
 antigua, la de Bermeo, se publicó sin fecha en un libro de 2005.
+
+En julio de 2001, la web de Ikusi contaba entre sus instalaciones de
+referencia las estaciones de Atxuri, en Bilbao, y Amara, en San Sebastián,
+sin decir qué equipos tenían. No se conoce ninguna fotografía de este
+cartel en Amara.
 
 En Derio, sobre un andén entre dos vías, hubo además un
 [cartel de dos filas](../../pendientes/#cartel-de-andén-de-dos-vías-de-euskotren-derio),

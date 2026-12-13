@@ -100,7 +100,8 @@ dos carteles colgados del techo, uno a cada lado de un reloj, con caracteres
 amarillos y una franja roja debajo. Se parecen a los de
 [Ikusi de Atocha Cercanías](../catalogo/ikusi-anden-atocha/), pero la caja
 tiene los bordes redondeados. *Vía Libre* contaba en 1997 que los
-teleindicadores de Cercanías Bilbao eran de Ikusi.
+teleindicadores de Cercanías Bilbao eran de Ikusi, y en 2001 la web de
+Ikusi contaba Bilbao entre sus estaciones de referencia, sin decir cuál.
 
 **Falta:**
 
@@ -136,12 +137,25 @@ en Alicante, Zaragoza-El Portillo, Gijón e Irún (marzo de 1992) y, con paneles
 de cristal líquido, en Lorca, Logroño, Cáceres, Mérida y Badajoz (diciembre de
 1994).
 
-El tablero de Zaragoza-El Portillo ya tiene
-[ficha](../catalogo/ikusi-zaragoza-el-portillo/).
+En julio de 2001, la
+[web de Ikusi](https://web.archive.org/web/20010709151348/http://www.ikusi.es/is/sipcas.htm)
+contaba entre sus instalaciones de referencia estas estaciones ferroviarias:
+Atocha (Madrid), Alicante, El Portillo (Zaragoza), Gijón, Clot (Barcelona),
+Irún, Tarragona, Reus, Pamplona, León, Murcia, Aranjuez, Salamanca, Oviedo,
+Bilbao, Vitoria, Beasain, Zumárraga, Ávila, Segovia, San Sebastián, Granada,
+Algeciras, Linares, Málaga, Alcázar de San Juan, Lorca, Logroño, Cáceres,
+Mérida, Badajoz, San Nicolás (Bilbao), Atxuri (Bilbao) y Amara (San
+Sebastián). No dice qué equipos tenía cada una.
+
+Atocha tiene los [carteles de andén](../catalogo/ikusi-anden-atocha/), el
+tablero de Zaragoza-El Portillo ya tiene
+[ficha](../catalogo/ikusi-zaragoza-el-portillo/), y Atxuri, los
+[carteles de andén de Euskotren](../catalogo/ikusi-euskotren-anden/).
 
 **Falta:**
 
 - **Fotografías de las demás estaciones.** No se conoce ninguna.
+- **Qué equipos tenía cada estación y cuándo se instalaron.**
 
 ## MP Electronics
 

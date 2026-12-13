@@ -331,6 +331,11 @@ references:
     publication: Arquitectura accesible
     url: https://arquitecturaaccesible.wordpress.com/wp-content/uploads/2011/09/aena-iconos.gif
     note: La tabla de pictogramas de Aena, con los de salidas y llegadas que llevan los paneles.
+  - title: Sistemas de Información al Público
+    author: Ikusi
+    url: https://web.archive.org/web/20010709151348/http://www.ikusi.es/is/sipcas.htm
+    date: '2001-07'
+    note: Web de Ikusi, en el Internet Archive; la lista de los aeropuertos que tenía como referencias, sin decir qué equipos.
 replica:
   id: ikusi-aeropuerto
 stage: stub
@@ -413,10 +418,20 @@ En noviembre de 1991, según *Vía Libre*, Ikusi fue elegida para los sistemas
 de información al público de los aeropuertos de Barcelona y Sevilla, con
 teleindicadores de cristal líquido; no se sabe si eran estos.
 
+En julio de 2001, la web de Ikusi contaba entre sus referencias 24
+aeropuertos españoles: Madrid-Barajas, Barcelona-El Prat, Sevilla, Málaga,
+Las Palmas, Ibiza, Santiago de Compostela, Menorca, Lanzarote,
+Fuerteventura, Palma de Mallorca, Santander, Vitoria, Jerez de la Frontera,
+Reus, Tenerife Norte, Tenerife Sur, A Coruña, Melilla, San Sebastián,
+Asturias, Bilbao, Badajoz (Talavera la Real) y El Hierro. No dice qué
+equipos hubo en cada uno. Valencia, donde se fotografió el panel en 2014,
+no está en la lista.
+
 ## Lo que no se sabe
 
 - **Cuándo se instalaron, en qué otros aeropuertos los hubo y cuántos
-  quedan.**
+  quedan.** La lista de Ikusi de 2001 no dice qué equipos tenía cada
+  aeropuerto.
 - **En qué aeropuerto está el panel de esquinas redondeadas.**
 - **Cómo eran los paneles de llegadas fuera de Canarias y de A Coruña.** No
   se han fotografiado.

@@ -66,6 +66,11 @@ references:
     publication: Vía Libre
     date: '1993-08'
     note: Las reformas del vestíbulo, con fotografías del tablero.
+  - title: Sistemas de Información al Público
+    author: Ikusi
+    url: https://web.archive.org/web/20010709151348/http://www.ikusi.es/is/sipcas.htm
+    date: '2001-07'
+    note: Web de Ikusi, en el Internet Archive; El Portillo (Zaragoza) está en su lista de estaciones ferroviarias de referencia.
   - title: Fototeca, FD_05804
     author: Fundación de los Ferrocarriles Españoles
     url: https://archivo.docutren.com/uploads/r/fototeca-2/a/f/3/af35000579dd22549ca18b0acff17c598195f6791ed315b7ae4f22017958d3b3/FD_05804_141.jpg
@@ -76,7 +81,8 @@ stage: stub
 Tablero de llegadas y salidas del vestíbulo de Zaragoza-El Portillo, colgado
 del techo. Se atribuye a [Ikusi](../../fabricantes/ikusi/): *Vía Libre*
 contaba en marzo de 1992 que la empresa había instalado el sistema de
-información al público de la estación, aunque no lo describía.
+información al público de la estación, aunque no lo describía, y en 2001
+Ikusi seguía contando El Portillo entre sus instalaciones de referencia.
 
 ## Cómo es
 
