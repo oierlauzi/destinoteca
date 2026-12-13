@@ -240,13 +240,12 @@ de autor desconocido, muestra varios en un andén al aire libre.
 
 ![Viajeros saliendo de un tren de Cercanías en el andén subterráneo abovedado de Puente Alcocer, con un cartel de marco rojo colgado arriba a la izquierda.](./pendientes/page-iberica-marco-rojo-2003.jpg)
 
-Fotografía: José Manuel García Toresano, *Vía Libre*, octubre de 2003, Puente
-Alcocer. Enviada por [Gonzalo Vázquez Hidalgo](../colaboradores/#gonzalo-vazquez-hidalgo).
-Derechos reservados, reproducida con crédito.
+Fotografía: *Vía Libre*, octubre de 2003, Puente Alcocer. Derechos reservados, reproducida
+con crédito.
 
 ![Un andén de Cercanías al aire libre bajo marquesinas, con carteles de marco rojo y relojes de estación colgados a lo largo de los dos andenes.](./pendientes/page-iberica-marco-rojo-c5.jpg)
 
-Fotografía: autor desconocido; enviada por
+Fotografía: José Manuel García Toresano; enviada por
 [Gonzalo Vázquez Hidalgo](../colaboradores/#gonzalo-vazquez-hidalgo).
 Derechos reservados, reproducida con crédito.
 
