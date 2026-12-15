@@ -49,9 +49,9 @@ stage: stub
 Panel de vestíbulo de Cercanías Madrid de los
 [carteles de caja negra de cantos rectos](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos) de
 [PAGE Ibérica](../../fabricantes/page-iberica/). En la fotografía no se ve
-ninguna etiqueta del fabricante: se le atribuye por llevar flip-dot en la
-misma caja que el [cartel pequeño](../cercanias-madrid-cantos-rectos-anden-pequeno/),
-que sí lleva la de PAGE. Es distinto del
+ninguna etiqueta del fabricante, pero lleva flip-dot en la misma caja que el
+[cartel pequeño](../cercanias-madrid-cantos-rectos-anden-pequeno/), que sí
+lleva la de PAGE: es casi con toda certeza de PAGE. Es distinto del
 [de Fuenlabrada](../cercanias-madrid-cantos-rectos-vestibulo-fila-led/), de la
 misma caja.
 

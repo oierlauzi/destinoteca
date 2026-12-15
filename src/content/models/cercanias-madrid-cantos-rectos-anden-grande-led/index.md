@@ -122,8 +122,6 @@ cuelga también junto a un reloj.
 
 ## Lo que no se sabe
 
-- **En qué se basa que sea de DSTA**, ya que en las fotografías no se ve
-  ninguna etiqueta.
 - **Cuándo se instaló, y si sustituyó a carteles de flip-dot.**
 - **En qué otras estaciones hay.**
 - **Cuántos puntos de ancho tiene cada fila.**

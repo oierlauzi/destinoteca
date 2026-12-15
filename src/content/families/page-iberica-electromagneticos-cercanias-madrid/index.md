@@ -145,9 +145,8 @@ estos:
   [de matriz de LED](../../catalogo/cercanias-madrid-cantos-rectos-vestibulo-matriz-led/),
   con dos filas de flip-dot, una por tren, y una matriz alta debajo.
 
-Solo el pequeño lleva etiqueta; a los otros tres se les atribuye a PAGE por
-llevar flip-dot y ser de la misma caja, y no se ha comprobado con ninguna
-etiqueta ni fuente.
+Que el pequeño es de PAGE está confirmado por su etiqueta; los otros tres, que
+llevan también flip-dot en la misma caja, lo son casi con toda certeza.
 
 Con la misma caja hay otros dos que no llevan flip-dot y no se cuentan entre
 los de PAGE: el

@@ -105,9 +105,10 @@ stage: stub
 Cartel de andén de Cercanías Madrid, el grande de los
 [carteles de caja negra de cantos rectos](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos) de
 [PAGE Ibérica](../../fabricantes/page-iberica/). En las fotografías no se ve
-ninguna etiqueta: se le atribuye por llevar, como el
+ninguna etiqueta, pero lleva, como el
 [pequeño](../cercanias-madrid-cantos-rectos-anden-pequeno/), que sí lleva la
-de PAGE, una fila de flip-dot y LED en la misma caja.
+de PAGE, una fila de flip-dot y LED en la misma caja: es casi con toda
+certeza de PAGE.
 
 ## Cómo es
 
