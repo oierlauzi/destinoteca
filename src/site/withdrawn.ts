@@ -10,8 +10,6 @@
  */
 export const WITHDRAWN: Readonly<Record<string, string>> = {
   /** Site path the visitor is sent to, under the base path. */
-  /** Its panel has no maker known and is described in «Por documentar». */
-  'cercanias-madrid-cantos-rectos-vestibulo-fila-led': 'pendientes/#panel-de-vestíbulo-de-fuenlabrada',
   /** Its boards carry DSTA's plate, and «Por documentar» is where they are described. */
   'tableros-alta-velocidad-sevilla-santa-justa': 'pendientes/#dsta',
   /** Its boards are the ADIF board of MP Electronics, which has an entry of its own. */
