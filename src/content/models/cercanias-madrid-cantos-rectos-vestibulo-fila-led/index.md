@@ -15,8 +15,6 @@ features:
 operators:
   - ref: renfe-cercanias-madrid
     role: operator
-families:
-  - cercanias-madrid-cantos-rectos
 countries:
   - es
 status: unknown
@@ -42,13 +40,11 @@ photos:
 stage: stub
 ---
 
-Panel de vestíbulo de Cercanías Madrid de la
-[familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
-negra de cantos rectos. No se sabe quién lo hizo: los miembros de la familia
-que llevan flip-dot son de [PAGE Ibérica](../../fabricantes/page-iberica/),
-pero este no lleva, y en la fotografía no se ve ninguna etiqueta. Es distinto del
-[de Zarzaquemada](../cercanias-madrid-cantos-rectos-vestibulo-matriz-led/), de la misma
-familia.
+Panel de vestíbulo de Cercanías Madrid, de caja negra de cantos rectos como
+la de los [carteles de PAGE Ibérica](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos). No se sabe quién lo hizo:
+no lleva flip-dot, y en la fotografía no se ve ninguna etiqueta. Es distinto
+del [de Zarzaquemada](../cercanias-madrid-cantos-rectos-vestibulo-matriz-led/),
+de la misma caja.
 
 ## Cómo es
 

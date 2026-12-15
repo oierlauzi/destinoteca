@@ -62,6 +62,9 @@ mueve. Se han visto en servicio estos montajes:
   [cuatro líneas](../../catalogo/page-iberica-vestibulo-4-lineas/).
 - **Los carteles de caja gris**, con matrices flip-dot continuas, que se
   cuentan [más abajo](#los-carteles-de-caja-gris).
+- **Los carteles de caja negra de cantos rectos**, de andén y de vestíbulo,
+  con filas de flip-dot y de LED, que se cuentan
+  [más abajo](#los-carteles-de-cantos-rectos).
 
 De un cartel de andén se ha recuperado una línea flip-dot, que el proyecto
 [renfe-flipdot-re](https://github.com/oierlauzi/renfe-flipdot-re) ha abierto
@@ -118,6 +121,47 @@ Se han leído punto por punto en las fotografías las letras A, C, E, I, L, N,
 O, P, R, S y V, los dígitos 0, 3, 4, 5 y 7, el punto, el guion, los dos
 puntos y la m, la i y la n; en fotografías de menos resolución, la D, la G,
 la J, la M, la T, la U y la barra. Las demás no se han visto.
+
+## Los carteles de cantos rectos
+
+Otros carteles de la red tienen una caja negra de cantos rectos, con una luna
+por delante. Casi todos llevan impresos en blanco, sobre la pantalla, los
+rótulos «Destino» y «Próximo tren», y los de vestíbulo también «Vía». Los de
+andén tienen el canto rojo, o van montados sobre un bastidor rojo. Donde se
+han visto encendidos, el texto del tren, el destino y los minutos, va en
+verde, y el de la fila o la matriz de LED de debajo, en rojo. Se conocen
+estos:
+
+- **El [cartel de andén pequeño](../../catalogo/cercanias-madrid-cantos-rectos-anden-pequeno/)**,
+  con una fila superior que combina [flip-dot](../../tecnologias/flip-dot/) y
+  [LED](../../tecnologias/led/) y, debajo, una matriz de LED. Es el único que
+  lleva la etiqueta de PAGE en la luna.
+- **El [grande](../../catalogo/cercanias-madrid-cantos-rectos-anden-grande/)**,
+  más ancho, también con una fila de flip-dot y LED, como los de caja gris, y
+  una fila de LED roja debajo.
+- **El [pequeño de una fila](../../catalogo/cercanias-madrid-cantos-rectos-anden-pequeno-una-fila/)**,
+  con una sola fila de flip-dot.
+- **Un panel de vestíbulo**, el
+  [de matriz de LED](../../catalogo/cercanias-madrid-cantos-rectos-vestibulo-matriz-led/),
+  con dos filas de flip-dot, una por tren, y una matriz alta debajo.
+
+Solo el pequeño lleva etiqueta; a los otros tres se les atribuye a PAGE por
+llevar flip-dot y ser de la misma caja, y no se ha comprobado con ninguna
+etiqueta ni fuente.
+
+Con la misma caja hay otros dos que no llevan flip-dot y no se cuentan entre
+los de PAGE: el
+[grande de LED](../../catalogo/cercanias-madrid-cantos-rectos-anden-grande-led/),
+que es de [DSTA](../../pendientes/#dsta), y el
+[panel de vestíbulo con fila de LED](../../catalogo/cercanias-madrid-cantos-rectos-vestibulo-fila-led/),
+del que no se sabe quién lo hizo.
+
+Casi todas las estaciones donde se han fotografiado los de PAGE son de la
+línea C-5: Cuatro Vientos, Doce de Octubre, Las Retamas, Leganés, Orcasitas,
+Puente Alcocer y Zarzaquemada. Fuera de ella solo se conocen en Nuevos
+Ministerios. La fotografía más antigua que se conoce es de diciembre de 2005, y
+muestra el cartel grande ya en servicio. No se sabe cuándo se instalaron, ni
+en qué orden.
 
 ## Quién los hizo
 

@@ -17,8 +17,6 @@ operators:
     role: operator
 aliases:
   - page-iberica-anden-cantos-rectos-led
-families:
-  - cercanias-madrid-cantos-rectos
 countries:
   - es
 status: unknown
@@ -96,12 +94,11 @@ cover: laguna
 stage: stub
 ---
 
-Cartel de andén de Cercanías Madrid, el que es todo de
-[LED](../../tecnologias/led/) en la
-[familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
-negra de cantos rectos. No se sabe quién lo hizo: los miembros de la familia
-que llevan flip-dot son de [PAGE Ibérica](../../fabricantes/page-iberica/),
-pero este no lleva, y en las fotografías no se ve ninguna etiqueta.
+Cartel de andén de Cercanías Madrid, de [DSTA](../../pendientes/#dsta), de
+caja negra de cantos rectos y todo de [LED](../../tecnologias/led/). La caja
+es la de los
+[carteles de PAGE Ibérica](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos), pero este no lleva flip-dot, y en las
+fotografías no se ve ninguna etiqueta.
 
 ## Cómo es
 
@@ -120,13 +117,13 @@ Cada fila tiene doce puntos de alto.
 Se conoce por cuatro fotografías de Google Maps: una de un andén de
 Fuencarral, de enero de 2023; otra del andén subterráneo de Laguna, en la línea
 C-5, y dos de un andén subterráneo de Nuevos Ministerios, donde otro cartel de
-la familia, el [pequeño](../cercanias-madrid-cantos-rectos-anden-pequeno/),
+PAGE, el [pequeño](../cercanias-madrid-cantos-rectos-anden-pequeno/),
 cuelga también junto a un reloj.
 
 ## Lo que no se sabe
 
-- **Quién lo hizo.** Si es de PAGE Ibérica, como los demás de la familia, o
-  de otro fabricante.
+- **En qué se basa que sea de DSTA**, ya que en las fotografías no se ve
+  ninguna etiqueta.
 - **Cuándo se instaló, y si sustituyó a carteles de flip-dot.**
 - **En qué otras estaciones hay.**
 - **Cuántos puntos de ancho tiene cada fila.**

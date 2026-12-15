@@ -62,7 +62,8 @@ placa llevan la de MP Electronics, como uno de Barcelona-Sants, o la de
   los de Valencia-Joaquín Sorolla.
 - **Qué relación hay entre DSTA, MP Electronics y Alba Electrónica.**
 - **Cómo distinguir sus tableros.** Son casi iguales.
-- **Qué carteles de Cercanías son de DSTA.**
+- **Qué otros carteles de Cercanías son de DSTA**, además del
+  [grande de LED de caja negra de cantos rectos](../catalogo/cercanias-madrid-cantos-rectos-anden-grande-led/).
 
 ## Ikusi
 

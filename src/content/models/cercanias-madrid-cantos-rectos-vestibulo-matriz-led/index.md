@@ -19,7 +19,7 @@ operators:
   - ref: renfe-cercanias-madrid
     role: operator
 families:
-  - cercanias-madrid-cantos-rectos
+  - page-iberica-electromagneticos-cercanias-madrid
 countries:
   - es
 status: unknown
@@ -46,12 +46,14 @@ photos:
 stage: stub
 ---
 
-Panel de vestíbulo de Cercanías Madrid de la
-[familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
-negra de cantos rectos de [PAGE Ibérica](../../fabricantes/page-iberica/). En
-la fotografía no se ve ninguna etiqueta del fabricante. Es distinto del
+Panel de vestíbulo de Cercanías Madrid de los
+[carteles de caja negra de cantos rectos](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos) de
+[PAGE Ibérica](../../fabricantes/page-iberica/). En la fotografía no se ve
+ninguna etiqueta del fabricante: se le atribuye por llevar flip-dot en la
+misma caja que el [cartel pequeño](../cercanias-madrid-cantos-rectos-anden-pequeno/),
+que sí lleva la de PAGE. Es distinto del
 [de Fuenlabrada](../cercanias-madrid-cantos-rectos-vestibulo-fila-led/), de la
-misma familia.
+misma caja.
 
 ## Cómo es
 
@@ -72,6 +74,6 @@ Zarzaquemada, en la línea C-5.
 - **Cuándo se instaló, y si sigue en servicio.**
 - **Qué muestra la matriz de LED**, y de cuántos puntos es.
 - **Si las filas combinan flip-dot y LED**, como las de los carteles de andén
-  de la familia.
+  de la misma caja.
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).

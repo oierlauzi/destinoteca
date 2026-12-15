@@ -21,7 +21,7 @@ operators:
 aliases:
   - page-iberica-anden-cantos-rectos-grande
 families:
-  - cercanias-madrid-cantos-rectos
+  - page-iberica-electromagneticos-cercanias-madrid
 countries:
   - es
 status: unknown
@@ -102,11 +102,12 @@ credits:
 stage: stub
 ---
 
-Cartel de andén de Cercanías Madrid, el grande de la
-[familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
-negra de cantos rectos. Que es de
-[PAGE Ibérica](../../fabricantes/page-iberica/) se sabe por esa familia: en
-las fotografías no se ve ninguna etiqueta.
+Cartel de andén de Cercanías Madrid, el grande de los
+[carteles de caja negra de cantos rectos](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos) de
+[PAGE Ibérica](../../fabricantes/page-iberica/). En las fotografías no se ve
+ninguna etiqueta: se le atribuye por llevar, como el
+[pequeño](../cercanias-madrid-cantos-rectos-anden-pequeno/), que sí lleva la
+de PAGE, una fila de flip-dot y LED en la misma caja.
 
 ## Cómo es
 

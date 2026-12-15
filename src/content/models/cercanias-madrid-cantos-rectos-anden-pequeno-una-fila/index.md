@@ -16,7 +16,7 @@ operators:
   - ref: renfe-cercanias-madrid
     role: operator
 families:
-  - cercanias-madrid-cantos-rectos
+  - page-iberica-electromagneticos-cercanias-madrid
 countries:
   - es
 status: unknown
@@ -43,18 +43,20 @@ photos:
 stage: stub
 ---
 
-Cartel de andén de Cercanías Madrid de la
-[familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
-negra de cantos rectos de [PAGE Ibérica](../../fabricantes/page-iberica/),
-reducido a una sola fila de [flip-dot](../../tecnologias/flip-dot/). En la
-fotografía no se ve ninguna etiqueta del fabricante.
+Cartel de andén de Cercanías Madrid de los
+[carteles de caja negra de cantos rectos](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos) de
+[PAGE Ibérica](../../fabricantes/page-iberica/), reducido a una sola fila de
+[flip-dot](../../tecnologias/flip-dot/). En la fotografía no se ve ninguna
+etiqueta del fabricante: se le atribuye por llevar flip-dot en la misma caja
+que el [pequeño](../cercanias-madrid-cantos-rectos-anden-pequeno/), que sí
+lleva la de PAGE.
 
 ## Cómo es
 
 Una caja negra apaisada, con una luna por delante, entre dos costados rojos.
 Tiene una sola fila, en verde, con el destino a la izquierda y los minutos
 que faltan a la derecha; no tiene la matriz de LED que los demás carteles de
-andén de la familia llevan debajo, ni rótulos impresos.
+andén de esta caja llevan debajo, ni rótulos impresos.
 
 ## Dónde y cuándo
 

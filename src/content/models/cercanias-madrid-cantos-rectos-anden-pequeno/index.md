@@ -20,7 +20,7 @@ operators:
   - ref: renfe-cercanias-madrid
     role: operator
 families:
-  - cercanias-madrid-cantos-rectos
+  - page-iberica-electromagneticos-cercanias-madrid
 aliases:
   - page-iberica-anden-cantos-rectos
   - page-iberica-anden-led
@@ -144,16 +144,14 @@ credits:
   - person: gonla
     for:
       - information
-    note: Contó que forma una familia con dos carteles grandes.
 cover: puente-alcocer
 stage: stub
 ---
 
 Cartel de andén de [PAGE Ibérica](../../fabricantes/page-iberica/) para
-Cercanías Madrid, el pequeño de la
-[familia](../../familias/cercanias-madrid-cantos-rectos/) de caja
-negra de cantos rectos, distinta de la de los
-[carteles electromagnéticos](../../familias/page-iberica-electromagneticos-cercanias-madrid/).
+Cercanías Madrid, el pequeño de los
+[carteles de caja negra de cantos rectos](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos),
+distintos de los carteles electromagnéticos de la misma familia.
 Se conoce por una fotografía de *Vía Libre* y por otras dos de Gonzalo
 Vázquez Hidalgo, todas de Nuevos Ministerios, y por fotografías de Google
 Maps de Nuevos Ministerios y de otras tres estaciones de la línea C-5.
