@@ -12,6 +12,9 @@ transportModes:
   - rail
 features:
   - printed-legends
+manufacturers:
+  - ref: dsta
+    role: manufacturer
 operators:
   - ref: renfe-cercanias-madrid
     role: operator
@@ -94,7 +97,7 @@ cover: laguna
 stage: stub
 ---
 
-Cartel de andén de Cercanías Madrid, de [DSTA](../../pendientes/#dsta), de
+Cartel de andén de Cercanías Madrid, de [DSTA](../../fabricantes/dsta/), de
 caja negra de cantos rectos y todo de [LED](../../tecnologias/led/). La caja
 es la de los
 [carteles de PAGE Ibérica](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos), pero este no lleva flip-dot, y en las
