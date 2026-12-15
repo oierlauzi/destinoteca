@@ -52,8 +52,8 @@ Panel de vestíbulo de Cercanías Madrid de los
 ninguna etiqueta del fabricante, pero lleva flip-dot en la misma caja que el
 [cartel pequeño](../cercanias-madrid-cantos-rectos-anden-pequeno/), que sí
 lleva la de PAGE: es casi con toda certeza de PAGE. Es distinto del
-[de Fuenlabrada](../cercanias-madrid-cantos-rectos-vestibulo-fila-led/), de la
-misma caja.
+[panel de Fuenlabrada](../../pendientes/#panel-de-vestíbulo-de-fuenlabrada), de
+la misma caja, que no lleva flip-dot.
 
 ## Cómo es
 

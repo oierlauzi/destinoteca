@@ -409,6 +409,35 @@ segunda, que es de Toledo según el artículo.
 - **Si sigue en servicio** y si los hay en otras estaciones.
 - **Más fotografías, de cerca y de frente.**
 
+### Panel de vestíbulo de Fuenlabrada
+
+Un panel de vestíbulo de Cercanías Madrid, en la pared sobre el acceso a la
+vía 3 de la estación de Fuenlabrada, en la línea C-5. Tiene la caja negra de
+cantos rectos de los
+[carteles de PAGE Ibérica](../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos),
+con los rótulos «Vía», «Destino» y «Próximo tren» impresos arriba. Debajo hay
+dos filas, una por tren, apagadas en la fotografía, en las que cada carácter
+es una casilla rectangular separada de las demás, sin puntos: parecen módulos
+de [cristal líquido](../tecnologias/lcd/). Bajo ellas hay una sola fila de
+[LED](../tecnologias/led/) roja, en la que se ha visto el logotipo de
+Cercanías junto al destino. A diferencia del
+[panel de Zarzaquemada](../catalogo/cercanias-madrid-cantos-rectos-vestibulo-matriz-led/),
+no lleva flip-dot.
+
+![Un panel de caja negra en una pared blanca, sobre una banda roja y el rótulo de acceso a una vía; dos filas apagadas y, debajo, una fila roja encendida.](./pendientes/cercanias-madrid-cantos-rectos-fuenlabrada-vestibulo.jpg)
+
+Fotografía: Usuario de Google Maps, sin fecha
+([Google Maps](https://maps.app.goo.gl/9jFT8xYgbgSzyiSt8)). Derechos
+reservados, reproducida con crédito.
+
+**Falta:**
+
+- **Quién lo fabricó.** En la fotografía no se ve ninguna etiqueta.
+- **Una fotografía de las dos filas encendidas**, para ver cómo son sus
+  caracteres y si son de cristal líquido.
+- **Cuándo se instaló, y si sigue en servicio.**
+- **En qué otras estaciones hay.**
+
 ### León
 
 *Trenes Hoy* (n.º 3) da noticia de teleindicadores electrónicos en la

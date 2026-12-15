@@ -151,8 +151,8 @@ llevan también flip-dot en la misma caja, lo son casi con toda certeza.
 Con la misma caja hay otros dos que no llevan flip-dot y no se cuentan entre
 los de PAGE: el
 [grande de LED](../../catalogo/cercanias-madrid-cantos-rectos-anden-grande-led/),
-que es de [DSTA](../../pendientes/#dsta), y el
-[panel de vestíbulo con fila de LED](../../catalogo/cercanias-madrid-cantos-rectos-vestibulo-fila-led/),
+que es de [DSTA](../../pendientes/#dsta), y un
+[panel de vestíbulo de Fuenlabrada](../../pendientes/#panel-de-vestíbulo-de-fuenlabrada),
 del que no se sabe quién lo hizo.
 
 Casi todas las estaciones donde se han fotografiado los de PAGE son de la
