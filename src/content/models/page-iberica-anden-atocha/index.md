@@ -44,6 +44,16 @@ photos:
     sourceUrl: https://pbs.twimg.com/media/HSGoJ7RasAAfm8b?format=jpg&name=large
     source: X
     license: rights-reserved-credited
+  - id: atocha-via-9
+    src: ./atocha-via-9.jpg
+    alt: >-
+      Un cartel de caja gris visto desde abajo, con la línea flip-dot en
+      verde, el panel LED apagado y una paloma posada encima.
+    caption: Un AVE estacionado en Vía 9.
+    place: Atocha Cercanías
+    author: Oier Lauzirika Zarrabeitia
+    ownWork: true
+    license: cc-by-sa-4.0
   - id: atocha-vias-9-10
     src: ./atocha-vias-9-10.jpg
     alt: >-
