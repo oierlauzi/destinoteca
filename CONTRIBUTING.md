@@ -96,6 +96,33 @@ photos:
 Siempre con texto alternativo, autor y licencia. Tamaño máximo orientativo:
 1,5 MB.
 
+## El panel de edición
+
+Quien tiene permiso de escritura en el repositorio puede editar las fichas
+sin tocar archivos, en
+[`/admin/`](https://oierlauzi.github.io/destinoteca/admin/): textos,
+fotografías, datos, ubicaciones y fuentes, en formularios. Guardar crea un
+commit en `main`, y la web se publica sola si pasa las comprobaciones; si no
+las pasa, sigue como estaba y el error queda en la pestaña *Actions* de
+GitHub.
+
+- **Entrar:** «Iniciar sesión con un token de acceso». El propio panel enlaza
+  a GitHub para crear el token; basta uno limitado a este repositorio, con
+  permiso *Contents: Read and write*. Se guarda en el navegador: no lo uses en
+  un ordenador ajeno.
+- **En local:** `npm run dev`, abrir
+  `http://localhost:4321/destinoteca/admin/index.html` en Chrome o Edge y
+  elegir «Trabajar con un repositorio local». Escribe en los archivos, sin
+  commit.
+- **Fotografías:** al subirlas se reducen a 2400 px, se convierten a WebP y
+  pierden los metadatos.
+- **La primera vez que se guarda una ficha** se reescribe su cabecera (líneas
+  sin partir, sin comentarios): el cambio parece grande, pero los datos son
+  los mismos.
+- **No se hace desde el panel:** las instalaciones, los ajustes de las
+  réplicas, borrar una ficha, ni crear fabricantes, operadores, familias,
+  tecnologías, estaciones o personas.
+
 ## Reconocimiento
 
 Quien ayuda figura en el archivo. Cada ficha dice, en «Colaboradores», quién

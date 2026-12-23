@@ -92,7 +92,8 @@ replicas, a suggestion that changed an entry.
 
 ## Photographs
 
-- Downscale to at most 2400 px, JPEG quality 85, EXIF stripped.
+- Downscale to at most 2400 px, JPEG quality 85, EXIF stripped. The editing
+  panel does the same on upload, but only writes WebP, which is fine too.
 - **Choose the cover.** Without a replica, an entry is pictured by its
   cover photo (its `cover`, or the first): name as `cover` the most
   representative one, the sharpest and best lit, with the sign seen whole
@@ -138,6 +139,15 @@ replicas, a suggestion that changed an entry.
 - A new replica is registered in `src/lib/replicas/ids.ts`,
   `src/lib/replicas/registry.ts` and `src/i18n/es/player.ts`, with tests in
   `tests/`.
+
+## The editing panel
+
+- `/admin/` is Sveltia CMS: `public/admin/index.html` loads it (pinned, with
+  its hash; change both together) and `src/site/admin.ts` configures it.
+- A field added to `models` in `src/content.config.ts` needs its form field
+  there. Without one the panel keeps the value but nobody can edit it.
+- Files it has saved have long unwrapped lines and unquoted dates; do not
+  reformat them back.
 
 ## Installations
 

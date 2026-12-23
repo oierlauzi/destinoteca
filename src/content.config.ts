@@ -38,7 +38,11 @@ const year = z.number().int().min(1800).max(2100);
 /** Replica settings by URL key, as in an embed URL. */
 const settings = z.record(z.string(), z.union([z.string(), z.number(), z.boolean()]));
 /** A date as precise as is known: YYYY, YYYY-MM or YYYY-MM-DD. Quoted in YAML. */
-const partialDate = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/, { error: 'YYYY, YYYY-MM or YYYY-MM-DD, in quotes' });
+const partialDate = z.preprocess(
+  // The editing panel writes a full date without quotes, which YAML reads as a moment in time.
+  (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : value),
+  z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/, { error: 'YYYY, YYYY-MM or YYYY-MM-DD, in quotes' }),
+);
 
 /** Bibliography: what an entry's facts come from. */
 const references = z
