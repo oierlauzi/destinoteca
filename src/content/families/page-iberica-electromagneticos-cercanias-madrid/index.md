@@ -33,7 +33,7 @@ references:
 Carteles [flip-dot](../../tecnologias/flip-dot/) de las estaciones de Renfe
 Cercanías Madrid, en los andenes y en los vestíbulos, que dicen adónde va el
 próximo tren y cuántos minutos faltan. Los instaló
-[PAGE Ibérica](../../fabricantes/page-iberica/) desde 1994, y a noviembre de
+[PAGE Ibérica](../../fabricantes/page-iberica/) desde 1994, y a diciembre de
 2026 solo se sabe de unos pocos en servicio.
 
 ## Cómo son
@@ -156,8 +156,8 @@ que es de [DSTA](../../fabricantes/dsta/), y un
 del que no se sabe quién lo hizo.
 
 Casi todas las estaciones donde se han fotografiado los de PAGE son de la
-línea C-5: Cuatro Vientos, Doce de Octubre, Las Retamas, Leganés, Orcasitas,
-Puente Alcocer y Zarzaquemada. Fuera de ella solo se conocen en Nuevos
+línea C-5: Cuatro Vientos, Doce de Octubre, La Serna, Las Retamas, Leganés,
+Orcasitas, Puente Alcocer y Zarzaquemada. Fuera de ella solo se conocen en Nuevos
 Ministerios. La fotografía más antigua que se conoce es de diciembre de 2005, y
 muestra el cartel grande ya en servicio. No se sabe cuándo se instalaron, ni
 en qué orden.
@@ -209,9 +209,10 @@ Alcalá de Henares). Según el mismo reportaje, en otras ciudades los
 suministradores eran otros: AEG-Matra en Málaga y Valencia, Electrans en
 Barcelona e Ikusi en Bilbao.
 
-A noviembre de 2026, los únicos que se sabe que siguen en servicio son los
-carteles de andén de Méndez Álvaro y los de caja gris de Atocha Cercanías y
-Getafe Centro.
+A diciembre de 2026, los únicos que se sabe que siguen en servicio son los
+carteles de andén de Méndez Álvaro, los de caja gris de Atocha Cercanías y
+Getafe Centro y, de los de cantos rectos, el pequeño de La Serna y el panel
+de vestíbulo de Zarzaquemada.
 
 ## Curiosidades
 

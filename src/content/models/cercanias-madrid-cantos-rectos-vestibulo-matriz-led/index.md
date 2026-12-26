@@ -22,13 +22,13 @@ families:
   - page-iberica-electromagneticos-cercanias-madrid
 countries:
   - es
-status: unknown
+status: in-service
 locations:
   - site: es/zarzaquemada
-    status: unknown
+    status: in-service
     note: >-
       Colgado del techo del vestíbulo, bajo el rótulo de una de las vías.
-      Fotografiado en 2025.
+      Fotografiado en 2025 y en diciembre de 2026.
 photos:
   - id: zarzaquemada
     src: ./zarzaquemada.jpg
@@ -43,6 +43,20 @@ photos:
     sourceUrl: https://maps.app.goo.gl/mQzZPXfYnMaGrL2s6
     source: Google Maps
     license: rights-reserved-credited
+  - id: zarzaquemada-2026
+    src: ./zarzaquemada-2026.jpg
+    focus: 50% 45%
+    alt: >-
+      Un panel de caja negra colgado del techo de un vestíbulo, bajo un rótulo
+      de vía, visto de cerca; los rótulos impresos, dos filas encendidas en
+      verde y, debajo, la matriz apagada.
+    caption: Zarzaquemada. El panel en servicio, en diciembre de 2026.
+    date: '2026-12-26'
+    place: Zarzaquemada
+    author: Gonla
+    contributor: gonla
+    license: rights-reserved-credited
+cover: zarzaquemada-2026
 stage: stub
 ---
 
@@ -61,17 +75,18 @@ Una caja negra con una luna por delante y los rótulos «Vía», «Destino» y
 «Próximo tren» impresos arriba. Debajo hay dos filas de
 [flip-dot](../../tecnologias/flip-dot/), una por tren, con la vía, el destino
 y los minutos que faltan, y bajo ellas una matriz de
-[LED](../../tecnologias/led/) más alta que las dos filas juntas, apagada en la
-fotografía.
+[LED](../../tecnologias/led/) más alta que las dos filas juntas, apagada en las
+fotografías.
 
 ## Dónde y cuándo
 
-Se conoce por una fotografía de Google Maps de 2025, en el vestíbulo de
-Zarzaquemada, en la línea C-5.
+Está en el vestíbulo de Zarzaquemada, en la línea C-5. Se conoce por una
+fotografía de Google Maps de 2025 y por otra de Gonla, de diciembre de 2026,
+que lo muestra en servicio.
 
 ## Lo que no se sabe
 
-- **Cuándo se instaló, y si sigue en servicio.**
+- **Cuándo se instaló.**
 - **Qué muestra la matriz de LED**, y de cuántos puntos es.
 - **Si las filas combinan flip-dot y LED**, como las de los carteles de andén
   de la misma caja.

@@ -27,7 +27,7 @@ aliases:
   - page-iberica-anden-flip-dot-led
 countries:
   - es
-status: unknown
+status: in-service
 locations:
   - site: es/nuevos-ministerios
     status: unknown
@@ -52,6 +52,12 @@ locations:
     note: >-
       En el andén subterráneo, sobre un bastidor rojo, junto a un reloj. Se
       sabe de él por una fotografía de Google Maps sin fecha.
+  - site: es/la-serna
+    line: C-5
+    status: in-service
+    note: >-
+      Colgado bajo la marquesina de un andén. Fotografiado en diciembre de
+      2026.
 photos:
   - id: via-libre-2019
     src: ./via-libre-2019.jpg
@@ -140,6 +146,31 @@ photos:
     sourceUrl: https://maps.app.goo.gl/SC6eBcuTi6kjSfXAA
     source: Google Maps
     license: rights-reserved-credited
+  - id: la-serna-logotipo
+    src: ./la-serna-logotipo.jpg
+    alt: >-
+      Un cartel de caja negra con el costado rojo, encendido, colgado bajo la
+      marquesina de un andén, con el logotipo de Cercanías y un destino en
+      rojo.
+    caption: La Serna. El cartel, con la matriz de LED encendida.
+    date: '2026-12-26'
+    place: La Serna
+    author: Gonla
+    contributor: gonla
+    license: rights-reserved-credited
+  - id: la-serna-fila-superior
+    src: ./la-serna-fila-superior.jpg
+    focus: 50% 37%
+    alt: >-
+      Un cartel de caja negra sobre un bastidor rojo, colgado de dos montantes
+      bajo la marquesina de un andén, con la fila de arriba encendida y la
+      matriz de LED apagada.
+    caption: La Serna. El cartel de frente, con solo la fila de arriba encendida.
+    date: '2026-12-26'
+    place: La Serna
+    author: Gonla
+    contributor: gonla
+    license: rights-reserved-credited
 credits:
   - person: gonla
     for:
@@ -153,8 +184,9 @@ Cercanías Madrid, el pequeño de los
 [carteles de caja negra de cantos rectos](../../familias/page-iberica-electromagneticos-cercanias-madrid/#los-carteles-de-cantos-rectos),
 distintos de los carteles electromagnéticos de la misma familia.
 Se conoce por una fotografía de *Vía Libre* y por otras dos de Gonzalo
-Vázquez Hidalgo, todas de Nuevos Ministerios, y por fotografías de Google
-Maps de Nuevos Ministerios y de otras tres estaciones de la línea C-5.
+Vázquez Hidalgo, todas de Nuevos Ministerios, por fotografías de Google
+Maps de Nuevos Ministerios y de otras tres estaciones de la línea C-5, y por
+las de Gonla en La Serna, de la misma línea.
 
 ## Cómo es
 
@@ -164,13 +196,15 @@ luna por delante. La pantalla tiene dos filas: la de arriba, más estrecha,
 combina [flip-dot](../../tecnologias/flip-dot/) y
 [LED](../../tecnologias/led/); la de abajo es una matriz de LED, rojos y
 verdes, tras una rejilla perforada. Cuando muestra el destino, el logotipo de
-Cercanías aparece en rojo a la izquierda y el nombre de la estación a su lado,
-en dos líneas y en verde amarillento. En una esquina de la luna lleva la
-etiqueta de PAGE.
+Cercanías aparece en rojo a la izquierda y el nombre de la estación a su lado:
+en dos líneas y en verde amarillento o en rojo, o, en La Serna, en una sola
+línea roja. La fila de arriba, encendida en La Serna, da el destino y, a la
+derecha, un número, que es de suponer que son los minutos que faltan. En una
+esquina de la luna lleva la etiqueta de PAGE.
 
 En Nuevos Ministerios cuelga de dos montantes metálicos, con un reloj de
-esfera iluminada entre ellos, y la luna no lleva rótulos. En las otras
-estaciones lleva impresos en blanco, sobre la pantalla, los rótulos «Destino»
+esfera iluminada entre ellos, y la luna no lleva rótulos; tampoco se ven en
+La Serna, donde va sobre un bastidor rojo. En las demás estaciones lleva impresos en blanco, sobre la pantalla, los rótulos «Destino»
 y «Próximo Tren», y la caja va montada sobre un bastidor rojo, con un reloj de
 estación al lado.
 
@@ -184,12 +218,13 @@ artículo sobre la reapertura del túnel de Recoletos, que Cercanías reabrió e
 Las dos fotografías de Gonzalo Vázquez Hidalgo son también de Nuevos
 Ministerios, como una de Google Maps sin fecha. En Google Maps hay otras de los andenes de Doce de Octubre, de
 diciembre de 2022, Orcasitas y Puente Alcocer, las tres de la línea C-5.
+En diciembre de 2026, Gonla fotografió en servicio el de La Serna.
 
 ## Lo que no se sabe
 
 - **Cuándo se instaló y en qué otras estaciones hay.**
-- **Cómo se combinan flip-dot y LED en la fila de arriba**, y qué muestra.
-- **Si muestra algo más que el destino.**
+- **Cómo se combinan flip-dot y LED en la fila de arriba.**
+- **Si la matriz de LED muestra algo más que el destino.**
 - **Cuántos puntos tiene la matriz de LED.**
 
 Si tienes fotografías o datos, [puedes aportarlos](../../contribuir/).
